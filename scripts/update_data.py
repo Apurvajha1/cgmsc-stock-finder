@@ -10,6 +10,7 @@ Safety guarantees:
 - Always updates data/sync_log.json with attempt telemetry.
 - Atomically overwrites data/cgmsc_data.json via temp-file os.replace()
   ONLY when >= 50 valid medicine rows pass strict schema validation.
+- Auto-appends newly discovered EDL medicines from DPDMIS into the catalog.
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ import json
 import os
 import tempfile
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List
 
 import requests
 from bs4 import BeautifulSoup
@@ -34,7 +35,7 @@ SYNC_LOG_JSON = DATA_DIR / "sync_log.json"
 DPDMIS_PUBLIC_URL = "https://dpdmis.cgmsc.gov.in/PublicStockReport.aspx"
 MIN_VALID_ROWS = 50
 REQUEST_TIMEOUT = 25
-SCRAPER_VERSION = "3.0.0"
+SCRAPER_VERSION = "3.0.1"
 
 UNIT_MULTIPLIERS = {
     "tablet": 100,
@@ -49,6 +50,8 @@ UNIT_MULTIPLIERS = {
     "iv": 1,
     "sachet": 1,
     "bottle": 1,
+    "cream": 1,
+    "inhaler": 1,
 }
 
 
@@ -211,8 +214,29 @@ def main() -> int:
         with open(DATA_JSON, "r", encoding="utf-8") as f:
             existing_data: Dict[str, Any] = json.load(f)
 
-        # Map parsed quantities onto existing inventory where edl_code matches
+        existing_codes = {d.get("code") for d in existing_data.get("edl", [])}
         by_code = {r["edl_code"]: r for r in parsed_rows}
+
+        for code, row in by_code.items():
+            if code not in existing_codes:
+                unit_label = "Tablets" if row["pack_multiplier"] == 100 else "Units"
+                existing_data["edl"].append(
+                    {
+                        "code": code,
+                        "name_en": row["drug_name"],
+                        "name_hi": row["drug_name"],
+                        "salt": row["drug_name"],
+                        "category": "CGMSC EDL",
+                        "dosage_form": row["dosage_form"],
+                        "pack_multiplier": row["pack_multiplier"],
+                        "unit_label": unit_label,
+                        "usage_en": "CGMSCL Essential Drug List item synced from DPDMIS.",
+                        "usage_hi": "DPDMIS से सिंक की गई CGMSCL आवश्यक दवा।",
+                        "caution_en": "Use only as prescribed by a qualified medical officer.",
+                    }
+                )
+                existing_codes.add(code)
+
         for item in existing_data.get("inventory", []):
             match = by_code.get(item.get("edl_code"))
             if match:
@@ -222,6 +246,7 @@ def main() -> int:
                 item["status"] = "OUT_OF_STOCK" if qty == 0 else ("LOW_STOCK" if qty <= reorder else "IN_STOCK")
 
         existing_data["meta"]["last_updated"] = attempt_ts
+        existing_data["meta"]["total_edl"] = len(existing_data["edl"])
         if validate_dataset_schema(existing_data):
             atomic_write_json(DATA_JSON, existing_data)
             source_status = "LIVE_DPDMIS_SYNC"
