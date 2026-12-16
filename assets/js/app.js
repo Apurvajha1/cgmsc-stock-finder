@@ -15,8 +15,7 @@
     edlCategory: "ALL",
     edlSearch: "",
     lang: "en",
-    theme: "classic",
-    scanlines: "off",
+    theme: "modern",
     basket: [],
     watchlist: []
   };
@@ -27,8 +26,12 @@
     var D = CGMSC.Data;
     state.district = D.safeGetStorage(D.STORAGE_KEYS.district, "korba");
     state.lang = D.safeGetStorage(D.STORAGE_KEYS.lang, "en");
-    state.theme = D.safeGetStorage(D.STORAGE_KEYS.theme, "classic");
-    state.scanlines = D.safeGetStorage(D.STORAGE_KEYS.scanlines, "off");
+    var savedTheme = D.safeGetStorage(D.STORAGE_KEYS.theme, "modern");
+    if (savedTheme === "classic") savedTheme = "modern";
+    if (savedTheme === "crt") savedTheme = "dark";
+    if (["modern", "dark", "paper"].indexOf(savedTheme) === -1) savedTheme = "modern";
+    state.theme = savedTheme;
+
     state.basket = D.safeGetJson(D.STORAGE_KEYS.basket, []);
     state.watchlist = D.safeGetJson(D.STORAGE_KEYS.watchlist, []);
 
@@ -40,18 +43,10 @@
   function applyVisualPreferences() {
     var root = document.documentElement;
     root.setAttribute("data-theme", state.theme);
-    root.setAttribute("data-scanlines", state.scanlines);
     root.setAttribute("lang", state.lang === "hi" ? "hi" : "en");
 
     var themeSelect = document.getElementById("themeSelect");
     if (themeSelect) themeSelect.value = state.theme;
-
-    var scanBtn = document.getElementById("scanlineToggleBtn");
-    if (scanBtn) {
-      var isOn = state.scanlines === "on";
-      scanBtn.textContent = isOn ? "SCAN: ON" : "SCAN: OFF";
-      scanBtn.setAttribute("aria-pressed", String(isOn));
-    }
 
     var langBtn = document.getElementById("langToggleBtn");
     if (langBtn) {
@@ -171,6 +166,10 @@
     var D = CGMSC.Data;
     var UI = CGMSC.UI;
 
+    var syncInfo = D.getSyncInfo();
+    var isLive = syncInfo && (syncInfo.source_status === "LIVE_DPDMIS_SYNC" || syncInfo.source_status === "LIVE");
+    UI.renderSyncStatus(syncInfo, isLive, state.lang);
+
     UI.populateDistrictSelect(document.getElementById("globalDistrictSelect"), D.getDistricts(), state.district, state.lang);
     UI.populateFacilitySelect(document.getElementById("facilityFilterSelect"), D.getFacilitiesByDistrict(state.district), state.facility, state.lang);
     UI.renderKpis(D.computeKpis(state.district));
@@ -183,7 +182,7 @@
 
   function switchTab(tabId) {
     state.activeTab = String(tabId);
-    document.querySelectorAll(".folder-tab").forEach(function (btn) {
+    document.querySelectorAll(".nav-tab").forEach(function (btn) {
       var active = btn.getAttribute("data-tab") === state.activeTab;
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-selected", String(active));
@@ -214,7 +213,7 @@
   }
 
   function closeAllModals() {
-    document.querySelectorAll(".os-modal-backdrop").forEach(function (m) {
+    document.querySelectorAll(".modal-backdrop").forEach(function (m) {
       m.hidden = true;
     });
   }
@@ -409,7 +408,7 @@
       });
     });
 
-    document.querySelectorAll(".os-table th.sortable").forEach(function (th) {
+    document.querySelectorAll(".data-table th.sortable").forEach(function (th) {
       th.addEventListener("click", function () {
         var key = th.getAttribute("data-sort");
         if (state.sortBy === key) {
@@ -423,7 +422,7 @@
       });
     });
 
-    document.querySelectorAll(".folder-tab").forEach(function (tab) {
+    document.querySelectorAll(".nav-tab").forEach(function (tab) {
       tab.addEventListener("click", function () {
         switchTab(tab.getAttribute("data-tab"));
       });
@@ -498,18 +497,8 @@
     var themeSelect = document.getElementById("themeSelect");
     if (themeSelect) {
       themeSelect.addEventListener("change", function (e) {
-        state.theme = e.target.value || "classic";
+        state.theme = e.target.value || "modern";
         CGMSC.Data.safeSetStorage(CGMSC.Data.STORAGE_KEYS.theme, state.theme);
-        applyVisualPreferences();
-        CGMSC.Audio.click();
-      });
-    }
-
-    var scanBtn = document.getElementById("scanlineToggleBtn");
-    if (scanBtn) {
-      scanBtn.addEventListener("click", function () {
-        state.scanlines = state.scanlines === "on" ? "off" : "on";
-        CGMSC.Data.safeSetStorage(CGMSC.Data.STORAGE_KEYS.scanlines, state.scanlines);
         applyVisualPreferences();
         CGMSC.Audio.click();
       });
@@ -519,7 +508,7 @@
     if (audioBtn) {
       audioBtn.addEventListener("click", function () {
         var on = CGMSC.Audio.toggle();
-        audioBtn.textContent = on ? "SFX: ON" : "SFX: OFF";
+        audioBtn.textContent = on ? "Sound: On" : "Sound: Off";
         audioBtn.setAttribute("aria-pressed", String(on));
       });
     }
@@ -621,7 +610,7 @@
     refreshAllViews();
 
     CGMSC.Data.loadRemoteData().then(function (res) {
-      CGMSC.UI.renderSyncStatus(res.sync, res.isLive);
+      CGMSC.UI.renderSyncStatus(res.sync, res.isLive, state.lang);
       refreshAllViews();
     });
   }

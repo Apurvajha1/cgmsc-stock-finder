@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="classic" data-scanlines="off">
+<html lang="en" data-theme="modern">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CGMSC Citizen Terminal v3.0 — Unofficial offline-first retro public health dashboard visualizing Essential Drug List (EDL) medicine stock across Chhattisgarh government hospitals.">
-  <title>CGMSC Citizen Terminal v3.0 — Chhattisgarh EDL &amp; Medicine Stock</title>
+  <meta name="description" content="CGMSC Citizen Portal — Unofficial offline-first public health dashboard visualizing Essential Drug List (EDL) medicine stock across Chhattisgarh government hospitals.">
+  <title>CGMSC Citizen Portal — Chhattisgarh EDL &amp; Medicine Stock</title>
   <link rel="stylesheet" href="assets/css/theme.css">
   <script defer src="assets/js/data.js"></script>
   <script defer src="assets/js/audio.js"></script>
@@ -12,101 +12,101 @@
   <script defer src="assets/js/app.js"></script>
 </head>
 <body>
-  <div class="crt-scanline-overlay" aria-hidden="true"></div>
-
-  <div class="os-desktop">
-    <main class="os-window" id="mainWindow">
-      <!-- Top OS Window Titlebar -->
-      <header class="os-titlebar">
-        <div class="titlebar-brand">
-          <!-- Inline SVG Pixel-Art Medical Cross Emblem -->
-          <svg class="pixel-emblem" width="22" height="22" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
-            <rect x="1" y="1" width="14" height="14" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-            <rect x="6" y="3" width="4" height="10" fill="#CC0000"/>
-            <rect x="3" y="6" width="10" height="4" fill="#CC0000"/>
-          </svg>
-          <span class="titlebar-text" id="appTitleText">CGMSC CITIZEN TERMINAL v3.0</span>
-          <span class="titlebar-clock" id="istClock" aria-label="IST Clock">--:--:-- IST</span>
+  <div class="app-shell">
+    <main class="app-container" id="mainWindow">
+      <!-- Top Header Bar -->
+      <header class="app-header">
+        <div class="header-brand">
+          <div class="brand-logo" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="6" fill="#FFFFFF"/>
+              <path d="M10 6H14V10H18V14H14V18H10V14H6V10H10V6Z" fill="#0F766E"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title" id="appTitleText">CGMSC Citizen Health Portal</h1>
+            <p class="brand-subtitle">Chhattisgarh Essential Drug List (EDL) Availability</p>
+          </div>
         </div>
 
-        <div class="titlebar-controls">
-          <button type="button" class="os-btn os-btn-sm" id="langToggleBtn" title="Switch Language (English / हिन्दी)" aria-label="Toggle Language">EN | हिं</button>
-          <select class="os-select os-select-sm" id="themeSelect" aria-label="Visual Theme Mode">
-            <option value="classic">95 Classic</option>
-            <option value="crt">CRT Phosphor</option>
-            <option value="paper">Daylight Paper</option>
+        <div class="header-controls">
+          <span class="clock-pill" id="istClock" aria-label="IST Clock">--:--:-- IST</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="langToggleBtn" title="Switch Language (English / हिन्दी)" aria-label="Toggle Language">EN | हिं</button>
+          <select class="select select-sm" id="themeSelect" aria-label="Visual Theme Mode">
+            <option value="modern">Civic Light</option>
+            <option value="dark">Midnight Dark</option>
+            <option value="paper">Daylight High-Contrast</option>
           </select>
-          <button type="button" class="os-btn os-btn-sm" id="scanlineToggleBtn" aria-pressed="false" title="Toggle CRT Scanlines">SCAN: OFF</button>
-          <button type="button" class="os-btn os-btn-sm" id="audioToggleBtn" aria-pressed="false" title="Toggle Retro SFX">SFX: OFF</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="audioToggleBtn" aria-pressed="false" title="Toggle UI Sounds">Sound: Off</button>
         </div>
       </header>
 
-      <!-- System Status Ribbon -->
-      <section class="status-ribbon" aria-label="System Sync Status and Advisories">
+      <!-- Live Sync & Stock Update Timestamp Ribbon -->
+      <section class="status-ribbon" aria-label="Stock Update Status and Advisories">
         <div class="sync-badge" id="syncStatusBadge">
           <span class="led-dot" id="syncLed" aria-hidden="true"></span>
-          <span id="syncStatusText">▲ CACHED SNAPSHOT</span>
+          <span id="syncStatusText">Cached Snapshot</span>
         </div>
-        <div class="sync-timestamp" id="lastSyncedLabel">SYNC: --</div>
-        <div class="ticker-wrap" tabindex="0" aria-label="Live Health Advisories Ticker">
+        <div class="sync-timestamp" id="lastSyncedLabel">Stock Updated: --</div>
+        <div class="ticker-wrap" tabindex="0" aria-label="Public Health Advisories">
           <div class="ticker-track" id="newsTicker">
-            <span>CGMSCL FREE GENERIC MEDICINES AVAILABLE AT ALL GOVT OPDs · PRESS [/] TO SEARCH · HELPLINE 104</span>
+            <span>All CGMSC Essential Drug List (EDL) generic medicines are 100% free at Govt OPDs · Helpline 104</span>
           </div>
         </div>
       </section>
 
       <!-- Persistent Control Bar -->
-      <section class="control-bar" aria-label="Global District and Slip Controls">
+      <section class="control-bar" aria-label="District and OPD Slip Controls">
         <div class="control-group control-district">
-          <label for="globalDistrictSelect" class="control-label" data-i18n="label_district">DISTRICT:</label>
-          <select id="globalDistrictSelect" class="os-select"></select>
+          <label for="globalDistrictSelect" class="control-label" data-i18n="label_district">District</label>
+          <select id="globalDistrictSelect" class="select"></select>
         </div>
 
         <div class="control-actions">
-          <button type="button" class="os-btn os-btn-primary" id="basketBtn">
-            <span data-i18n="btn_slip">[+ SLIP</span> (<span id="basketCount">0</span>)]
+          <button type="button" class="btn btn-primary" id="basketBtn">
+            <span data-i18n="btn_slip">OPD Slip</span> (<span id="basketCount">0</span>)
           </button>
-          <button type="button" class="os-btn" id="watchlistBtn">
-            <span data-i18n="btn_saved">[★ SAVED</span> (<span id="watchlistCount">0</span>)]
+          <button type="button" class="btn btn-secondary" id="watchlistBtn">
+            <span data-i18n="btn_saved">★ Saved</span> (<span id="watchlistCount">0</span>)
           </button>
-          <button type="button" class="os-btn" id="printSlipBtn" data-i18n="btn_print">🖨 PRINT SLIP</button>
-          <button type="button" class="os-btn" id="exportCsvBtn" data-i18n="btn_csv">⬇ EXPORT CSV</button>
+          <button type="button" class="btn btn-secondary" id="printSlipBtn" data-i18n="btn_print">Print Slip</button>
+          <button type="button" class="btn btn-secondary" id="exportCsvBtn" data-i18n="btn_csv">Export CSV</button>
         </div>
       </section>
 
       <!-- 4 Animated KPI Cards -->
-      <section class="kpi-grid" aria-label="District Key Performance Indicators">
+      <section class="kpi-grid" aria-label="District Key Metrics">
         <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_medicines">EDL MEDICINES TRACKED</div>
+          <div class="kpi-label" data-i18n="kpi_medicines">EDL Medicines Tracked</div>
           <div class="kpi-value" id="kpiMedicines">0</div>
         </article>
         <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_facilities">FACILITIES COVERED</div>
+          <div class="kpi-label" data-i18n="kpi_facilities">Facilities Covered</div>
           <div class="kpi-value" id="kpiFacilities">0</div>
         </article>
         <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_availability">IN-STOCK AVAILABILITY</div>
+          <div class="kpi-label" data-i18n="kpi_availability">In-Stock Availability</div>
           <div class="kpi-value" id="kpiAvailability">0%</div>
         </article>
         <article class="kpi-card kpi-alert">
-          <div class="kpi-label" data-i18n="kpi_stockouts">CRITICAL STOCK-OUTS</div>
+          <div class="kpi-label" data-i18n="kpi_stockouts">Critical Stock-Outs</div>
           <div class="kpi-value" id="kpiStockouts">0</div>
         </article>
       </section>
 
-      <!-- 4 Interactive Folder Tabs -->
-      <nav class="folder-tabs" role="tablist" aria-label="Terminal Sections">
-        <button type="button" class="folder-tab active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-tab="1">
-          <span data-i18n="tab_1">[01] MEDICINE &amp; STOCK FINDER</span>
+      <!-- 4 Navigation Tabs -->
+      <nav class="nav-tabs" role="tablist" aria-label="Portal Sections">
+        <button type="button" class="nav-tab active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-tab="1">
+          <span data-i18n="tab_1">Medicine &amp; Stock Finder</span>
         </button>
-        <button type="button" class="folder-tab" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-tab="2">
-          <span data-i18n="tab_2">[02] EDL DRUG DIRECTORY</span>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-tab="2">
+          <span data-i18n="tab_2">EDL Drug Directory</span>
         </button>
-        <button type="button" class="folder-tab" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-tab="3">
-          <span data-i18n="tab_3">[03] HOSPITALS &amp; STOCK HEALTH</span>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-tab="3">
+          <span data-i18n="tab_3">Hospitals &amp; Stock Health</span>
         </button>
-        <button type="button" class="folder-tab" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-tab="4">
-          <span data-i18n="tab_4">[04] CITIZEN GUIDE &amp; HELPLINES</span>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-tab="4">
+          <span data-i18n="tab_4">Citizen Guide &amp; Helplines</span>
         </button>
       </nav>
 
@@ -117,21 +117,21 @@
           <div class="filter-toolbar">
             <div class="filter-row">
               <div class="filter-field">
-                <label for="facilityFilterSelect" class="control-label" data-i18n="label_facility">FACILITY:</label>
-                <select id="facilityFilterSelect" class="os-select"></select>
+                <label for="facilityFilterSelect" class="control-label" data-i18n="label_facility">Facility</label>
+                <select id="facilityFilterSelect" class="select"></select>
               </div>
               <div class="filter-field filter-search">
-                <label for="stockSearchInput" class="control-label" data-i18n="label_search">SEARCH:</label>
+                <label for="stockSearchInput" class="control-label" data-i18n="label_search">Search Medicine, Salt, or Code</label>
                 <div class="search-input-wrap">
-                  <input type="search" id="stockSearchInput" class="os-input" placeholder="Paracetamol, Vitamin B-Complex, Salt, or EDL-001... (Press /)" autocomplete="off">
-                  <button type="button" class="os-btn os-btn-sm" id="clearSearchBtn" title="Clear search">✕</button>
+                  <input type="search" id="stockSearchInput" class="input" placeholder="e.g. Paracetamol, Vitamin B-Complex, Salt, or EDL-001 (Press /)" autocomplete="off">
+                  <button type="button" class="btn btn-secondary btn-sm" id="clearSearchBtn" title="Clear search">✕</button>
                 </div>
               </div>
             </div>
 
             <!-- 1-Tap Quick Search Chips -->
             <div class="quick-chips-row" aria-label="Quick medicine searches">
-              <span class="quick-chips-label" data-i18n="label_quick_search">QUICK:</span>
+              <span class="quick-chips-label" data-i18n="label_quick_search">Quick:</span>
               <button type="button" class="quick-chip" data-quick-search="Paracetamol">Paracetamol</button>
               <button type="button" class="quick-chip" data-quick-search="Vitamin B-Complex">Vitamin B-Complex</button>
               <button type="button" class="quick-chip" data-quick-search="Azithromycin">Azithromycin</button>
@@ -144,18 +144,18 @@
 
             <div class="filter-pills-split">
               <div class="status-pills" id="statusFilterPills" role="group" aria-label="Filter by Stock Status">
-                <button type="button" class="pill-btn active" data-status="ALL">ALL (<span id="countAll">0</span>)</button>
-                <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">IN STOCK (<span id="countInStock">0</span>)</button>
-                <button type="button" class="pill-btn pill-low" data-status="LOW_STOCK">LOW STOCK (<span id="countLowStock">0</span>)</button>
-                <button type="button" class="pill-btn pill-out" data-status="OUT_OF_STOCK">OUT OF STOCK (<span id="countOutStock">0</span>)</button>
+                <button type="button" class="pill-btn active" data-status="ALL">All (<span id="countAll">0</span>)</button>
+                <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">In Stock (<span id="countInStock">0</span>)</button>
+                <button type="button" class="pill-btn pill-low" data-status="LOW_STOCK">Low Stock (<span id="countLowStock">0</span>)</button>
+                <button type="button" class="pill-btn pill-out" data-status="OUT_OF_STOCK">Out of Stock (<span id="countOutStock">0</span>)</button>
               </div>
 
               <div class="status-pills" id="typeFilterPills" role="group" aria-label="Filter by Facility Type">
-                <button type="button" class="pill-btn active" data-fac-type="ALL">ALL CENTERS</button>
-                <button type="button" class="pill-btn" data-fac-type="DIST_HOSPITAL">HOSPITAL</button>
+                <button type="button" class="pill-btn active" data-fac-type="ALL">All Centers</button>
+                <button type="button" class="pill-btn" data-fac-type="DIST_HOSPITAL">Hospital</button>
                 <button type="button" class="pill-btn" data-fac-type="CHC">CHC</button>
                 <button type="button" class="pill-btn" data-fac-type="PHC">PHC</button>
-                <button type="button" class="pill-btn" data-fac-type="WAREHOUSE">WAREHOUSE</button>
+                <button type="button" class="pill-btn" data-fac-type="WAREHOUSE">Warehouse</button>
               </div>
             </div>
           </div>
@@ -165,16 +165,16 @@
 
           <!-- Desktop Sortable Table -->
           <div class="table-container desktop-only">
-            <table class="os-table" id="stockTable">
+            <table class="data-table" id="stockTable">
               <thead>
                 <tr>
-                  <th class="sortable" data-sort="name" tabindex="0">MEDICINE / EDL <span class="sort-ind">⇅</span></th>
-                  <th class="sortable" data-sort="salt" tabindex="0">ACTIVE SALT <span class="sort-ind">⇅</span></th>
-                  <th class="sortable" data-sort="facility" tabindex="0">FACILITY &amp; TYPE <span class="sort-ind">⇅</span></th>
-                  <th class="sortable num-col" data-sort="qty" tabindex="0">CONVERTED STOCK <span class="sort-ind">⇅</span></th>
-                  <th>7D TREND</th>
-                  <th class="sortable" data-sort="status" tabindex="0">STATUS <span class="sort-ind">⇅</span></th>
-                  <th>ACTIONS</th>
+                  <th class="sortable" data-sort="name" tabindex="0">Medicine / EDL <span class="sort-ind">⇅</span></th>
+                  <th class="sortable" data-sort="salt" tabindex="0">Active Salt <span class="sort-ind">⇅</span></th>
+                  <th class="sortable" data-sort="facility" tabindex="0">Facility &amp; Type <span class="sort-ind">⇅</span></th>
+                  <th class="sortable num-col" data-sort="qty" tabindex="0">Available Stock <span class="sort-ind">⇅</span></th>
+                  <th>7D Trend</th>
+                  <th class="sortable" data-sort="status" tabindex="0">Status <span class="sort-ind">⇅</span></th>
+                  <th>Actions</th>
                 </tr>
               </thead>
               <tbody id="stockTableBody"></tbody>
@@ -186,7 +186,7 @@
 
           <div id="stockEmptyState" class="empty-state" hidden>
             <p data-i18n="empty_stock">No matching medicine inventory records found for the current filters.</p>
-            <button type="button" class="os-btn os-btn-primary os-btn-sm" id="resetFiltersBtn">Reset All Filters</button>
+            <button type="button" class="btn btn-primary btn-sm" id="resetFiltersBtn">Reset All Filters</button>
           </div>
         </section>
 
@@ -195,8 +195,8 @@
           <div class="filter-toolbar">
             <div class="filter-row">
               <div class="filter-field filter-search">
-                <label for="edlSearchInput" class="control-label" data-i18n="label_edl_search">SEARCH EDL:</label>
-                <input type="search" id="edlSearchInput" class="os-input" placeholder="Search generic name, Vitamin B-Complex, Hindi name, active salt..." autocomplete="off">
+                <label for="edlSearchInput" class="control-label" data-i18n="label_edl_search">Search EDL Catalog</label>
+                <input type="search" id="edlSearchInput" class="input" placeholder="Search generic name, Vitamin B-Complex, Hindi name, active salt..." autocomplete="off">
               </div>
             </div>
             <div class="status-pills" id="edlCategoryPills" role="group" aria-label="Filter EDL by Therapeutic Category"></div>
@@ -216,24 +216,24 @@
         <section id="panel-4" class="tab-panel" role="tabpanel" aria-labelledby="tab-4" hidden>
           <div class="guide-grid">
             <article class="guide-card">
-              <h2 class="guide-title" data-i18n="guide_helplines_title">CHHATTISGARH PUBLIC HEALTH HELPLINES</h2>
+              <h2 class="guide-title" data-i18n="guide_helplines_title">Chhattisgarh Public Health Helplines</h2>
               <p class="guide-desc" data-i18n="guide_helplines_desc">Toll-free 24x7 emergency and citizen grievance numbers across all Chhattisgarh districts:</p>
               <div class="helpline-list">
-                <a href="tel:104" class="helpline-item os-btn">
+                <a href="tel:104" class="helpline-item">
                   <span class="helpline-num">104</span>
                   <span class="helpline-meta">
                     <strong>Arogya Seva Helpline</strong>
                     <small>Medical advice, free EDL medicine availability &amp; OPD grievance</small>
                   </span>
                 </a>
-                <a href="tel:108" class="helpline-item os-btn">
+                <a href="tel:108" class="helpline-item">
                   <span class="helpline-num">108</span>
                   <span class="helpline-meta">
                     <strong>Sanjeevani Express</strong>
                     <small>Emergency ambulance &amp; trauma transport</small>
                   </span>
                 </a>
-                <a href="tel:102" class="helpline-item os-btn">
+                <a href="tel:102" class="helpline-item">
                   <span class="helpline-num">102</span>
                   <span class="helpline-meta">
                     <strong>Mahtari Express</strong>
@@ -244,26 +244,26 @@
             </article>
 
             <article class="guide-card">
-              <h2 class="guide-title" data-i18n="guide_counter_title">VERIFYING FREE EDL MEDICINES AT HOSPITAL COUNTERS</h2>
+              <h2 class="guide-title" data-i18n="guide_counter_title">Verifying Free EDL Medicines at Hospital Counters</h2>
               <ol class="guide-steps">
                 <li>Carry your valid Government Hospital <strong>OPD Slip / Prescription</strong> issued by the duty medical officer.</li>
                 <li>Ask the dispensary counter for the <strong>CGMSC Essential Drug List (EDL)</strong> generic salt written on your slip—all EDL items are 100% free of cost.</li>
-                <li>If a specific brand/strength is out of stock at a PHC/CHC, ask the pharmacist about <strong>Same-Salt Equivalents</strong> or check the nearest District Hospital using Tab 1.</li>
+                <li>If a specific strength is out of stock at a PHC/CHC, ask the pharmacist about <strong>Same-Salt Equivalents</strong> or check the nearest District Hospital in Tab 1.</li>
                 <li>Report persistent denial of available EDL medicines to <strong>104 Arogya Seva</strong> with your facility name and OPD slip number.</li>
               </ol>
             </article>
 
             <article class="guide-card guide-card-wide">
-              <h2 class="guide-title" data-i18n="guide_calc_title">INTERACTIVE DPDMIS PACK-TO-UNIT CALCULATOR</h2>
+              <h2 class="guide-title" data-i18n="guide_calc_title">DPDMIS Pack-to-Unit Calculator</h2>
               <p class="guide-desc" data-i18n="guide_calc_desc">DPDMIS warehouses report stock in packs/boxes. Tablets &amp; Capsules multiply by 100 units/pack; Syrups, Drops, Injections &amp; IV fluids count 1:1.</p>
               <div class="calc-box">
                 <div class="calc-field">
-                  <label for="calcPackInput" class="control-label">PACKS IN DPDMIS:</label>
-                  <input type="number" id="calcPackInput" class="os-input" value="45" min="0" max="999999">
+                  <label for="calcPackInput" class="control-label">Packs in DPDMIS</label>
+                  <input type="number" id="calcPackInput" class="input" value="45" min="0" max="999999">
                 </div>
                 <div class="calc-field">
-                  <label for="calcFormSelect" class="control-label">DOSAGE FORM:</label>
-                  <select id="calcFormSelect" class="os-select">
+                  <label for="calcFormSelect" class="control-label">Dosage Form</label>
+                  <select id="calcFormSelect" class="select">
                     <option value="100">Tablets / Capsules (× 100 per pack)</option>
                     <option value="1">Syrup / Drops / IV / Injection (× 1 per unit)</option>
                   </select>
@@ -280,74 +280,74 @@
       <!-- Printable OPD Slip Header (visible only in @media print) -->
       <section class="print-only-section" id="printSlipSection" aria-hidden="true"></section>
 
-      <!-- Bottom Two-Pane Windows 95 Sunken Status Bar -->
-      <footer class="os-statusbar">
-        <div class="status-pane status-pane-left" data-i18n="disclaimer_text">
-          UNOFFICIAL CITIZEN UTILITY — Built for public accessibility using open data from CGMSCL &amp; DPDMIS. Not an official government portal. Always verify critical medicine availability directly at your nearest government hospital or health center.
+      <!-- Bottom Footer Bar -->
+      <footer class="app-footer">
+        <div class="footer-disclaimer" data-i18n="disclaimer_text">
+          Unofficial Citizen Utility — Built for public accessibility using open data from CGMSCL &amp; DPDMIS. Not an official government portal. Always verify critical medicine availability directly at your nearest government hospital or health center.
         </div>
-        <button type="button" class="status-pane status-pane-right os-btn-bevel" id="aboutProjectBtn">
-          ⚙ HOBBY CIVIC-TECH PROJECT | OPEN SOURCE · CHHATTISGARH
+        <button type="button" class="btn btn-secondary btn-sm" id="aboutProjectBtn">
+          About Open-Source Project
         </button>
       </footer>
     </main>
   </div>
 
   <!-- Toast Notification -->
-  <div class="os-toast" id="toastBanner" role="status" aria-live="polite" hidden></div>
+  <div class="app-toast" id="toastBanner" role="status" aria-live="polite" hidden></div>
 
   <!-- MODAL 1: PRESCRIPTION BASKET ("CHECK FULL OPD SLIP") -->
-  <div class="os-modal-backdrop" id="basketModal" role="dialog" aria-modal="true" aria-labelledby="basketModalTitle" hidden>
-    <div class="os-modal-window">
-      <header class="os-titlebar">
-        <span class="titlebar-text" id="basketModalTitle">CHECK FULL OPD SLIP — PRESCRIPTION BASKET</span>
-        <button type="button" class="os-btn os-btn-sm modal-close-btn" data-close-modal="basketModal" aria-label="Close modal">✕</button>
+  <div class="modal-backdrop" id="basketModal" role="dialog" aria-modal="true" aria-labelledby="basketModalTitle" hidden>
+    <div class="modal-card">
+      <header class="modal-header">
+        <h2 class="modal-title" id="basketModalTitle">OPD Prescription Slip — Hospital Match</h2>
+        <button type="button" class="btn btn-ghost btn-sm modal-close-btn" data-close-modal="basketModal" aria-label="Close modal">✕</button>
       </header>
-      <div class="os-modal-body" id="basketModalBody"></div>
-      <footer class="os-modal-footer">
-        <button type="button" class="os-btn" id="clearBasketBtn">CLEAR SLIP</button>
-        <button type="button" class="os-btn" id="copyBasketBtn">📋 COPY SUMMARY</button>
-        <button type="button" class="os-btn os-btn-primary" id="printModalSlipBtn">🖨 PRINT OPD SLIP</button>
-        <button type="button" class="os-btn modal-close-btn" data-close-modal="basketModal">CLOSE</button>
+      <div class="modal-body" id="basketModalBody"></div>
+      <footer class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="clearBasketBtn">Clear Slip</button>
+        <button type="button" class="btn btn-secondary" id="copyBasketBtn">Copy Summary</button>
+        <button type="button" class="btn btn-primary" id="printModalSlipBtn">Print OPD Slip</button>
+        <button type="button" class="btn btn-secondary modal-close-btn" data-close-modal="basketModal">Close</button>
       </footer>
     </div>
   </div>
 
   <!-- MODAL 2: WATCHLIST ALERTS -->
-  <div class="os-modal-backdrop" id="watchlistModal" role="dialog" aria-modal="true" aria-labelledby="watchlistModalTitle" hidden>
-    <div class="os-modal-window">
-      <header class="os-titlebar">
-        <span class="titlebar-text" id="watchlistModalTitle">★ SAVED WATCHLIST ALERTS</span>
-        <button type="button" class="os-btn os-btn-sm modal-close-btn" data-close-modal="watchlistModal" aria-label="Close modal">✕</button>
+  <div class="modal-backdrop" id="watchlistModal" role="dialog" aria-modal="true" aria-labelledby="watchlistModalTitle" hidden>
+    <div class="modal-card">
+      <header class="modal-header">
+        <h2 class="modal-title" id="watchlistModalTitle">★ Saved Watchlist</h2>
+        <button type="button" class="btn btn-ghost btn-sm modal-close-btn" data-close-modal="watchlistModal" aria-label="Close modal">✕</button>
       </header>
-      <div class="os-modal-body" id="watchlistModalBody"></div>
-      <footer class="os-modal-footer">
-        <button type="button" class="os-btn" id="clearWatchlistBtn">CLEAR WATCHLIST</button>
-        <button type="button" class="os-btn modal-close-btn" data-close-modal="watchlistModal">CLOSE</button>
+      <div class="modal-body" id="watchlistModalBody"></div>
+      <footer class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="clearWatchlistBtn">Clear Watchlist</button>
+        <button type="button" class="btn btn-primary modal-close-btn" data-close-modal="watchlistModal">Close</button>
       </footer>
     </div>
   </div>
 
-  <!-- MODAL 3: ABOUT THIS HOBBY PROJECT -->
-  <div class="os-modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle" hidden>
-    <div class="os-modal-window">
-      <header class="os-titlebar">
-        <span class="titlebar-text" id="aboutModalTitle">ABOUT THIS HOBBY PROJECT — CGMSC CITIZEN TERMINAL v3.0</span>
-        <button type="button" class="os-btn os-btn-sm modal-close-btn" data-close-modal="aboutModal" aria-label="Close modal">✕</button>
+  <!-- MODAL 3: ABOUT THIS PROJECT -->
+  <div class="modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle" hidden>
+    <div class="modal-card">
+      <header class="modal-header">
+        <h2 class="modal-title" id="aboutModalTitle">About CGMSC Citizen Health Portal</h2>
+        <button type="button" class="modal-close-btn btn btn-ghost btn-sm" data-close-modal="aboutModal" aria-label="Close modal">✕</button>
       </header>
-      <div class="os-modal-body">
+      <div class="modal-body">
         <div class="about-box">
-          <p><strong>CGMSC Citizen Terminal v3.0</strong> is an independent, open-source civic-tech hobby project built to make Chhattisgarh public hospital Essential Drug List (EDL) stock easier to read on low-bandwidth connections and mobile phones.</p>
-          <h4>How the Architecture Works</h4>
+          <p><strong>CGMSC Citizen Health Portal</strong> is an independent, open-source civic-tech project built to make Chhattisgarh public hospital Essential Drug List (EDL) stock fast and easy to check on mobile phones.</p>
+          <h4>How It Works</h4>
           <ul>
-            <li><strong>Zero-Build Static Frontend:</strong> Pure HTML5, CSS custom properties, and modular vanilla JS (works offline over <code>file://</code> and on GitHub Pages).</li>
-            <li><strong>Automated Daily Sync:</strong> A fault-tolerant Python scraper (<code>scripts/update_data.py</code>) runs via GitHub Actions at 6:00 AM IST daily, updating <code>data/cgmsc_data.json</code> atomically only when valid rows are parsed.</li>
+            <li><strong>Offline-First Static Web App:</strong> Pure HTML5, CSS, and vanilla JS that works both on GitHub Pages and offline over <code>file://</code>.</li>
+            <li><strong>Automated Daily Sync:</strong> A Python scraper (<code>scripts/update_data.py</code>) runs via GitHub Actions at 6:00 AM IST daily, updating <code>data/cgmsc_data.json</code> atomically.</li>
             <li><strong>Pack-to-Unit Normalization:</strong> DPDMIS tablet/capsule packs are normalized at <code>1 Pack = 100 Units</code>, while syrups, drops, injections, and IV fluids are counted <code>1:1</code>.</li>
           </ul>
-          <p class="about-note">Inspect, fork, or contribute new PHCs/CHCs and districts on GitHub! Always verify critical medicine availability directly at the hospital dispensary counter.</p>
+          <p class="about-note">Inspect, fork, or contribute new PHCs/CHCs and districts on GitHub. Always verify critical medicine availability at the hospital dispensary counter.</p>
         </div>
       </div>
-      <footer class="os-modal-footer">
-        <button type="button" class="os-btn os-btn-primary modal-close-btn" data-close-modal="aboutModal">OK</button>
+      <footer class="modal-footer">
+        <button type="button" class="btn btn-primary modal-close-btn" data-close-modal="aboutModal">Done</button>
       </footer>
     </div>
   </div>
