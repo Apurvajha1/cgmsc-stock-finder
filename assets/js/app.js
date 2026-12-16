@@ -16,6 +16,7 @@
     edlSearch: "",
     lang: "en",
     theme: "modern",
+    visibleLimit: 8,
     basket: [],
     watchlist: []
   };
@@ -227,11 +228,11 @@
       }
       state.basket.push(code);
       CGMSC.Audio.chime();
-      CGMSC.UI.showToast("Added " + code + " to OPD Slip (" + state.basket.length + "/6)");
+      CGMSC.UI.showToast("Added " + code + " to My Medicine List (" + state.basket.length + "/6)");
     } else {
       state.basket.splice(idx, 1);
       CGMSC.Audio.click();
-      CGMSC.UI.showToast("Removed " + code + " from OPD Slip");
+      CGMSC.UI.showToast("Removed " + code + " from My Medicine List");
     }
     CGMSC.Data.safeSetJson(CGMSC.Data.STORAGE_KEYS.basket, state.basket);
     updateCounters();
@@ -264,6 +265,7 @@
   }
 
   function resetAllTab1Filters() {
+    state.visibleLimit = 8;
     state.facility = "ALL";
     state.facilityTypeFilter = "ALL";
     state.statusFilter = "ALL";
@@ -320,6 +322,7 @@
       distSelect.addEventListener("change", function (e) {
         state.district = e.target.value || "ALL";
         state.facility = "ALL";
+        state.visibleLimit = 8;
         CGMSC.Data.safeSetStorage(CGMSC.Data.STORAGE_KEYS.district, state.district);
         CGMSC.Audio.click();
         refreshAllViews();
@@ -330,6 +333,7 @@
     if (facSelect) {
       facSelect.addEventListener("change", function (e) {
         state.facility = e.target.value || "ALL";
+        state.visibleLimit = 8;
         CGMSC.Audio.click();
         refreshTab1();
       });
@@ -342,6 +346,7 @@
         clearTimeout(searchTimer);
         searchTimer = setTimeout(function () {
           state.search = val;
+          state.visibleLimit = 8;
           refreshTab1();
         }, 120);
       });
@@ -352,6 +357,7 @@
       clearSearchBtn.addEventListener("click", function () {
         searchInput.value = "";
         state.search = "";
+        state.visibleLimit = 8;
         CGMSC.Audio.click();
         refreshTab1();
       });
@@ -371,6 +377,7 @@
         var btn = e.target.closest(".pill-btn");
         if (!btn) return;
         state.statusFilter = btn.getAttribute("data-status") || "ALL";
+        state.visibleLimit = 8;
         statusPills.querySelectorAll(".pill-btn").forEach(function (b) {
           b.classList.toggle("active", b === btn);
         });
@@ -385,6 +392,7 @@
         var btn = e.target.closest(".pill-btn");
         if (!btn) return;
         state.facilityTypeFilter = btn.getAttribute("data-fac-type") || "ALL";
+        state.visibleLimit = 8;
         typePills.querySelectorAll(".pill-btn").forEach(function (b) {
           b.classList.toggle("active", b === btn);
         });
@@ -403,10 +411,20 @@
           state.search = term;
           if (searchInput) searchInput.value = term;
         }
+        state.visibleLimit = 8;
         CGMSC.Audio.click();
         refreshTab1();
       });
     });
+
+    var loadMoreBtn = document.getElementById("loadMoreBtn");
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener("click", function () {
+        state.visibleLimit += 12;
+        CGMSC.Audio.click();
+        refreshTab1();
+      });
+    }
 
     document.querySelectorAll(".data-table th.sortable").forEach(function (th) {
       th.addEventListener("click", function () {
@@ -461,6 +479,7 @@
         } else if (act === "jump-drug") {
           var code = actionBtn.getAttribute("data-code") || "";
           state.search = code;
+          state.visibleLimit = 8;
           state.statusFilter = "ALL";
           if (searchInput) searchInput.value = code;
           switchTab("1");
@@ -468,6 +487,7 @@
         } else if (act === "jump-facility") {
           var facId = actionBtn.getAttribute("data-facility") || "ALL";
           state.facility = facId;
+          state.visibleLimit = 8;
           state.search = "";
           if (searchInput) searchInput.value = "";
           CGMSC.UI.populateFacilitySelect(facSelect, CGMSC.Data.getFacilitiesByDistrict(state.district), state.facility, state.lang);
@@ -538,11 +558,11 @@
       copyBasketBtn.addEventListener("click", function () {
         var txt = CGMSC.UI.buildBasketShareText(state.district, state.basket, state.lang);
         if (!txt) {
-          CGMSC.UI.showToast("Add medicines to your OPD Slip first");
+          CGMSC.UI.showToast("Add medicines to My Medicine List first");
           return;
         }
         CGMSC.Audio.chime();
-        CGMSC.UI.copyText(txt, "OPD Slip summary copied!");
+        CGMSC.UI.copyText(txt, "Medicine List summary copied!");
       });
     }
 

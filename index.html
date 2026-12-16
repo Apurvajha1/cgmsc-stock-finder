@@ -51,7 +51,7 @@
       </section>
 
       <!-- Simple District & Slip Bar -->
-      <section class="control-bar" aria-label="District and OPD Slip Controls">
+      <section class="control-bar" aria-label="District and Medicine List Controls">
         <div class="control-group control-district">
           <label for="globalDistrictSelect" class="control-label" data-i18n="label_district">Your District</label>
           <select id="globalDistrictSelect" class="select"></select>
@@ -59,12 +59,12 @@
 
         <div class="control-actions">
           <button type="button" class="btn btn-primary" id="basketBtn">
-            <span data-i18n="btn_slip">My OPD Slip</span> (<span id="basketCount">0</span>)
+            <span data-i18n="btn_slip">My Medicine List</span> (<span id="basketCount">0</span>)
           </button>
           <button type="button" class="btn btn-secondary" id="watchlistBtn">
             <span data-i18n="btn_saved">★ Saved</span> (<span id="watchlistCount">0</span>)
           </button>
-          <button type="button" class="btn btn-secondary" id="printSlipBtn" data-i18n="btn_print">Print Slip</button>
+          <button type="button" class="btn btn-secondary" id="printSlipBtn" data-i18n="btn_print">Print List</button>
           <button type="button" class="btn btn-secondary" id="exportCsvBtn" data-i18n="btn_csv">Export CSV</button>
         </div>
       </section>
@@ -141,6 +141,10 @@
           <!-- Clean Medicine Availability Cards (Both Desktop & Mobile) -->
           <div class="results-summary-bar" id="resultsSummaryBar"></div>
           <div class="medicine-cards-grid" id="stockCardsContainer"></div>
+
+          <div class="load-more-wrap" id="loadMoreWrap" hidden>
+            <button type="button" class="btn btn-secondary" id="loadMoreBtn">Show More</button>
+          </div>
 
           <div id="stockEmptyState" class="empty-state" hidden>
             <p data-i18n="empty_stock">No medicines found for your current search or filters.</p>
@@ -257,14 +261,14 @@
   <div class="modal-backdrop" id="basketModal" role="dialog" aria-modal="true" aria-labelledby="basketModalTitle" hidden>
     <div class="modal-card">
       <header class="modal-header">
-        <h2 class="modal-title" id="basketModalTitle">My OPD Slip — Best Hospitals Nearby</h2>
+        <h2 class="modal-title" id="basketModalTitle">Which Hospital Has All Your Medicines?</h2>
         <button type="button" class="btn btn-ghost btn-sm modal-close-btn" data-close-modal="basketModal" aria-label="Close modal">✕</button>
       </header>
       <div class="modal-body" id="basketModalBody"></div>
       <footer class="modal-footer">
-        <button type="button" class="btn btn-secondary" id="clearBasketBtn">Clear Slip</button>
+        <button type="button" class="btn btn-secondary" id="clearBasketBtn">Clear List</button>
         <button type="button" class="btn btn-secondary" id="copyBasketBtn">Copy Summary</button>
-        <button type="button" class="btn btn-primary" id="printModalSlipBtn">Print Slip</button>
+        <button type="button" class="btn btn-primary" id="printModalSlipBtn">Print List</button>
         <button type="button" class="btn btn-secondary modal-close-btn" data-close-modal="basketModal">Close</button>
       </footer>
     </div>

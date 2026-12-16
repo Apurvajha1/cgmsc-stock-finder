@@ -12,9 +12,9 @@
       label_search: "What medicine are you looking for?",
       label_quick_search: "Popular:",
       label_edl_search: "Search Free Medicine List",
-      btn_slip: "My OPD Slip",
+      btn_slip: "My Medicine List",
       btn_saved: "★ Saved",
-      btn_print: "Print Slip",
+      btn_print: "Print List",
       btn_csv: "Export CSV",
       tab_1: "Find Medicine",
       tab_2: "All 50 Free Drugs",
@@ -45,9 +45,9 @@
       label_search: "आपको कौन-सी दवा चाहिए?",
       label_quick_search: "प्रमुख:",
       label_edl_search: "मुफ्त दवा सूची खोजें",
-      btn_slip: "मेरी OPD पर्ची",
+      btn_slip: "मेरी दवा सूची",
       btn_saved: "★ सहेजे गए",
-      btn_print: "पर्ची प्रिंट",
+      btn_print: "सूची प्रिंट",
       btn_csv: "CSV डाउनलोड",
       tab_1: "दवा खोजें",
       tab_2: "सभी 50 मुफ्त दवाएं",
@@ -255,11 +255,14 @@
     var cardsContainer = document.getElementById("stockCardsContainer");
     var summaryBar = document.getElementById("resultsSummaryBar");
     var emptyState = document.getElementById("stockEmptyState");
+    var loadMoreWrap = document.getElementById("loadMoreWrap");
+    var loadMoreBtn = document.getElementById("loadMoreBtn");
     if (!cardsContainer || !emptyState) return;
 
     if (rows.length === 0) {
       cardsContainer.innerHTML = "";
       if (summaryBar) summaryBar.textContent = "";
+      if (loadMoreWrap) loadMoreWrap.hidden = true;
       emptyState.hidden = false;
       return;
     }
@@ -267,11 +270,23 @@
     emptyState.hidden = true;
     var lang = state.lang;
     var publishedLabel = formatIstTimestamp(getPublishedTimestampRaw());
-    var maxRender = 60;
-    var sliced = rows.slice(0, maxRender);
+    var limit = state.visibleLimit || 8;
+    var sliced = rows.slice(0, limit);
 
     if (summaryBar) {
-      summaryBar.textContent = (lang === "hi" ? "दिखाए जा रहे परिणाम: " : "Showing ") + sliced.length + (rows.length > maxRender ? " of " + rows.length : "") + (lang === "hi" ? " दवा रिकॉर्ड" : " medicine results");
+      summaryBar.textContent = (lang === "hi" ? "दिखाए जा रहे परिणाम: " : "Showing ") + sliced.length + (rows.length > sliced.length ? " of " + rows.length : "") + (lang === "hi" ? " दवा रिकॉर्ड" : " medicine results");
+    }
+
+    if (loadMoreWrap && loadMoreBtn) {
+      var remaining = rows.length - sliced.length;
+      if (remaining > 0) {
+        loadMoreWrap.hidden = false;
+        loadMoreBtn.textContent = lang === "hi"
+          ? "और दिखाएं (" + remaining + " बाकी)"
+          : "Show More (" + remaining + " more)";
+      } else {
+        loadMoreWrap.hidden = true;
+      }
     }
 
     var basketSet = {};
@@ -314,7 +329,7 @@
           "<span><strong>" + escapeHtml(t(lang, "published_prefix")) + "</strong>" + escapeHtml(publishedLabel) + "</span>" +
         "</div>" +
         '<div class="row-actions">' +
-          '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ In Slip" : "+ Add to Slip") + "</button>" +
+          '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ Added" : "+ My List") + "</button>" +
           '<button type="button" class="btn btn-secondary btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '">' + (inWatch ? "★ Saved" : "☆ Save") + "</button>" +
           '<button type="button" class="btn btn-secondary btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '">📋 Share</button>' +
         "</div>" +
@@ -407,7 +422,7 @@
     var body = document.getElementById("basketModalBody");
     if (!body) return;
     if (!basketCodes || basketCodes.length === 0) {
-      body.innerHTML = '<p>Your OPD Slip is empty. Tap <strong>+ Add to Slip</strong> on any medicine to check which hospital has all your medicines in stock.</p>';
+      body.innerHTML = '<p>Your Medicine List is empty. Tap <strong>+ My List</strong> on any medicine card to check which nearby hospital has all your medicines in stock at once.</p>';
       return;
     }
 
@@ -439,7 +454,7 @@
     if (!basketCodes || basketCodes.length === 0) return "";
     var ranked = CGMSC.Data.rankFacilitiesForBasket(districtId, basketCodes);
     var top = ranked[0];
-    var lines = ["CGMSC Medicine Finder — OPD Slip (" + basketCodes.length + " medicines)"];
+    var lines = ["CGMSC Medicine Finder — My Medicine List (" + basketCodes.length + " medicines)"];
     basketCodes.forEach(function (c) {
       var d = CGMSC.Data.getEdlByCode(c);
       lines.push("• " + (d ? (lang === "hi" ? d.name_hi : d.name_en) : c));
@@ -502,7 +517,7 @@
       return "<tr><td>" + escapeHtml(lang === "hi" ? r.drug.name_hi : r.drug.name_en) + "</td><td>" + escapeHtml(r.facility.name_en) + "</td><td>" + formatNumber(r.total_units) + " " + escapeHtml(r.drug.unit_label) + "</td><td>" + escapeHtml(t(lang, "status_" + r.status)) + "</td><td>" + escapeHtml(facUpd) + "</td></tr>";
     }).join("");
 
-    sec.innerHTML = "<h1>CGMSC Medicine Finder — OPD Availability Slip</h1>" +
+    sec.innerHTML = "<h1>CGMSC Medicine Finder — Medicine Availability List</h1>" +
       "<p><strong>District:</strong> " + escapeHtml(distLabel) + " · <strong>Data Published:</strong> " + escapeHtml(publishedLabel) + " · <strong>Printed:</strong> " + escapeHtml(new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })) + " IST</p>" +
       "<table><thead><tr><th>Medicine</th><th>Hospital / Center</th><th>Available Stock</th><th>Status</th><th>Facility Updated</th></tr></thead><tbody>" + trs + "</tbody></table>" +
       "<p><small>Unofficial Citizen Utility using open CGMSCL / DPDMIS data. Verify critical stock at hospital OPD counter.</small></p>";

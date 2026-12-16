@@ -8,10 +8,10 @@
     "app_name": "CGMSC Medicine Finder",
     "source": "CGMSCL / DPDMIS Open Snapshot",
     "last_updated": "2026-12-16T06:00:00+05:30",
-    "published_at": "2026-12-16T14:15:00+05:30",
+    "published_at": "2026-12-16T14:25:00+05:30",
     "total_edl": 50,
-    "total_facilities": 24,
-    "total_records": 1171
+    "total_facilities": 36,
+    "total_records": 1731
   },
   "districts": [
     {
@@ -96,6 +96,28 @@
       "last_updated_at": "2026-12-16T09:55:00+05:30"
     },
     {
+      "id": "KOR-CHC-03",
+      "district_id": "korba",
+      "name_en": "CHC Kartala",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, करतला",
+      "type": "CHC",
+      "block": "Kartala",
+      "distance_km_from_hq": 34,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:05:00+05:30"
+    },
+    {
+      "id": "KOR-CHC-04",
+      "district_id": "korba",
+      "name_en": "CHC Podi Uproda",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, पोड़ी उपरोड़ा",
+      "type": "CHC",
+      "block": "Podi Uproda",
+      "distance_km_from_hq": 52,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:45:00+05:30"
+    },
+    {
       "id": "KOR-PHC-01",
       "district_id": "korba",
       "name_en": "PHC Banki Mongra",
@@ -116,6 +138,28 @@
       "distance_km_from_hq": 24,
       "opd_hours": "09:00–14:00",
       "last_updated_at": "2026-12-16T09:30:00+05:30"
+    },
+    {
+      "id": "KOR-PHC-03",
+      "district_id": "korba",
+      "name_en": "PHC Hardibazar",
+      "name_hi": "प्राथमिक स्वास्थ्य केंद्र, हरदीबाजार",
+      "type": "PHC",
+      "block": "Pali",
+      "distance_km_from_hq": 26,
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T10:20:00+05:30"
+    },
+    {
+      "id": "KOR-PHC-04",
+      "district_id": "korba",
+      "name_en": "PHC Balco Nagar",
+      "name_hi": "प्राथमिक स्वास्थ्य केंद्र, बालको नगर",
+      "type": "PHC",
+      "block": "Korba",
+      "distance_km_from_hq": 11,
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T11:00:00+05:30"
     },
     {
       "id": "RPR-DDW-01",
@@ -149,6 +193,28 @@
       "distance_km_from_hq": 28,
       "opd_hours": "09:00–14:00 (24x7 Emergency)",
       "last_updated_at": "2026-12-16T10:05:00+05:30"
+    },
+    {
+      "id": "RPR-CHC-02",
+      "district_id": "raipur",
+      "name_en": "CHC Arang",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, आरंग",
+      "type": "CHC",
+      "block": "Arang",
+      "distance_km_from_hq": 36,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:30:00+05:30"
+    },
+    {
+      "id": "RPR-CHC-03",
+      "district_id": "raipur",
+      "name_en": "CHC Tilda-Neora",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, तिल्दा-नेवरा",
+      "type": "CHC",
+      "block": "Tilda",
+      "distance_km_from_hq": 46,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:50:00+05:30"
     },
     {
       "id": "RPR-PHC-01",
@@ -195,6 +261,28 @@
       "last_updated_at": "2026-12-16T10:25:00+05:30"
     },
     {
+      "id": "BSP-CHC-02",
+      "district_id": "bilaspur",
+      "name_en": "CHC Kota",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, कोटा",
+      "type": "CHC",
+      "block": "Kota",
+      "distance_km_from_hq": 32,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:12:00+05:30"
+    },
+    {
+      "id": "BSP-PHC-01",
+      "district_id": "bilaspur",
+      "name_en": "PHC Ratanpur",
+      "name_hi": "प्राथमिक स्वास्थ्य केंद्र, रतनपुर",
+      "type": "PHC",
+      "block": "Kota",
+      "distance_km_from_hq": 25,
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T09:40:00+05:30"
+    },
+    {
       "id": "DRG-DDW-01",
       "district_id": "durg",
       "name_en": "District Drug Warehouse, Durg",
@@ -228,6 +316,28 @@
       "last_updated_at": "2026-12-16T09:50:00+05:30"
     },
     {
+      "id": "DRG-CHC-02",
+      "district_id": "durg",
+      "name_en": "CHC Dhamdha",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, धमधा",
+      "type": "CHC",
+      "block": "Dhamdha",
+      "distance_km_from_hq": 34,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:18:00+05:30"
+    },
+    {
+      "id": "DRG-PHC-01",
+      "district_id": "durg",
+      "name_en": "PHC Bhilai-3 (Charoda)",
+      "name_hi": "प्राथमिक स्वास्थ्य केंद्र, भिलाई-3 (चरोदा)",
+      "type": "PHC",
+      "block": "Patan",
+      "distance_km_from_hq": 16,
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T10:50:00+05:30"
+    },
+    {
       "id": "RJN-DDW-01",
       "district_id": "rajnandgaon",
       "name_en": "District Drug Warehouse, Rajnandgaon",
@@ -259,6 +369,17 @@
       "distance_km_from_hq": 36,
       "opd_hours": "09:00–14:00 (24x7 Emergency)",
       "last_updated_at": "2026-12-16T10:10:00+05:30"
+    },
+    {
+      "id": "RJN-CHC-02",
+      "district_id": "rajnandgaon",
+      "name_en": "CHC Chhuria",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, छुरिया",
+      "type": "CHC",
+      "block": "Chhuria",
+      "distance_km_from_hq": 42,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:35:00+05:30"
     },
     {
       "id": "SRG-DDW-01",
@@ -314,6 +435,17 @@
       "distance_km_from_hq": 10,
       "opd_hours": "09:00–14:00 (24x7 Emergency)",
       "last_updated_at": "2026-12-16T11:15:00+05:30"
+    },
+    {
+      "id": "BST-CHC-01",
+      "district_id": "bastar",
+      "name_en": "CHC Tokapal",
+      "name_hi": "सामुदायिक स्वास्थ्य केंद्र, तोकापाल",
+      "type": "CHC",
+      "block": "Tokapal",
+      "distance_km_from_hq": 22,
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:50:00+05:30"
     }
   ],
   "edl": [
@@ -4170,10 +4302,10 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "KOR-PHC-01",
+      "facility_id": "KOR-CHC-03",
       "edl_code": "EDL-001",
       "qty_packs": 0,
-      "reorder_level": 15,
+      "reorder_level": 30,
       "trend_7d": [
         5,
         5,
@@ -4186,52 +4318,1652 @@
       "status": "OUT_OF_STOCK"
     },
     {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-002",
+      "qty_packs": 95,
+      "reorder_level": 40,
+      "trend_7d": [
+        102,
+        99,
+        82,
+        82,
+        85,
+        93,
+        95
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-003",
+      "qty_packs": 90,
+      "reorder_level": 30,
+      "trend_7d": [
+        100,
+        103,
+        100,
+        94,
+        97,
+        98,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-004",
+      "qty_packs": 7,
+      "reorder_level": 30,
+      "trend_7d": [
+        6,
+        7,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-005",
+      "qty_packs": 86,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        87,
+        88,
+        82,
+        91,
+        91,
+        86
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-006",
+      "qty_packs": 89,
+      "reorder_level": 40,
+      "trend_7d": [
+        98,
+        98,
+        92,
+        75,
+        79,
+        92,
+        89
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-007",
+      "qty_packs": 132,
+      "reorder_level": 30,
+      "trend_7d": [
+        126,
+        131,
+        146,
+        118,
+        131,
+        148,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-008",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-009",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        90,
+        83,
+        93,
+        105,
+        100,
+        94,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-010",
+      "qty_packs": 15,
+      "reorder_level": 30,
+      "trend_7d": [
+        17,
+        12,
+        16,
+        13,
+        14,
+        15,
+        15
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-011",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        104,
+        104,
+        86,
+        81,
+        80,
+        105,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-012",
+      "qty_packs": 81,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        92,
+        94,
+        89,
+        69,
+        74,
+        81
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-013",
+      "qty_packs": 21,
+      "reorder_level": 30,
+      "trend_7d": [
+        20,
+        20,
+        18,
+        23,
+        18,
+        22,
+        21
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-014",
+      "qty_packs": 114,
+      "reorder_level": 30,
+      "trend_7d": [
+        127,
+        111,
+        100,
+        101,
+        98,
+        102,
+        114
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-015",
+      "qty_packs": 16,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        18,
+        13,
+        15,
+        17,
+        15,
+        16
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-016",
+      "qty_packs": 90,
+      "reorder_level": 40,
+      "trend_7d": [
+        94,
+        93,
+        95,
+        81,
+        82,
+        95,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-017",
+      "qty_packs": 120,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        113,
+        114,
+        116,
+        116,
+        114,
+        120
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-018",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        158,
+        149,
+        142,
+        129,
+        156,
+        144,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-019",
+      "qty_packs": 80,
+      "reorder_level": 30,
+      "trend_7d": [
+        92,
+        74,
+        86,
+        75,
+        93,
+        86,
+        80
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-020",
+      "qty_packs": 49,
+      "reorder_level": 30,
+      "trend_7d": [
+        55,
+        44,
+        50,
+        56,
+        52,
+        53,
+        49
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-021",
+      "qty_packs": 129,
+      "reorder_level": 30,
+      "trend_7d": [
+        111,
+        116,
+        118,
+        134,
+        127,
+        142,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-022",
+      "qty_packs": 98,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        87,
+        110,
+        83,
+        98,
+        105,
+        98
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-023",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        52,
+        70,
+        68,
+        62,
+        57,
+        53,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-024",
+      "qty_packs": 5,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-025",
+      "qty_packs": 118,
+      "reorder_level": 40,
+      "trend_7d": [
+        116,
+        116,
+        118,
+        136,
+        137,
+        123,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-026",
+      "qty_packs": 127,
+      "reorder_level": 30,
+      "trend_7d": [
+        118,
+        118,
+        146,
+        120,
+        117,
+        143,
+        127
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-027",
+      "qty_packs": 121,
+      "reorder_level": 30,
+      "trend_7d": [
+        132,
+        135,
+        117,
+        141,
+        128,
+        118,
+        121
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-028",
+      "qty_packs": 128,
+      "reorder_level": 40,
+      "trend_7d": [
+        117,
+        125,
+        133,
+        125,
+        126,
+        116,
+        128
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-029",
+      "qty_packs": 160,
+      "reorder_level": 40,
+      "trend_7d": [
+        160,
+        185,
+        146,
+        165,
+        170,
+        174,
+        160
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-030",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-031",
+      "qty_packs": 102,
+      "reorder_level": 30,
+      "trend_7d": [
+        90,
+        93,
+        117,
+        94,
+        119,
+        101,
+        102
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-032",
+      "qty_packs": 160,
+      "reorder_level": 40,
+      "trend_7d": [
+        173,
+        142,
+        142,
+        136,
+        160,
+        148,
+        160
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-033",
+      "qty_packs": 147,
+      "reorder_level": 30,
+      "trend_7d": [
+        170,
+        126,
+        168,
+        154,
+        135,
+        148,
+        147
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-034",
+      "qty_packs": 53,
+      "reorder_level": 30,
+      "trend_7d": [
+        59,
+        47,
+        58,
+        46,
+        54,
+        50,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-035",
+      "qty_packs": 74,
+      "reorder_level": 30,
+      "trend_7d": [
+        81,
+        78,
+        75,
+        71,
+        69,
+        84,
+        74
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-036",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
+        102,
+        95,
+        119,
+        104,
+        118,
+        103,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-037",
+      "qty_packs": 121,
+      "reorder_level": 30,
+      "trend_7d": [
+        120,
+        112,
+        110,
+        135,
+        110,
+        135,
+        121
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-038",
+      "qty_packs": 126,
+      "reorder_level": 30,
+      "trend_7d": [
+        143,
+        116,
+        140,
+        115,
+        116,
+        125,
+        126
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-039",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-040",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-041",
+      "qty_packs": 73,
+      "reorder_level": 30,
+      "trend_7d": [
+        67,
+        80,
+        78,
+        78,
+        72,
+        65,
+        73
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-042",
+      "qty_packs": 113,
+      "reorder_level": 30,
+      "trend_7d": [
+        96,
+        112,
+        129,
+        124,
+        104,
+        128,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-043",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-044",
+      "qty_packs": 103,
+      "reorder_level": 30,
+      "trend_7d": [
+        107,
+        113,
+        115,
+        95,
+        115,
+        90,
+        103
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-045",
+      "qty_packs": 45,
+      "reorder_level": 30,
+      "trend_7d": [
+        52,
+        44,
+        47,
+        40,
+        44,
+        45,
+        45
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-046",
+      "qty_packs": 20,
+      "reorder_level": 30,
+      "trend_7d": [
+        21,
+        19,
+        19,
+        23,
+        17,
+        17,
+        20
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-047",
+      "qty_packs": 8,
+      "reorder_level": 40,
+      "trend_7d": [
+        9,
+        8,
+        8,
+        7,
+        8,
+        7,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-048",
+      "qty_packs": 177,
+      "reorder_level": 40,
+      "trend_7d": [
+        159,
+        176,
+        175,
+        173,
+        204,
+        191,
+        177
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-049",
+      "qty_packs": 110,
+      "reorder_level": 40,
+      "trend_7d": [
+        95,
+        128,
+        99,
+        96,
+        121,
+        96,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-03",
+      "edl_code": "EDL-050",
+      "qty_packs": 99,
+      "reorder_level": 40,
+      "trend_7d": [
+        111,
+        85,
+        100,
+        88,
+        89,
+        96,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-001",
+      "qty_packs": 70,
+      "reorder_level": 30,
+      "trend_7d": [
+        67,
+        74,
+        67,
+        67,
+        80,
+        73,
+        70
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-002",
+      "qty_packs": 175,
+      "reorder_level": 40,
+      "trend_7d": [
+        164,
+        165,
+        185,
+        200,
+        193,
+        151,
+        175
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-003",
+      "qty_packs": 120,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        138,
+        103,
+        140,
+        108,
+        104,
+        120
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-004",
+      "qty_packs": 17,
+      "reorder_level": 30,
+      "trend_7d": [
+        18,
+        15,
+        15,
+        16,
+        16,
+        16,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-005",
+      "qty_packs": 84,
+      "reorder_level": 30,
+      "trend_7d": [
+        91,
+        84,
+        76,
+        97,
+        74,
+        73,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-006",
+      "qty_packs": 27,
+      "reorder_level": 40,
+      "trend_7d": [
+        29,
+        31,
+        25,
+        23,
+        25,
+        27,
+        27
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-007",
+      "qty_packs": 59,
+      "reorder_level": 30,
+      "trend_7d": [
+        50,
+        51,
+        64,
+        56,
+        64,
+        66,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-008",
+      "qty_packs": 120,
+      "reorder_level": 30,
+      "trend_7d": [
+        103,
+        102,
+        103,
+        113,
+        119,
+        105,
+        120
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-009",
+      "qty_packs": 21,
+      "reorder_level": 30,
+      "trend_7d": [
+        21,
+        18,
+        18,
+        22,
+        19,
+        18,
+        21
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-010",
+      "qty_packs": 67,
+      "reorder_level": 30,
+      "trend_7d": [
+        77,
+        72,
+        78,
+        70,
+        62,
+        70,
+        67
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-011",
+      "qty_packs": 88,
+      "reorder_level": 30,
+      "trend_7d": [
+        89,
+        84,
+        84,
+        81,
+        84,
+        87,
+        88
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-012",
+      "qty_packs": 123,
+      "reorder_level": 30,
+      "trend_7d": [
+        120,
+        142,
+        120,
+        119,
+        129,
+        139,
+        123
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-013",
+      "qty_packs": 87,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        97,
+        74,
+        100,
+        98,
+        77,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-014",
+      "qty_packs": 140,
+      "reorder_level": 30,
+      "trend_7d": [
+        162,
+        144,
+        124,
+        128,
+        135,
+        137,
+        140
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-015",
+      "qty_packs": 17,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        15,
+        16,
+        15,
+        18,
+        19,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-016",
+      "qty_packs": 133,
+      "reorder_level": 40,
+      "trend_7d": [
+        129,
+        140,
+        114,
+        122,
+        137,
+        124,
+        133
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-017",
+      "qty_packs": 124,
+      "reorder_level": 30,
+      "trend_7d": [
+        129,
+        123,
+        106,
+        110,
+        125,
+        136,
+        124
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-018",
+      "qty_packs": 61,
+      "reorder_level": 30,
+      "trend_7d": [
+        59,
+        56,
+        71,
+        60,
+        64,
+        55,
+        61
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-019",
+      "qty_packs": 78,
+      "reorder_level": 30,
+      "trend_7d": [
+        70,
+        71,
+        91,
+        79,
+        81,
+        71,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-020",
+      "qty_packs": 142,
+      "reorder_level": 30,
+      "trend_7d": [
+        126,
+        127,
+        128,
+        157,
+        152,
+        154,
+        142
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-021",
+      "qty_packs": 43,
+      "reorder_level": 30,
+      "trend_7d": [
+        43,
+        41,
+        42,
+        44,
+        49,
+        45,
+        43
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-022",
+      "qty_packs": 132,
+      "reorder_level": 30,
+      "trend_7d": [
+        135,
+        153,
+        145,
+        120,
+        145,
+        145,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-023",
+      "qty_packs": 11,
+      "reorder_level": 30,
+      "trend_7d": [
+        10,
+        10,
+        11,
+        12,
+        12,
+        11,
+        11
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-024",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        98,
+        81,
+        75,
+        81,
+        98,
+        86,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-025",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        91,
+        73,
+        89,
+        76,
+        89,
+        76,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-026",
+      "qty_packs": 117,
+      "reorder_level": 30,
+      "trend_7d": [
+        124,
+        122,
+        126,
+        136,
+        116,
+        128,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-027",
+      "qty_packs": 87,
+      "reorder_level": 30,
+      "trend_7d": [
+        94,
+        80,
+        85,
+        75,
+        82,
+        79,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-028",
+      "qty_packs": 65,
+      "reorder_level": 40,
+      "trend_7d": [
+        69,
+        57,
+        66,
+        57,
+        66,
+        68,
+        65
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-029",
+      "qty_packs": 184,
+      "reorder_level": 40,
+      "trend_7d": [
+        169,
+        170,
+        205,
+        175,
+        193,
+        193,
+        184
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-030",
+      "qty_packs": 143,
+      "reorder_level": 40,
+      "trend_7d": [
+        151,
+        166,
+        133,
+        163,
+        125,
+        147,
+        143
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-031",
+      "qty_packs": 6,
+      "reorder_level": 30,
+      "trend_7d": [
+        7,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-032",
+      "qty_packs": 183,
+      "reorder_level": 40,
+      "trend_7d": [
+        173,
+        163,
+        184,
+        162,
+        204,
+        196,
+        183
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-033",
+      "qty_packs": 142,
+      "reorder_level": 30,
+      "trend_7d": [
+        122,
+        137,
+        122,
+        145,
+        156,
+        140,
+        142
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-034",
+      "qty_packs": 102,
+      "reorder_level": 30,
+      "trend_7d": [
+        104,
+        108,
+        108,
+        108,
+        100,
+        87,
+        102
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-035",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        84,
+        89,
+        80,
+        92,
+        86,
+        73,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-036",
+      "qty_packs": 55,
+      "reorder_level": 30,
+      "trend_7d": [
+        51,
+        51,
+        50,
+        46,
+        50,
+        54,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-037",
+      "qty_packs": 41,
+      "reorder_level": 30,
+      "trend_7d": [
+        35,
+        40,
+        40,
+        36,
+        34,
+        45,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-038",
+      "qty_packs": 80,
+      "reorder_level": 30,
+      "trend_7d": [
+        68,
+        84,
+        84,
+        81,
+        70,
+        88,
+        80
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-039",
+      "qty_packs": 10,
+      "reorder_level": 30,
+      "trend_7d": [
+        10,
+        8,
+        10,
+        11,
+        11,
+        10,
+        10
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-040",
+      "qty_packs": 65,
+      "reorder_level": 30,
+      "trend_7d": [
+        64,
+        70,
+        69,
+        59,
+        74,
+        65,
+        65
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-041",
+      "qty_packs": 9,
+      "reorder_level": 30,
+      "trend_7d": [
+        8,
+        10,
+        9,
+        10,
+        7,
+        10,
+        9
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-043",
+      "qty_packs": 98,
+      "reorder_level": 30,
+      "trend_7d": [
+        100,
+        111,
+        104,
+        97,
+        83,
+        106,
+        98
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-044",
+      "qty_packs": 48,
+      "reorder_level": 30,
+      "trend_7d": [
+        40,
+        52,
+        52,
+        41,
+        49,
+        47,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-045",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        62,
+        53,
+        57,
+        57,
+        57,
+        62,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-046",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-047",
+      "qty_packs": 35,
+      "reorder_level": 40,
+      "trend_7d": [
+        40,
+        30,
+        35,
+        35,
+        37,
+        32,
+        35
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-048",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-049",
+      "qty_packs": 30,
+      "reorder_level": 40,
+      "trend_7d": [
+        26,
+        28,
+        26,
+        29,
+        35,
+        30,
+        30
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-CHC-04",
+      "edl_code": "EDL-050",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        75,
+        71,
+        81,
+        96,
+        91,
+        70,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 31,
+      "reorder_level": 15,
+      "trend_7d": [
+        33,
+        36,
+        34,
+        35,
+        30,
+        29,
+        31
+      ],
+      "status": "IN_STOCK"
+    },
+    {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-002",
-      "qty_packs": 36,
+      "qty_packs": 77,
       "reorder_level": 20,
       "trend_7d": [
-        38,
-        37,
-        31,
-        31,
-        32,
-        35,
-        36
+        76,
+        89,
+        88,
+        84,
+        84,
+        72,
+        77
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-003",
-      "qty_packs": 45,
+      "qty_packs": 42,
       "reorder_level": 15,
       "trend_7d": [
-        50,
-        51,
-        50,
+        42,
+        39,
+        42,
+        39,
         47,
-        48,
         49,
-        45
+        42
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-004",
-      "qty_packs": 4,
+      "qty_packs": 49,
       "reorder_level": 15,
       "trend_7d": [
-        4,
-        5,
-        4,
-        5,
-        5,
-        5,
-        4
+        55,
+        41,
+        42,
+        52,
+        48,
+        52,
+        49
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
@@ -4268,60 +6000,76 @@
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-007",
-      "qty_packs": 43,
+      "qty_packs": 8,
       "reorder_level": 15,
       "trend_7d": [
-        49,
-        43,
-        44,
-        41,
-        45,
-        45,
-        43
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        8
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-008",
-      "qty_packs": 29,
+      "qty_packs": 21,
       "reorder_level": 15,
       "trend_7d": [
-        32,
-        32,
-        30,
-        24,
-        25,
-        30,
-        29
+        19,
+        23,
+        19,
+        19,
+        22,
+        19,
+        21
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-009",
-      "qty_packs": 41,
+      "qty_packs": 27,
       "reorder_level": 15,
       "trend_7d": [
-        41,
-        45,
-        43,
-        39,
-        45,
-        35,
-        41
+        27,
+        26,
+        26,
+        24,
+        28,
+        25,
+        27
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-011",
+      "qty_packs": 26,
+      "reorder_level": 15,
+      "trend_7d": [
+        29,
+        26,
+        28,
+        26,
+        28,
+        29,
+        26
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-012",
       "qty_packs": 0,
       "reorder_level": 15,
       "trend_7d": [
         4,
         4,
-        4,
+        5,
         4,
         4,
         5,
@@ -4331,65 +6079,49 @@
     },
     {
       "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-012",
+      "edl_code": "EDL-013",
       "qty_packs": 46,
       "reorder_level": 15,
       "trend_7d": [
-        45,
+        42,
+        40,
         41,
-        46,
         52,
-        50,
-        47,
+        41,
+        43,
         46
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        4,
-        4,
-        4,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-014",
-      "qty_packs": 22,
+      "qty_packs": 52,
       "reorder_level": 15,
       "trend_7d": [
-        21,
-        21,
-        20,
-        19,
-        24,
-        25,
-        22
+        46,
+        52,
+        60,
+        51,
+        48,
+        49,
+        52
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-016",
-      "qty_packs": 41,
+      "qty_packs": 40,
       "reorder_level": 20,
       "trend_7d": [
-        39,
-        46,
-        45,
+        42,
         44,
+        43,
+        35,
+        43,
         36,
-        47,
-        41
+        40
       ],
       "status": "IN_STOCK"
     },
@@ -4428,144 +6160,144 @@
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-019",
-      "qty_packs": 52,
+      "qty_packs": 48,
       "reorder_level": 15,
       "trend_7d": [
         49,
-        49,
-        46,
-        57,
+        42,
+        48,
+        53,
+        48,
         44,
-        54,
-        52
+        48
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-021",
-      "qty_packs": 57,
+      "qty_packs": 7,
       "reorder_level": 15,
       "trend_7d": [
-        63,
-        55,
-        50,
-        50,
-        49,
-        51,
-        57
+        6,
+        6,
+        6,
+        8,
+        6,
+        7,
+        7
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-022",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        4,
-        5,
-        4,
-        5,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 49,
-      "reorder_level": 15,
-      "trend_7d": [
-        44,
-        49,
-        45,
-        56,
-        54,
-        50,
-        49
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 60,
-      "reorder_level": 15,
-      "trend_7d": [
-        69,
-        54,
-        56,
-        57,
-        58,
-        58,
-        60
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-026",
       "qty_packs": 55,
       "reorder_level": 15,
       "trend_7d": [
-        47,
-        61,
-        58,
-        55,
-        50,
+        62,
         60,
+        51,
+        48,
+        48,
+        63,
         55
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 51,
+      "edl_code": "EDL-023",
+      "qty_packs": 44,
       "reorder_level": 15,
       "trend_7d": [
-        52,
-        59,
+        39,
         47,
-        55,
-        48,
-        59,
-        51
+        42,
+        38,
+        51,
+        42,
+        44
       ],
       "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 30,
+      "reorder_level": 15,
+      "trend_7d": [
+        28,
+        31,
+        31,
+        32,
+        31,
+        33,
+        30
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        37,
+        33,
+        34,
+        41,
+        33,
+        34,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 8,
+      "reorder_level": 15,
+      "trend_7d": [
+        9,
+        9,
+        7,
+        7,
+        7,
+        6,
+        8
+      ],
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-028",
-      "qty_packs": 51,
+      "qty_packs": 7,
       "reorder_level": 20,
       "trend_7d": [
-        55,
-        57,
-        46,
-        52,
-        58,
-        55,
-        51
+        6,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-029",
-      "qty_packs": 68,
+      "qty_packs": 40,
       "reorder_level": 20,
       "trend_7d": [
-        60,
-        59,
-        61,
-        62,
-        70,
-        67,
-        68
+        47,
+        39,
+        39,
+        38,
+        39,
+        42,
+        40
       ],
       "status": "IN_STOCK"
     },
@@ -4588,194 +6320,194 @@
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-032",
-      "qty_packs": 69,
+      "qty_packs": 70,
       "reorder_level": 20,
       "trend_7d": [
-        78,
-        69,
+        68,
+        63,
+        72,
+        65,
         61,
-        77,
-        58,
         69,
-        69
+        70
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-033",
-      "qty_packs": 25,
+      "qty_packs": 35,
       "reorder_level": 15,
       "trend_7d": [
-        22,
-        23,
-        28,
-        28,
-        22,
-        27,
-        25
+        33,
+        32,
+        30,
+        30,
+        32,
+        34,
+        35
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-034",
-      "qty_packs": 55,
+      "qty_packs": 37,
       "reorder_level": 15,
       "trend_7d": [
-        46,
-        57,
-        49,
-        47,
-        63,
-        59,
-        55
+        40,
+        41,
+        35,
+        32,
+        42,
+        42,
+        37
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-036",
-      "qty_packs": 49,
+      "qty_packs": 32,
       "reorder_level": 15,
       "trend_7d": [
-        55,
-        45,
-        57,
-        57,
-        43,
-        56,
-        49
+        32,
+        28,
+        32,
+        37,
+        27,
+        33,
+        32
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-037",
-      "qty_packs": 25,
+      "qty_packs": 8,
       "reorder_level": 15,
       "trend_7d": [
-        26,
-        29,
-        24,
-        21,
-        27,
-        26,
-        25
+        8,
+        7,
+        8,
+        6,
+        7,
+        7,
+        8
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-038",
-      "qty_packs": 60,
+      "qty_packs": 47,
       "reorder_level": 15,
       "trend_7d": [
-        65,
-        67,
-        58,
-        70,
-        63,
-        58,
-        60
+        54,
+        50,
+        44,
+        47,
+        46,
+        46,
+        47
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-039",
-      "qty_packs": 39,
+      "qty_packs": 58,
       "reorder_level": 15,
       "trend_7d": [
-        35,
-        38,
-        40,
-        38,
-        38,
-        35,
-        39
+        67,
+        66,
+        52,
+        49,
+        51,
+        53,
+        58
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-041",
-      "qty_packs": 47,
+      "qty_packs": 13,
       "reorder_level": 15,
       "trend_7d": [
-        47,
-        54,
-        43,
-        48,
+        11,
+        14,
+        12,
+        11,
+        13,
+        14,
+        13
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 59,
+      "reorder_level": 15,
+      "trend_7d": [
+        68,
         50,
-        51,
-        47
+        63,
+        59,
+        56,
+        50,
+        59
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-043",
-      "qty_packs": 51,
+      "qty_packs": 49,
       "reorder_level": 15,
       "trend_7d": [
-        45,
-        46,
-        58,
         47,
-        59,
-        50,
-        51
+        48,
+        52,
+        55,
+        57,
+        46,
+        49
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-044",
-      "qty_packs": 47,
+      "qty_packs": 49,
       "reorder_level": 15,
       "trend_7d": [
-        50,
-        41,
-        41,
-        40,
+        48,
+        52,
+        45,
         47,
-        43,
-        47
+        57,
+        50,
+        49
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-046",
-      "qty_packs": 47,
+      "qty_packs": 0,
       "reorder_level": 15,
       "trend_7d": [
-        40,
-        53,
-        49,
-        43,
-        47,
-        50,
-        47
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
@@ -4783,8 +6515,8 @@
       "qty_packs": 0,
       "reorder_level": 20,
       "trend_7d": [
-        4,
         5,
+        4,
         4,
         5,
         4,
@@ -4796,114 +6528,114 @@
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-048",
-      "qty_packs": 7,
+      "qty_packs": 44,
       "reorder_level": 20,
       "trend_7d": [
-        7,
-        6,
-        6,
-        8,
-        7,
-        7,
-        7
+        45,
+        42,
+        38,
+        37,
+        39,
+        41,
+        44
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-01",
       "edl_code": "EDL-049",
-      "qty_packs": 32,
+      "qty_packs": 72,
       "reorder_level": 20,
       "trend_7d": [
-        34,
-        29,
-        33,
-        29,
-        32,
-        36,
-        32
+        67,
+        64,
+        75,
+        67,
+        74,
+        62,
+        72
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-001",
-      "qty_packs": 35,
+      "qty_packs": 60,
       "reorder_level": 15,
       "trend_7d": [
-        31,
-        33,
-        35,
-        35,
-        40,
-        30,
-        35
+        63,
+        59,
+        69,
+        51,
+        58,
+        65,
+        60
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-002",
-      "qty_packs": 39,
+      "qty_packs": 0,
       "reorder_level": 20,
       "trend_7d": [
-        39,
-        36,
-        33,
-        37,
-        34,
-        35,
-        39
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-003",
-      "qty_packs": 37,
+      "qty_packs": 28,
       "reorder_level": 15,
       "trend_7d": [
-        39,
-        38,
-        40,
-        41,
-        32,
-        43,
-        37
+        26,
+        29,
+        31,
+        28,
+        29,
+        24,
+        28
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-004",
-      "qty_packs": 53,
+      "qty_packs": 54,
       "reorder_level": 15,
       "trend_7d": [
-        49,
+        54,
         59,
         55,
-        45,
-        47,
-        48,
-        53
+        46,
+        60,
+        58,
+        54
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-006",
-      "qty_packs": 67,
+      "qty_packs": 0,
       "reorder_level": 20,
       "trend_7d": [
-        63,
-        71,
-        59,
-        62,
-        59,
-        57,
-        67
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
@@ -4940,78 +6672,382 @@
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-009",
-      "qty_packs": 55,
+      "qty_packs": 21,
       "reorder_level": 15,
       "trend_7d": [
-        60,
-        51,
-        62,
-        47,
-        58,
-        58,
-        55
+        18,
+        24,
+        19,
+        23,
+        21,
+        22,
+        21
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-011",
-      "qty_packs": 25,
+      "qty_packs": 23,
       "reorder_level": 15,
       "trend_7d": [
-        26,
-        25,
-        25,
-        22,
-        27,
-        27,
-        25
+        24,
+        24,
+        21,
+        20,
+        20,
+        24,
+        23
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-012",
-      "qty_packs": 55,
+      "qty_packs": 40,
       "reorder_level": 15,
       "trend_7d": [
-        48,
-        56,
-        47,
-        51,
-        58,
-        63,
-        55
+        39,
+        37,
+        46,
+        37,
+        34,
+        34,
+        40
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-013",
-      "qty_packs": 8,
+      "qty_packs": 26,
       "reorder_level": 15,
       "trend_7d": [
-        8,
+        29,
+        22,
+        29,
+        29,
+        24,
+        25,
+        26
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-014",
+      "qty_packs": 34,
+      "reorder_level": 15,
+      "trend_7d": [
+        29,
+        33,
+        33,
+        34,
+        36,
+        36,
+        34
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-016",
+      "qty_packs": 66,
+      "reorder_level": 20,
+      "trend_7d": [
+        63,
+        63,
+        66,
+        71,
+        72,
+        76,
+        66
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-017",
+      "qty_packs": 41,
+      "reorder_level": 15,
+      "trend_7d": [
+        44,
+        35,
+        45,
+        39,
+        38,
+        41,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-018",
+      "qty_packs": 53,
+      "reorder_level": 15,
+      "trend_7d": [
+        46,
+        56,
+        60,
+        47,
+        53,
+        48,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-019",
+      "qty_packs": 20,
+      "reorder_level": 15,
+      "trend_7d": [
+        20,
+        17,
+        22,
+        21,
+        22,
+        23,
+        20
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-021",
+      "qty_packs": 9,
+      "reorder_level": 15,
+      "trend_7d": [
+        9,
         7,
         8,
+        9,
         8,
-        7,
-        7,
-        8
+        9,
+        9
       ],
       "status": "LOW_STOCK"
     },
     {
       "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-014",
+      "edl_code": "EDL-022",
+      "qty_packs": 43,
+      "reorder_level": 15,
+      "trend_7d": [
+        48,
+        38,
+        37,
+        47,
+        37,
+        42,
+        43
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-023",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        6,
+        6,
+        5,
+        6,
+        6,
+        6,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-024",
+      "qty_packs": 41,
+      "reorder_level": 15,
+      "trend_7d": [
+        43,
+        45,
+        44,
+        47,
+        47,
+        38,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-026",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-027",
+      "qty_packs": 51,
+      "reorder_level": 15,
+      "trend_7d": [
+        56,
+        55,
+        43,
+        50,
+        53,
+        53,
+        51
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-028",
+      "qty_packs": 72,
+      "reorder_level": 20,
+      "trend_7d": [
+        69,
+        62,
+        81,
+        83,
+        75,
+        69,
+        72
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-029",
+      "qty_packs": 43,
+      "reorder_level": 20,
+      "trend_7d": [
+        47,
+        39,
+        39,
+        43,
+        43,
+        49,
+        43
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-031",
+      "qty_packs": 24,
+      "reorder_level": 15,
+      "trend_7d": [
+        21,
+        26,
+        26,
+        23,
+        25,
+        22,
+        24
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-032",
+      "qty_packs": 59,
+      "reorder_level": 20,
+      "trend_7d": [
+        68,
+        56,
+        51,
+        50,
+        61,
+        62,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-033",
+      "qty_packs": 48,
+      "reorder_level": 15,
+      "trend_7d": [
+        47,
+        50,
+        54,
+        53,
+        54,
+        44,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-034",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        30,
+        35,
+        41,
+        41,
+        36,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-036",
+      "qty_packs": 52,
+      "reorder_level": 15,
+      "trend_7d": [
+        54,
+        55,
+        48,
+        54,
+        47,
+        46,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-037",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-038",
       "qty_packs": 27,
       "reorder_level": 15,
       "trend_7d": [
-        25,
-        23,
-        31,
-        28,
+        24,
         27,
+        30,
+        31,
+        31,
         25,
         27
       ],
@@ -5019,320 +7055,16 @@
     },
     {
       "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-016",
-      "qty_packs": 48,
-      "reorder_level": 20,
-      "trend_7d": [
-        49,
-        43,
-        43,
-        47,
-        47,
-        46,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-017",
-      "qty_packs": 55,
-      "reorder_level": 15,
-      "trend_7d": [
-        58,
-        51,
-        58,
-        49,
-        49,
-        50,
-        55
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-018",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        4,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-019",
-      "qty_packs": 9,
-      "reorder_level": 15,
-      "trend_7d": [
-        8,
-        7,
-        8,
-        9,
-        8,
-        8,
-        9
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-021",
-      "qty_packs": 57,
-      "reorder_level": 15,
-      "trend_7d": [
-        53,
-        63,
-        57,
-        57,
-        62,
-        51,
-        57
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-022",
-      "qty_packs": 13,
-      "reorder_level": 15,
-      "trend_7d": [
-        11,
-        14,
-        13,
-        11,
-        13,
-        13,
-        13
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-023",
-      "qty_packs": 60,
-      "reorder_level": 15,
-      "trend_7d": [
-        52,
-        53,
-        58,
-        65,
-        54,
-        54,
-        60
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-024",
-      "qty_packs": 48,
-      "reorder_level": 15,
-      "trend_7d": [
-        50,
-        50,
-        52,
-        48,
-        43,
-        55,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-026",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        4,
-        4,
-        5,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-027",
-      "qty_packs": 8,
-      "reorder_level": 15,
-      "trend_7d": [
-        7,
-        8,
-        8,
-        9,
-        6,
-        7,
-        8
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-028",
-      "qty_packs": 45,
-      "reorder_level": 20,
-      "trend_7d": [
-        38,
-        49,
-        49,
-        44,
-        38,
-        38,
-        45
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-029",
-      "qty_packs": 0,
-      "reorder_level": 20,
-      "trend_7d": [
-        4,
-        4,
-        4,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-031",
-      "qty_packs": 47,
-      "reorder_level": 15,
-      "trend_7d": [
-        50,
-        44,
-        42,
-        53,
-        43,
-        47,
-        47
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-032",
-      "qty_packs": 38,
-      "reorder_level": 20,
-      "trend_7d": [
-        39,
-        35,
-        40,
-        37,
-        37,
-        40,
-        38
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-033",
-      "qty_packs": 25,
-      "reorder_level": 15,
-      "trend_7d": [
-        23,
-        23,
-        24,
-        23,
-        26,
-        29,
-        25
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-034",
-      "qty_packs": 48,
-      "reorder_level": 15,
-      "trend_7d": [
-        46,
-        50,
-        54,
-        48,
-        46,
-        52,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-036",
-      "qty_packs": 4,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        5,
-        4,
-        4,
-        4
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-037",
-      "qty_packs": 45,
-      "reorder_level": 15,
-      "trend_7d": [
-        38,
-        47,
-        38,
-        40,
-        43,
-        42,
-        45
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-038",
-      "qty_packs": 55,
-      "reorder_level": 15,
-      "trend_7d": [
-        57,
-        52,
-        53,
-        53,
-        49,
-        63,
-        55
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-039",
       "qty_packs": 37,
       "reorder_level": 15,
       "trend_7d": [
-        35,
+        43,
+        32,
+        42,
+        42,
         39,
-        41,
-        36,
-        36,
-        36,
+        40,
         37
       ],
       "status": "IN_STOCK"
@@ -5340,2637 +7072,237 @@
     {
       "facility_id": "KOR-PHC-02",
       "edl_code": "EDL-041",
-      "qty_packs": 7,
+      "qty_packs": 37,
       "reorder_level": 15,
-      "trend_7d": [
-        7,
-        8,
-        6,
-        8,
-        8,
-        7,
-        7
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-042",
-      "qty_packs": 5,
-      "reorder_level": 15,
-      "trend_7d": [
-        4,
-        5,
-        4,
-        5,
-        5,
-        4,
-        5
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-043",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        4,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-044",
-      "qty_packs": 29,
-      "reorder_level": 15,
-      "trend_7d": [
-        31,
-        32,
-        24,
-        25,
-        32,
-        28,
-        29
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-046",
-      "qty_packs": 58,
-      "reorder_level": 15,
-      "trend_7d": [
-        60,
-        62,
-        59,
-        67,
-        63,
-        52,
-        58
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-047",
-      "qty_packs": 73,
-      "reorder_level": 20,
-      "trend_7d": [
-        67,
-        79,
-        66,
-        70,
-        77,
-        84,
-        73
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-048",
-      "qty_packs": 56,
-      "reorder_level": 20,
-      "trend_7d": [
-        57,
-        52,
-        64,
-        53,
-        49,
-        53,
-        56
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "KOR-PHC-02",
-      "edl_code": "EDL-049",
-      "qty_packs": 57,
-      "reorder_level": 20,
-      "trend_7d": [
-        58,
-        53,
-        62,
-        66,
-        63,
-        51,
-        57
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 569,
-      "reorder_level": 100,
-      "trend_7d": [
-        500,
-        530,
-        657,
-        661,
-        607,
-        594,
-        569
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 696,
-      "reorder_level": 150,
-      "trend_7d": [
-        691,
-        767,
-        746,
-        677,
-        592,
-        820,
-        696
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 715,
-      "reorder_level": 100,
-      "trend_7d": [
-        676,
-        650,
-        700,
-        621,
-        608,
-        680,
-        715
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 701,
-      "reorder_level": 100,
-      "trend_7d": [
-        721,
-        734,
-        823,
-        747,
-        716,
-        651,
-        701
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 771,
-      "reorder_level": 100,
-      "trend_7d": [
-        735,
-        811,
-        810,
-        720,
-        748,
-        819,
-        771
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 685,
-      "reorder_level": 150,
-      "trend_7d": [
-        599,
-        708,
-        611,
-        776,
-        761,
-        805,
-        685
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 436,
-      "reorder_level": 100,
-      "trend_7d": [
-        484,
-        505,
-        478,
-        408,
-        510,
-        413,
-        436
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 86,
-      "reorder_level": 100,
-      "trend_7d": [
-        97,
-        83,
-        79,
-        101,
-        82,
-        74,
-        86
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 332,
-      "reorder_level": 100,
-      "trend_7d": [
-        313,
-        307,
-        284,
-        331,
-        342,
-        338,
-        332
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 972,
-      "reorder_level": 100,
-      "trend_7d": [
-        925,
-        1043,
-        846,
-        1027,
-        1066,
-        960,
-        972
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 615,
-      "reorder_level": 100,
-      "trend_7d": [
-        684,
-        577,
-        552,
-        589,
-        540,
-        580,
-        615
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 534,
-      "reorder_level": 100,
-      "trend_7d": [
-        496,
-        489,
-        518,
-        522,
-        489,
-        467,
-        534
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 746,
-      "reorder_level": 100,
-      "trend_7d": [
-        828,
-        867,
-        866,
-        745,
-        760,
-        641,
-        746
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 929,
-      "reorder_level": 100,
-      "trend_7d": [
-        877,
-        840,
-        847,
-        1072,
-        886,
-        846,
-        929
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 600,
-      "reorder_level": 100,
-      "trend_7d": [
-        636,
-        678,
-        662,
-        603,
-        630,
-        549,
-        600
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 1796,
-      "reorder_level": 150,
-      "trend_7d": [
-        1629,
-        2038,
-        1936,
-        1841,
-        1874,
-        1618,
-        1796
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 816,
-      "reorder_level": 100,
-      "trend_7d": [
-        853,
-        731,
-        915,
-        746,
-        745,
-        789,
-        816
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 447,
-      "reorder_level": 100,
-      "trend_7d": [
-        516,
-        381,
-        520,
-        396,
-        460,
-        509,
-        447
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 753,
-      "reorder_level": 100,
-      "trend_7d": [
-        825,
-        640,
-        662,
-        676,
-        640,
-        824,
-        753
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 356,
-      "reorder_level": 100,
-      "trend_7d": [
-        335,
-        390,
-        412,
-        371,
-        373,
-        319,
-        356
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 656,
-      "reorder_level": 100,
-      "trend_7d": [
-        769,
-        657,
-        690,
-        602,
-        561,
-        731,
-        656
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 1051,
-      "reorder_level": 100,
-      "trend_7d": [
-        1225,
-        1052,
-        953,
-        1057,
-        1158,
-        1017,
-        1051
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 706,
-      "reorder_level": 100,
-      "trend_7d": [
-        760,
-        663,
-        604,
-        716,
-        751,
-        705,
-        706
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 458,
-      "reorder_level": 150,
-      "trend_7d": [
-        539,
-        465,
-        468,
-        408,
-        526,
-        392,
-        458
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 993,
-      "reorder_level": 100,
-      "trend_7d": [
-        1110,
-        858,
-        958,
-        1115,
-        1064,
-        1158,
-        993
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 1177,
-      "reorder_level": 100,
-      "trend_7d": [
-        1046,
-        1001,
-        1103,
-        1110,
-        1162,
-        1363,
-        1177
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 623,
-      "reorder_level": 150,
-      "trend_7d": [
-        680,
-        589,
-        707,
-        733,
-        624,
-        587,
-        623
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 1023,
-      "reorder_level": 150,
-      "trend_7d": [
-        935,
-        881,
-        907,
-        1162,
-        1164,
-        876,
-        1023
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 109,
-      "reorder_level": 150,
-      "trend_7d": [
-        104,
-        112,
-        114,
-        125,
-        113,
-        112,
-        109
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 1006,
-      "reorder_level": 100,
-      "trend_7d": [
-        1038,
-        1014,
-        1067,
-        975,
-        958,
-        1137,
-        1006
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 899,
-      "reorder_level": 150,
-      "trend_7d": [
-        877,
-        951,
-        767,
-        979,
-        797,
-        981,
-        899
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 505,
-      "reorder_level": 100,
-      "trend_7d": [
-        498,
-        499,
-        504,
-        444,
-        575,
-        509,
-        505
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 868,
-      "reorder_level": 100,
-      "trend_7d": [
-        905,
-        777,
-        820,
-        1015,
-        1012,
-        943,
-        868
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 28,
-      "reorder_level": 100,
-      "trend_7d": [
-        31,
-        25,
-        27,
-        27,
-        32,
-        24,
-        28
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 894,
-      "reorder_level": 100,
-      "trend_7d": [
-        806,
-        840,
-        981,
-        953,
-        801,
-        910,
-        894
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 756,
-      "reorder_level": 100,
-      "trend_7d": [
-        781,
-        658,
-        697,
-        881,
-        799,
-        843,
-        756
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 409,
-      "reorder_level": 100,
-      "trend_7d": [
-        456,
-        350,
-        378,
-        472,
-        418,
-        365,
-        409
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 1102,
-      "reorder_level": 100,
-      "trend_7d": [
-        1114,
-        967,
-        1011,
-        1033,
-        1029,
-        1123,
-        1102
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 798,
-      "reorder_level": 100,
-      "trend_7d": [
-        918,
-        775,
-        857,
-        922,
-        822,
-        750,
-        798
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 1174,
-      "reorder_level": 100,
-      "trend_7d": [
-        1044,
-        1040,
-        1356,
-        1353,
-        1143,
-        1292,
-        1174
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 601,
-      "reorder_level": 100,
-      "trend_7d": [
-        529,
-        709,
-        583,
-        676,
-        694,
-        542,
-        601
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 823,
-      "reorder_level": 100,
-      "trend_7d": [
-        859,
-        883,
-        876,
-        929,
-        867,
-        784,
-        823
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 60,
-      "reorder_level": 100,
-      "trend_7d": [
-        52,
-        63,
-        51,
-        53,
-        56,
-        65,
-        60
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 1164,
-      "reorder_level": 100,
-      "trend_7d": [
-        1212,
-        1203,
-        1026,
-        1034,
-        1170,
-        1147,
-        1164
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 762,
-      "reorder_level": 100,
-      "trend_7d": [
-        836,
-        857,
-        860,
-        857,
-        871,
-        832,
-        762
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 934,
-      "reorder_level": 150,
-      "trend_7d": [
-        1097,
-        931,
-        917,
-        908,
-        926,
-        981,
-        934
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1213,
-      "reorder_level": 150,
-      "trend_7d": [
-        1122,
-        1334,
-        1173,
-        1425,
-        1281,
-        1064,
-        1213
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 1031,
-      "reorder_level": 150,
-      "trend_7d": [
-        969,
-        1107,
-        1021,
-        966,
-        1199,
-        944,
-        1031
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-DDW-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 1009,
-      "reorder_level": 150,
-      "trend_7d": [
-        1098,
-        1140,
-        973,
-        885,
-        1150,
-        1170,
-        1009
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 216,
-      "reorder_level": 60,
-      "trend_7d": [
-        222,
-        194,
-        216,
-        253,
-        186,
-        225,
-        216
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 345,
-      "reorder_level": 80,
-      "trend_7d": [
-        373,
-        310,
-        351,
-        301,
-        342,
-        337,
-        345
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 337,
-      "reorder_level": 60,
-      "trend_7d": [
-        390,
-        365,
-        318,
-        337,
-        335,
-        334,
-        337
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 425,
-      "reorder_level": 60,
-      "trend_7d": [
-        492,
-        486,
-        386,
-        365,
-        377,
-        392,
-        425
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 53,
-      "reorder_level": 60,
-      "trend_7d": [
-        47,
-        58,
-        50,
-        45,
-        53,
-        60,
-        53
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 473,
-      "reorder_level": 80,
-      "trend_7d": [
-        548,
-        402,
-        509,
-        474,
-        454,
-        404,
-        473
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 352,
-      "reorder_level": 60,
-      "trend_7d": [
-        341,
-        350,
-        380,
-        398,
-        411,
-        335,
-        352
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 359,
-      "reorder_level": 60,
-      "trend_7d": [
-        355,
-        382,
-        331,
-        347,
-        420,
-        367,
-        359
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 42,
-      "reorder_level": 60,
       "trend_7d": [
         42,
-        44,
-        38,
-        39,
-        43,
-        35,
-        42
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 265,
-      "reorder_level": 60,
-      "trend_7d": [
-        227,
-        258,
-        301,
-        238,
-        228,
-        277,
-        265
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 294,
-      "reorder_level": 60,
-      "trend_7d": [
-        278,
-        329,
-        311,
-        343,
-        294,
-        288,
-        294
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 200,
-      "reorder_level": 60,
-      "trend_7d": [
-        234,
-        211,
-        182,
-        231,
-        203,
-        196,
-        200
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 352,
-      "reorder_level": 60,
-      "trend_7d": [
-        346,
-        319,
-        361,
-        304,
-        310,
-        407,
-        352
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 138,
-      "reorder_level": 60,
-      "trend_7d": [
-        156,
-        136,
-        141,
-        148,
-        144,
-        123,
-        138
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 46,
-      "reorder_level": 60,
-      "trend_7d": [
-        49,
-        49,
-        51,
-        46,
-        46,
-        50,
-        46
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 163,
-      "reorder_level": 80,
-      "trend_7d": [
-        165,
-        160,
-        188,
-        175,
-        154,
-        173,
-        163
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 469,
-      "reorder_level": 60,
-      "trend_7d": [
-        510,
-        447,
-        514,
-        402,
-        420,
-        450,
-        469
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 404,
-      "reorder_level": 60,
-      "trend_7d": [
-        424,
-        464,
-        464,
-        428,
-        426,
-        375,
-        404
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 23,
-      "reorder_level": 60,
-      "trend_7d": [
-        23,
-        21,
-        21,
-        24,
-        24,
-        22,
-        23
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 176,
-      "reorder_level": 60,
-      "trend_7d": [
-        165,
-        153,
-        151,
-        174,
-        155,
-        186,
-        176
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 412,
-      "reorder_level": 60,
-      "trend_7d": [
-        463,
-        391,
-        402,
-        393,
-        381,
-        428,
-        412
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 46,
-      "reorder_level": 60,
-      "trend_7d": [
-        46,
-        49,
-        49,
-        46,
-        48,
-        54,
-        46
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 250,
-      "reorder_level": 60,
-      "trend_7d": [
-        272,
-        275,
-        291,
-        252,
-        280,
-        271,
-        250
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 0,
-      "reorder_level": 60,
-      "trend_7d": [
-        5,
-        4,
-        4,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 71,
-      "reorder_level": 80,
-      "trend_7d": [
-        81,
-        63,
-        71,
-        64,
-        75,
-        82,
-        71
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 123,
-      "reorder_level": 60,
-      "trend_7d": [
-        126,
-        110,
-        136,
-        134,
-        139,
-        144,
-        123
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 316,
-      "reorder_level": 60,
-      "trend_7d": [
-        336,
-        276,
-        304,
-        332,
-        297,
-        347,
-        316
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 345,
-      "reorder_level": 80,
-      "trend_7d": [
-        388,
-        312,
-        298,
-        379,
-        298,
-        344,
-        345
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 43,
-      "reorder_level": 80,
-      "trend_7d": [
-        46,
-        46,
-        38,
-        47,
-        44,
-        45,
-        43
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 332,
-      "reorder_level": 80,
-      "trend_7d": [
-        353,
-        370,
-        363,
-        385,
-        388,
-        314,
-        332
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 0,
-      "reorder_level": 60,
-      "trend_7d": [
-        4,
-        4,
-        5,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 550,
-      "reorder_level": 80,
-      "trend_7d": [
-        557,
-        556,
-        538,
-        639,
-        538,
-        615,
-        550
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 295,
-      "reorder_level": 60,
-      "trend_7d": [
-        323,
-        277,
-        251,
-        314,
-        340,
-        281,
-        295
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 469,
-      "reorder_level": 60,
-      "trend_7d": [
-        442,
-        412,
-        423,
-        489,
-        434,
-        550,
-        469
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 229,
-      "reorder_level": 60,
-      "trend_7d": [
-        199,
-        229,
-        232,
-        212,
-        250,
-        211,
-        229
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 214,
-      "reorder_level": 60,
-      "trend_7d": [
-        219,
-        248,
-        206,
-        232,
-        229,
-        214,
-        214
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 19,
-      "reorder_level": 60,
-      "trend_7d": [
-        20,
-        18,
-        17,
-        21,
-        16,
-        21,
-        19
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 352,
-      "reorder_level": 60,
-      "trend_7d": [
-        343,
-        328,
-        401,
-        374,
-        389,
-        404,
-        352
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 338,
-      "reorder_level": 60,
-      "trend_7d": [
-        344,
-        297,
-        396,
-        319,
-        298,
-        334,
-        338
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 309,
-      "reorder_level": 60,
-      "trend_7d": [
-        333,
-        268,
-        326,
-        351,
-        309,
-        314,
-        309
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 176,
-      "reorder_level": 60,
-      "trend_7d": [
-        159,
-        176,
-        201,
-        205,
-        206,
-        163,
-        176
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 457,
-      "reorder_level": 60,
-      "trend_7d": [
-        429,
-        419,
-        499,
-        434,
-        487,
-        420,
-        457
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 29,
-      "reorder_level": 60,
-      "trend_7d": [
-        32,
-        29,
-        32,
-        24,
-        31,
-        32,
-        29
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 364,
-      "reorder_level": 60,
-      "trend_7d": [
-        394,
-        386,
-        325,
-        310,
-        392,
-        365,
-        364
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 242,
-      "reorder_level": 60,
-      "trend_7d": [
-        268,
-        207,
-        262,
-        220,
-        236,
-        267,
-        242
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 219,
-      "reorder_level": 60,
-      "trend_7d": [
-        207,
-        258,
-        189,
-        238,
-        256,
-        189,
-        219
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 509,
-      "reorder_level": 80,
-      "trend_7d": [
-        475,
-        477,
-        555,
-        478,
-        503,
-        481,
-        509
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 320,
-      "reorder_level": 80,
-      "trend_7d": [
-        300,
-        293,
-        316,
-        365,
-        279,
-        272,
-        320
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 16,
-      "reorder_level": 80,
-      "trend_7d": [
-        13,
-        17,
-        17,
-        16,
-        15,
-        18,
-        16
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-MC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 26,
-      "reorder_level": 80,
-      "trend_7d": [
-        23,
-        23,
-        30,
-        28,
-        25,
-        29,
-        26
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 94,
-      "reorder_level": 30,
-      "trend_7d": [
-        100,
-        99,
-        80,
-        100,
-        94,
-        107,
-        94
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 8,
-      "reorder_level": 40,
-      "trend_7d": [
-        7,
-        7,
-        8,
-        8,
-        8,
-        7,
-        8
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 109,
-      "reorder_level": 30,
-      "trend_7d": [
-        119,
-        128,
-        103,
-        118,
-        113,
-        109,
-        109
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 82,
-      "reorder_level": 30,
-      "trend_7d": [
-        81,
-        75,
-        72,
-        70,
-        92,
-        76,
-        82
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 51,
-      "reorder_level": 30,
-      "trend_7d": [
-        59,
-        58,
-        43,
-        59,
-        43,
-        59,
-        51
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 67,
-      "reorder_level": 40,
-      "trend_7d": [
-        58,
-        64,
-        71,
-        77,
-        76,
-        61,
-        67
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 7,
-      "reorder_level": 30,
-      "trend_7d": [
-        7,
-        6,
-        8,
-        6,
-        7,
-        8,
-        7
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 103,
-      "reorder_level": 30,
-      "trend_7d": [
-        110,
-        114,
-        110,
-        90,
-        115,
-        101,
-        103
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        4,
-        5,
-        5,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 135,
-      "reorder_level": 30,
-      "trend_7d": [
-        120,
-        125,
-        155,
-        145,
-        135,
-        123,
-        135
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 97,
-      "reorder_level": 30,
-      "trend_7d": [
-        114,
-        93,
-        96,
-        86,
-        104,
-        95,
-        97
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 117,
-      "reorder_level": 30,
-      "trend_7d": [
-        126,
-        112,
-        121,
-        104,
-        135,
-        116,
-        117
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 74,
-      "reorder_level": 30,
-      "trend_7d": [
-        85,
-        84,
-        73,
-        70,
-        69,
-        83,
-        74
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 121,
-      "reorder_level": 30,
-      "trend_7d": [
-        107,
-        106,
-        105,
-        126,
-        117,
-        103,
-        121
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 193,
-      "reorder_level": 40,
-      "trend_7d": [
-        182,
-        197,
-        212,
-        180,
-        184,
-        168,
-        193
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 119,
-      "reorder_level": 30,
-      "trend_7d": [
-        124,
-        102,
-        117,
-        125,
-        112,
-        134,
-        119
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 96,
-      "reorder_level": 30,
-      "trend_7d": [
-        85,
-        91,
-        108,
-        84,
-        98,
-        89,
-        96
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 119,
-      "reorder_level": 30,
-      "trend_7d": [
-        116,
-        106,
-        130,
-        127,
-        107,
-        134,
-        119
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 22,
-      "reorder_level": 30,
-      "trend_7d": [
-        19,
-        25,
-        21,
-        25,
-        25,
-        25,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 107,
-      "reorder_level": 30,
-      "trend_7d": [
-        93,
-        116,
-        120,
-        94,
-        120,
-        105,
-        107
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 97,
-      "reorder_level": 30,
-      "trend_7d": [
-        111,
-        85,
-        86,
-        97,
-        114,
-        107,
-        97
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 123,
-      "reorder_level": 30,
-      "trend_7d": [
-        127,
-        105,
-        142,
-        122,
-        119,
-        142,
-        123
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 116,
-      "reorder_level": 30,
-      "trend_7d": [
-        124,
-        108,
-        107,
-        135,
-        119,
-        114,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 24,
-      "reorder_level": 40,
-      "trend_7d": [
-        23,
-        20,
-        21,
-        22,
-        27,
-        23,
-        24
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 134,
-      "reorder_level": 30,
-      "trend_7d": [
-        134,
-        151,
-        143,
-        156,
-        117,
-        155,
-        134
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 26,
-      "reorder_level": 30,
-      "trend_7d": [
-        28,
-        27,
-        30,
-        22,
-        27,
-        25,
-        26
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 94,
-      "reorder_level": 40,
-      "trend_7d": [
-        108,
-        85,
-        83,
-        104,
-        101,
-        80,
-        94
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 0,
-      "reorder_level": 40,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        5,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 0,
-      "reorder_level": 40,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 87,
-      "reorder_level": 30,
-      "trend_7d": [
-        95,
-        92,
-        101,
-        86,
-        100,
-        76,
-        87
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 0,
-      "reorder_level": 40,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        4,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 86,
-      "reorder_level": 30,
-      "trend_7d": [
-        95,
-        85,
-        86,
-        74,
-        77,
-        92,
-        86
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 12,
-      "reorder_level": 30,
-      "trend_7d": [
-        13,
-        13,
-        13,
-        12,
-        13,
-        11,
-        12
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 133,
-      "reorder_level": 30,
-      "trend_7d": [
-        129,
-        136,
-        156,
-        155,
-        124,
-        114,
-        133
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 25,
-      "reorder_level": 30,
-      "trend_7d": [
-        26,
-        26,
-        29,
-        27,
-        23,
-        23,
-        25
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 41,
-      "reorder_level": 30,
-      "trend_7d": [
-        43,
-        36,
-        46,
-        34,
-        39,
-        44,
-        41
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 137,
-      "reorder_level": 30,
-      "trend_7d": [
-        157,
-        138,
-        135,
-        161,
-        135,
-        159,
-        137
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 72,
-      "reorder_level": 30,
-      "trend_7d": [
-        83,
-        74,
-        69,
-        77,
-        72,
-        80,
-        72
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 7,
-      "reorder_level": 30,
-      "trend_7d": [
-        7,
-        6,
-        6,
-        7,
-        7,
-        6,
-        7
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 70,
-      "reorder_level": 30,
-      "trend_7d": [
-        74,
-        65,
-        76,
-        80,
-        68,
-        71,
-        70
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 23,
-      "reorder_level": 30,
-      "trend_7d": [
-        24,
-        20,
-        22,
-        24,
-        24,
-        23,
-        23
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 137,
-      "reorder_level": 30,
-      "trend_7d": [
-        137,
-        145,
-        119,
-        126,
-        125,
-        118,
-        137
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 96,
-      "reorder_level": 30,
-      "trend_7d": [
-        107,
-        105,
-        82,
-        102,
-        81,
-        85,
-        96
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 116,
-      "reorder_level": 30,
-      "trend_7d": [
-        115,
-        111,
-        135,
-        115,
-        123,
-        120,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 7,
-      "reorder_level": 30,
-      "trend_7d": [
-        6,
-        6,
-        7,
-        6,
-        6,
-        6,
-        7
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 137,
-      "reorder_level": 40,
-      "trend_7d": [
-        123,
-        121,
-        146,
-        138,
-        143,
-        130,
-        137
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 130,
-      "reorder_level": 40,
-      "trend_7d": [
-        129,
-        146,
-        149,
-        115,
-        125,
-        153,
-        130
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 190,
-      "reorder_level": 40,
-      "trend_7d": [
-        213,
-        211,
-        208,
-        197,
-        222,
-        200,
-        190
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-CHC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 159,
-      "reorder_level": 40,
-      "trend_7d": [
-        183,
-        182,
-        186,
-        168,
-        141,
-        140,
-        159
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        4,
-        4,
-        5,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 45,
-      "reorder_level": 20,
-      "trend_7d": [
-        41,
-        40,
-        48,
-        41,
-        41,
-        45,
-        45
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 34,
-      "reorder_level": 15,
-      "trend_7d": [
-        35,
-        31,
-        31,
-        39,
-        32,
-        32,
-        34
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 21,
-      "reorder_level": 15,
-      "trend_7d": [
-        20,
-        18,
-        19,
-        18,
-        23,
-        17,
-        21
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 35,
-      "reorder_level": 20,
-      "trend_7d": [
-        41,
-        32,
-        31,
-        36,
         37,
+        40,
+        31,
+        40,
+        41,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-042",
+      "qty_packs": 10,
+      "reorder_level": 15,
+      "trend_7d": [
+        10,
+        10,
+        8,
+        8,
+        10,
+        10,
+        10
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-043",
+      "qty_packs": 35,
+      "reorder_level": 15,
+      "trend_7d": [
+        38,
+        29,
+        37,
+        31,
+        34,
         38,
         35
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 40,
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-044",
+      "qty_packs": 32,
       "reorder_level": 15,
       "trend_7d": [
-        40,
+        30,
         37,
-        36,
-        44,
-        46,
-        38,
-        40
+        27,
+        34,
+        37,
+        27,
+        32
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 4,
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-046",
+      "qty_packs": 36,
       "reorder_level": 15,
+      "trend_7d": [
+        33,
+        37,
+        39,
+        32,
+        33,
+        38,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-047",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-048",
+      "qty_packs": 0,
+      "reorder_level": 20,
       "trend_7d": [
         5,
         5,
         4,
         5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-02",
+      "edl_code": "EDL-049",
+      "qty_packs": 72,
+      "reorder_level": 20,
+      "trend_7d": [
+        62,
+        63,
+        76,
+        69,
+        71,
+        61,
+        72
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-001",
+      "qty_packs": 30,
+      "reorder_level": 15,
+      "trend_7d": [
+        33,
+        29,
+        31,
+        31,
+        33,
+        31,
+        30
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-002",
+      "qty_packs": 55,
+      "reorder_level": 20,
+      "trend_7d": [
+        51,
+        47,
+        64,
+        51,
+        59,
+        48,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-003",
+      "qty_packs": 46,
+      "reorder_level": 15,
+      "trend_7d": [
+        52,
+        47,
+        41,
+        46,
+        49,
+        48,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-004",
+      "qty_packs": 11,
+      "reorder_level": 15,
+      "trend_7d": [
+        11,
+        10,
+        10,
+        9,
+        9,
+        12,
+        11
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-006",
+      "qty_packs": 5,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-007",
+      "qty_packs": 4,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-008",
+      "qty_packs": 4,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        4,
         5,
         5,
         4
@@ -7978,712 +7310,1496 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-009",
-      "qty_packs": 50,
+      "qty_packs": 51,
       "reorder_level": 15,
       "trend_7d": [
+        54,
+        56,
+        54,
+        44,
         57,
         50,
-        42,
-        57,
-        45,
-        47,
-        50
+        51
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-011",
       "qty_packs": 0,
       "reorder_level": 15,
       "trend_7d": [
-        5,
-        4,
         4,
         5,
         5,
+        5,
+        4,
         5,
         0
       ],
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-012",
-      "qty_packs": 0,
+      "qty_packs": 28,
       "reorder_level": 15,
       "trend_7d": [
-        5,
-        4,
-        5,
-        5,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 41,
-      "reorder_level": 15,
-      "trend_7d": [
-        39,
-        35,
-        45,
-        44,
-        36,
-        48,
-        41
+        26,
+        29,
+        27,
+        32,
+        32,
+        26,
+        28
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-013",
+      "qty_packs": 8,
+      "reorder_level": 15,
+      "trend_7d": [
+        8,
+        8,
+        7,
+        8,
+        7,
+        8,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-014",
+      "qty_packs": 42,
+      "reorder_level": 15,
+      "trend_7d": [
+        43,
+        39,
+        37,
+        46,
+        36,
+        41,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-016",
+      "qty_packs": 75,
+      "reorder_level": 20,
+      "trend_7d": [
+        74,
+        71,
+        70,
+        84,
+        64,
+        76,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-017",
+      "qty_packs": 58,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        64,
+        50,
+        56,
+        64,
+        51,
+        58
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-018",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-019",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        43,
+        36,
+        37,
+        34,
+        39,
+        41,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-021",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-022",
+      "qty_packs": 55,
+      "reorder_level": 15,
+      "trend_7d": [
+        52,
+        62,
+        48,
+        56,
+        51,
+        51,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-023",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        33,
+        40,
+        39,
+        33,
+        41,
+        33,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-024",
+      "qty_packs": 55,
+      "reorder_level": 15,
+      "trend_7d": [
+        48,
+        64,
+        53,
+        63,
+        64,
+        63,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-026",
+      "qty_packs": 53,
+      "reorder_level": 15,
+      "trend_7d": [
+        46,
+        57,
+        59,
+        46,
+        59,
+        52,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-027",
+      "qty_packs": 48,
+      "reorder_level": 15,
+      "trend_7d": [
+        55,
+        42,
+        42,
+        48,
+        56,
+        53,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-028",
+      "qty_packs": 66,
+      "reorder_level": 20,
+      "trend_7d": [
+        68,
+        56,
+        76,
+        65,
+        64,
+        76,
+        66
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-029",
+      "qty_packs": 63,
+      "reorder_level": 20,
+      "trend_7d": [
+        67,
+        58,
+        58,
+        73,
+        65,
+        62,
+        63
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-031",
       "qty_packs": 7,
       "reorder_level": 15,
       "trend_7d": [
-        7,
-        7,
+        6,
         5,
-        7,
-        7,
+        6,
+        6,
+        8,
         6,
         7
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 47,
-      "reorder_level": 20,
-      "trend_7d": [
-        46,
-        46,
-        44,
-        40,
-        50,
-        44,
-        47
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 31,
-      "reorder_level": 15,
-      "trend_7d": [
-        27,
-        30,
-        34,
-        27,
-        36,
-        32,
-        31
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 39,
-      "reorder_level": 15,
-      "trend_7d": [
-        44,
-        37,
-        37,
-        36,
-        38,
-        33,
-        39
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        5,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        5,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 8,
-      "reorder_level": 15,
-      "trend_7d": [
-        8,
-        9,
-        8,
-        9,
-        6,
-        8,
-        8
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 55,
-      "reorder_level": 15,
-      "trend_7d": [
-        56,
-        53,
-        47,
-        48,
-        60,
-        48,
-        55
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 23,
-      "reorder_level": 15,
-      "trend_7d": [
-        24,
-        23,
-        20,
-        25,
-        21,
-        23,
-        23
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 0,
-      "reorder_level": 20,
-      "trend_7d": [
-        15,
-        10,
-        6,
-        3,
-        1,
-        0,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 49,
-      "reorder_level": 15,
-      "trend_7d": [
-        44,
-        44,
-        49,
-        46,
-        47,
-        52,
-        49
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 10,
-      "reorder_level": 20,
-      "trend_7d": [
-        10,
-        9,
-        10,
-        8,
-        9,
-        9,
-        10
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 40,
-      "reorder_level": 20,
-      "trend_7d": [
-        43,
-        45,
-        39,
-        36,
-        42,
-        45,
-        40
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 48,
-      "reorder_level": 15,
-      "trend_7d": [
-        53,
-        52,
-        46,
-        48,
-        44,
-        56,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-032",
-      "qty_packs": 49,
+      "qty_packs": 72,
       "reorder_level": 20,
       "trend_7d": [
-        51,
-        57,
-        43,
-        54,
-        42,
-        53,
-        49
+        72,
+        81,
+        77,
+        84,
+        63,
+        83,
+        72
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-033",
-      "qty_packs": 0,
+      "qty_packs": 13,
       "reorder_level": 15,
       "trend_7d": [
-        5,
-        4,
-        4,
-        5,
-        5,
-        4,
-        0
+        14,
+        13,
+        15,
+        11,
+        13,
+        12,
+        13
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
+      "facility_id": "KOR-PHC-03",
       "edl_code": "EDL-034",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 50,
-      "reorder_level": 15,
-      "trend_7d": [
-        43,
-        55,
-        55,
-        54,
-        52,
-        53,
-        50
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 25,
-      "reorder_level": 15,
-      "trend_7d": [
-        27,
-        28,
-        22,
-        21,
-        24,
-        24,
-        25
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 40,
-      "reorder_level": 15,
-      "trend_7d": [
-        41,
-        44,
-        37,
-        43,
-        44,
-        35,
-        40
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 41,
-      "reorder_level": 15,
-      "trend_7d": [
-        41,
-        37,
-        39,
-        45,
-        39,
-        38,
-        41
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 57,
-      "reorder_level": 15,
-      "trend_7d": [
-        61,
-        65,
-        50,
-        53,
-        55,
-        55,
-        57
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 20,
-      "reorder_level": 15,
-      "trend_7d": [
-        17,
-        19,
-        18,
-        20,
-        19,
-        18,
-        20
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 28,
-      "reorder_level": 15,
-      "trend_7d": [
-        32,
-        24,
-        29,
-        28,
-        29,
-        25,
-        28
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 0,
-      "reorder_level": 15,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-046",
       "qty_packs": 59,
       "reorder_level": 15,
       "trend_7d": [
-        52,
-        55,
-        50,
+        53,
+        63,
         69,
-        59,
-        68,
+        66,
+        66,
+        65,
         59
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-047",
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-036",
+      "qty_packs": 33,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        33,
+        28,
+        35,
+        31,
+        32,
+        33
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-037",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-038",
       "qty_packs": 8,
-      "reorder_level": 20,
+      "reorder_level": 15,
       "trend_7d": [
         8,
         8,
+        9,
         7,
-        8,
-        8,
+        9,
         7,
         8
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 63,
-      "reorder_level": 20,
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-039",
+      "qty_packs": 0,
+      "reorder_level": 15,
       "trend_7d": [
-        66,
-        73,
-        69,
-        66,
-        69,
-        65,
-        63
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "RPR-PHC-01",
-      "edl_code": "EDL-049",
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-041",
       "qty_packs": 43,
-      "reorder_level": 20,
+      "reorder_level": 15,
       "trend_7d": [
-        41,
-        49,
+        47,
         42,
-        45,
-        48,
-        44,
+        43,
+        37,
+        38,
+        46,
         43
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-043",
+      "qty_packs": 40,
+      "reorder_level": 15,
+      "trend_7d": [
+        37,
+        43,
+        45,
+        34,
+        45,
+        42,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-044",
+      "qty_packs": 53,
+      "reorder_level": 15,
+      "trend_7d": [
+        49,
+        59,
+        56,
+        56,
+        62,
+        57,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-046",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        6,
+        5,
+        6,
+        5,
+        6,
+        5,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-047",
+      "qty_packs": 72,
+      "reorder_level": 20,
+      "trend_7d": [
+        62,
+        84,
+        82,
+        72,
+        71,
+        84,
+        72
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-048",
+      "qty_packs": 39,
+      "reorder_level": 20,
+      "trend_7d": [
+        45,
+        36,
+        44,
+        37,
+        37,
+        44,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-03",
+      "edl_code": "EDL-049",
+      "qty_packs": 42,
+      "reorder_level": 20,
+      "trend_7d": [
+        38,
+        48,
+        42,
+        39,
+        37,
+        42,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
       "edl_code": "EDL-001",
-      "qty_packs": 752,
+      "qty_packs": 34,
+      "reorder_level": 15,
+      "trend_7d": [
+        34,
+        38,
+        36,
+        31,
+        37,
+        39,
+        34
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-002",
+      "qty_packs": 58,
+      "reorder_level": 20,
+      "trend_7d": [
+        62,
+        57,
+        62,
+        52,
+        57,
+        62,
+        58
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-003",
+      "qty_packs": 50,
+      "reorder_level": 15,
+      "trend_7d": [
+        55,
+        56,
+        50,
+        53,
+        43,
+        46,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-004",
+      "qty_packs": 3,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        3
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-006",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-007",
+      "qty_packs": 12,
+      "reorder_level": 15,
+      "trend_7d": [
+        12,
+        11,
+        10,
+        10,
+        12,
+        11,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-008",
+      "qty_packs": 28,
+      "reorder_level": 15,
+      "trend_7d": [
+        29,
+        30,
+        26,
+        26,
+        30,
+        32,
+        28
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-009",
+      "qty_packs": 3,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        3
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-011",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-012",
+      "qty_packs": 56,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        51,
+        52,
+        62,
+        64,
+        64,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-013",
+      "qty_packs": 27,
+      "reorder_level": 15,
+      "trend_7d": [
+        29,
+        31,
+        31,
+        23,
+        31,
+        26,
+        27
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-014",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        6,
+        5,
+        5,
+        5,
+        6,
+        5,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-016",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-017",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        35,
+        33,
+        45,
+        38,
+        34,
+        36,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-018",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-019",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        38,
+        39,
+        36,
+        41,
+        36,
+        33,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-021",
+      "qty_packs": 12,
+      "reorder_level": 15,
+      "trend_7d": [
+        13,
+        11,
+        11,
+        10,
+        10,
+        12,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-022",
+      "qty_packs": 44,
+      "reorder_level": 15,
+      "trend_7d": [
+        49,
+        47,
+        45,
+        44,
+        45,
+        44,
+        44
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-023",
+      "qty_packs": 31,
+      "reorder_level": 15,
+      "trend_7d": [
+        35,
+        36,
+        26,
+        31,
+        27,
+        36,
+        31
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-024",
+      "qty_packs": 50,
+      "reorder_level": 15,
+      "trend_7d": [
+        56,
+        43,
+        51,
+        44,
+        50,
+        56,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-026",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        44,
+        44,
+        37,
+        33,
+        43,
+        42,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-027",
+      "qty_packs": 12,
+      "reorder_level": 15,
+      "trend_7d": [
+        10,
+        13,
+        11,
+        11,
+        14,
+        13,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-028",
+      "qty_packs": 37,
+      "reorder_level": 20,
+      "trend_7d": [
+        36,
+        37,
+        43,
+        36,
+        36,
+        35,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-029",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-031",
+      "qty_packs": 25,
+      "reorder_level": 15,
+      "trend_7d": [
+        26,
+        27,
+        28,
+        28,
+        28,
+        23,
+        25
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-032",
+      "qty_packs": 42,
+      "reorder_level": 20,
+      "trend_7d": [
+        40,
+        41,
+        48,
+        40,
+        38,
+        42,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-033",
+      "qty_packs": 40,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        37,
+        34,
+        42,
+        37,
+        40,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-034",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        39,
+        33,
+        41,
+        34,
+        37,
+        31,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-036",
+      "qty_packs": 40,
+      "reorder_level": 15,
+      "trend_7d": [
+        34,
+        41,
+        44,
+        45,
+        41,
+        43,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-037",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-038",
+      "qty_packs": 60,
+      "reorder_level": 15,
+      "trend_7d": [
+        66,
+        57,
+        61,
+        70,
+        60,
+        54,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-039",
+      "qty_packs": 50,
+      "reorder_level": 15,
+      "trend_7d": [
+        47,
+        48,
+        53,
+        46,
+        46,
+        55,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-041",
+      "qty_packs": 25,
+      "reorder_level": 15,
+      "trend_7d": [
+        22,
+        23,
+        23,
+        28,
+        23,
+        22,
+        25
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-042",
+      "qty_packs": 29,
+      "reorder_level": 15,
+      "trend_7d": [
+        27,
+        29,
+        30,
+        31,
+        32,
+        31,
+        29
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-043",
+      "qty_packs": 51,
+      "reorder_level": 15,
+      "trend_7d": [
+        58,
+        46,
+        57,
+        57,
+        49,
+        54,
+        51
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-044",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-046",
+      "qty_packs": 48,
+      "reorder_level": 15,
+      "trend_7d": [
+        48,
+        41,
+        40,
+        51,
+        50,
+        40,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-047",
+      "qty_packs": 26,
+      "reorder_level": 20,
+      "trend_7d": [
+        30,
+        28,
+        26,
+        22,
+        25,
+        29,
+        26
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-048",
+      "qty_packs": 78,
+      "reorder_level": 20,
+      "trend_7d": [
+        83,
+        86,
+        68,
+        82,
+        76,
+        76,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "KOR-PHC-04",
+      "edl_code": "EDL-049",
+      "qty_packs": 16,
+      "reorder_level": 20,
+      "trend_7d": [
+        14,
+        16,
+        16,
+        17,
+        15,
+        17,
+        16
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 382,
       "reorder_level": 100,
       "trend_7d": [
-        658,
-        819,
-        841,
-        845,
-        839,
-        716,
-        752
+        443,
+        435,
+        386,
+        352,
+        366,
+        425,
+        382
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
+      "facility_id": "RPR-DDW-01",
       "edl_code": "EDL-002",
-      "qty_packs": 1557,
+      "qty_packs": 934,
       "reorder_level": 150,
       "trend_7d": [
-        1639,
-        1835,
-        1640,
-        1528,
-        1658,
-        1835,
-        1557
+        944,
+        999,
+        973,
+        972,
+        835,
+        811,
+        934
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
+      "facility_id": "RPR-DDW-01",
       "edl_code": "EDL-003",
-      "qty_packs": 52,
+      "qty_packs": 860,
+      "reorder_level": 100,
+      "trend_7d": [
+        844,
+        841,
+        733,
+        966,
+        775,
+        809,
+        860
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 644,
+      "reorder_level": 100,
+      "trend_7d": [
+        589,
+        688,
+        574,
+        727,
+        728,
+        689,
+        644
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 533,
+      "reorder_level": 100,
+      "trend_7d": [
+        524,
+        487,
+        546,
+        588,
+        628,
+        592,
+        533
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 1668,
+      "reorder_level": 150,
+      "trend_7d": [
+        1657,
+        1947,
+        1761,
+        1741,
+        1694,
+        1478,
+        1668
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 1109,
+      "reorder_level": 100,
+      "trend_7d": [
+        1286,
+        1034,
+        1206,
+        1129,
+        1153,
+        1108,
+        1109
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 1074,
+      "reorder_level": 100,
+      "trend_7d": [
+        1094,
+        1066,
+        1137,
+        1136,
+        1253,
+        1191,
+        1074
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 1084,
+      "reorder_level": 100,
+      "trend_7d": [
+        1034,
+        1154,
+        953,
+        1045,
+        1252,
+        1068,
+        1084
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 1153,
+      "reorder_level": 100,
+      "trend_7d": [
+        1353,
+        1069,
+        1209,
+        1008,
+        1257,
+        1290,
+        1153
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 1125,
+      "reorder_level": 100,
+      "trend_7d": [
+        1212,
+        1296,
+        1119,
+        1184,
+        1325,
+        1185,
+        1125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 968,
+      "reorder_level": 100,
+      "trend_7d": [
+        994,
+        935,
+        1018,
+        994,
+        865,
+        910,
+        968
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 1056,
+      "reorder_level": 100,
+      "trend_7d": [
+        1104,
+        942,
+        1197,
+        1092,
+        1226,
+        932,
+        1056
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 696,
+      "reorder_level": 100,
+      "trend_7d": [
+        750,
+        672,
+        667,
+        636,
+        696,
+        598,
+        696
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 77,
+      "reorder_level": 100,
+      "trend_7d": [
+        71,
+        67,
+        75,
+        89,
+        83,
+        72,
+        77
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 1038,
+      "reorder_level": 150,
+      "trend_7d": [
+        1211,
+        1164,
+        1081,
+        1165,
+        1173,
+        1152,
+        1038
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 62,
       "reorder_level": 100,
       "trend_7d": [
         53,
-        46,
-        48,
-        57,
-        60,
-        54,
-        52
+        73,
+        63,
+        69,
+        55,
+        59,
+        62
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 88,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 318,
       "reorder_level": 100,
       "trend_7d": [
-        91,
-        102,
-        77,
-        99,
-        86,
-        101,
-        88
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 677,
-      "reorder_level": 100,
-      "trend_7d": [
-        619,
-        677,
-        581,
-        590,
-        667,
-        644,
-        677
+        351,
+        282,
+        329,
+        321,
+        303,
+        278,
+        318
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 1367,
-      "reorder_level": 150,
-      "trend_7d": [
-        1590,
-        1488,
-        1280,
-        1434,
-        1580,
-        1594,
-        1367
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 894,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 1071,
       "reorder_level": 100,
       "trend_7d": [
-        925,
+        1156,
+        1036,
+        1106,
+        1116,
         1043,
-        947,
-        964,
-        826,
-        847,
-        894
+        958,
+        1071
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 0,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 755,
       "reorder_level": 100,
       "trend_7d": [
-        5,
-        5,
-        5,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        4,
-        5,
-        4,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 1014,
-      "reorder_level": 100,
-      "trend_7d": [
-        970,
-        880,
-        935,
-        1150,
-        1142,
-        1128,
-        1014
+        749,
+        788,
+        715,
+        857,
+        655,
+        786,
+        755
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        4,
-        5,
-        4,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-012",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-021",
       "qty_packs": 718,
       "reorder_level": 100,
       "trend_7d": [
@@ -8698,8 +8814,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-013",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-022",
       "qty_packs": 1118,
       "reorder_level": 100,
       "trend_7d": [
@@ -8714,8 +8830,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-014",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-023",
       "qty_packs": 331,
       "reorder_level": 100,
       "trend_7d": [
@@ -8730,8 +8846,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-015",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-024",
       "qty_packs": 418,
       "reorder_level": 100,
       "trend_7d": [
@@ -8746,8 +8862,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-016",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-025",
       "qty_packs": 771,
       "reorder_level": 150,
       "trend_7d": [
@@ -8762,8 +8878,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-017",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-026",
       "qty_packs": 622,
       "reorder_level": 100,
       "trend_7d": [
@@ -8778,8 +8894,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-018",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-027",
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
@@ -8794,56 +8910,56 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 750,
-      "reorder_level": 100,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 1350,
+      "reorder_level": 150,
       "trend_7d": [
-        728,
-        847,
-        698,
-        760,
-        778,
-        748,
-        750
+        1311,
+        1525,
+        1258,
+        1368,
+        1401,
+        1347,
+        1350
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 1160,
-      "reorder_level": 100,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 1647,
+      "reorder_level": 150,
       "trend_7d": [
-        1209,
-        1246,
-        1279,
-        1045,
-        1078,
-        1361,
-        1160
+        1918,
+        1591,
+        1803,
+        1773,
+        1429,
+        1632,
+        1647
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 304,
-      "reorder_level": 100,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 0,
+      "reorder_level": 150,
       "trend_7d": [
-        316,
-        291,
-        299,
-        278,
-        323,
-        309,
-        304
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-022",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-031",
       "qty_packs": 1100,
       "reorder_level": 100,
       "trend_7d": [
@@ -8858,10 +8974,10 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-023",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-032",
       "qty_packs": 44,
-      "reorder_level": 100,
+      "reorder_level": 150,
       "trend_7d": [
         49,
         41,
@@ -8874,8 +8990,8 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-024",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-033",
       "qty_packs": 905,
       "reorder_level": 100,
       "trend_7d": [
@@ -8890,24 +9006,24 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 941,
-      "reorder_level": 150,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 545,
+      "reorder_level": 100,
       "trend_7d": [
-        917,
-        821,
-        943,
-        864,
-        852,
-        983,
-        941
+        531,
+        475,
+        546,
+        500,
+        493,
+        569,
+        545
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-026",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-035",
       "qty_packs": 351,
       "reorder_level": 100,
       "trend_7d": [
@@ -8922,8 +9038,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-027",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-036",
       "qty_packs": 1166,
       "reorder_level": 100,
       "trend_7d": [
@@ -8938,42 +9054,42 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 1145,
-      "reorder_level": 150,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 997,
+      "reorder_level": 100,
       "trend_7d": [
-        974,
-        1012,
-        985,
-        1066,
-        1341,
-        982,
-        1145
+        959,
+        1108,
+        858,
+        965,
+        1144,
+        1114,
+        997
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 621,
-      "reorder_level": 150,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 385,
+      "reorder_level": 100,
       "trend_7d": [
-        635,
-        675,
-        633,
-        614,
-        722,
-        603,
-        621
+        393,
+        418,
+        392,
+        381,
+        447,
+        374,
+        385
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-030",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-039",
       "qty_packs": 68,
-      "reorder_level": 150,
+      "reorder_level": 100,
       "trend_7d": [
         63,
         74,
@@ -8986,8 +9102,8 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-031",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-040",
       "qty_packs": 366,
       "reorder_level": 100,
       "trend_7d": [
@@ -9002,24 +9118,24 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 583,
-      "reorder_level": 150,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 366,
+      "reorder_level": 100,
       "trend_7d": [
-        636,
-        543,
-        500,
-        639,
-        597,
-        579,
-        583
+        399,
+        341,
+        314,
+        401,
+        374,
+        364,
+        366
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-033",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-042",
       "qty_packs": 502,
       "reorder_level": 100,
       "trend_7d": [
@@ -9034,8 +9150,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-034",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-043",
       "qty_packs": 1107,
       "reorder_level": 100,
       "trend_7d": [
@@ -9050,8 +9166,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-035",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-044",
       "qty_packs": 776,
       "reorder_level": 100,
       "trend_7d": [
@@ -9066,8 +9182,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-036",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-045",
       "qty_packs": 1022,
       "reorder_level": 100,
       "trend_7d": [
@@ -9082,8 +9198,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-037",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-046",
       "qty_packs": 576,
       "reorder_level": 100,
       "trend_7d": [
@@ -9098,26 +9214,26 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 514,
-      "reorder_level": 100,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 878,
+      "reorder_level": 150,
       "trend_7d": [
-        440,
-        544,
-        506,
-        601,
-        464,
-        507,
-        514
+        751,
+        930,
+        865,
+        1028,
+        794,
+        867,
+        878
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-039",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-048",
       "qty_packs": 69,
-      "reorder_level": 100,
+      "reorder_level": 150,
       "trend_7d": [
         63,
         75,
@@ -9130,10 +9246,10 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-040",
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-049",
       "qty_packs": 0,
-      "reorder_level": 100,
+      "reorder_level": 150,
       "trend_7d": [
         4,
         5,
@@ -9146,168 +9262,168 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 761,
-      "reorder_level": 100,
-      "trend_7d": [
-        803,
-        769,
-        811,
-        651,
-        853,
-        807,
-        761
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 455,
-      "reorder_level": 100,
-      "trend_7d": [
-        439,
-        512,
-        395,
-        516,
-        433,
-        535,
-        455
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 356,
-      "reorder_level": 100,
-      "trend_7d": [
-        367,
-        384,
-        340,
-        319,
-        419,
-        402,
-        356
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 375,
-      "reorder_level": 100,
-      "trend_7d": [
-        346,
-        372,
-        332,
-        318,
-        396,
-        333,
-        375
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 468,
-      "reorder_level": 100,
-      "trend_7d": [
-        458,
-        478,
-        520,
-        449,
-        468,
-        522,
-        468
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 355,
-      "reorder_level": 100,
-      "trend_7d": [
-        352,
-        350,
-        372,
-        367,
-        352,
-        324,
-        355
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 63,
+      "facility_id": "RPR-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 1372,
       "reorder_level": 150,
       "trend_7d": [
-        62,
-        62,
-        56,
-        62,
-        66,
-        59,
-        63
+        1448,
+        1387,
+        1463,
+        1174,
+        1538,
+        1456,
+        1372
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 197,
+      "reorder_level": 60,
+      "trend_7d": [
+        190,
+        222,
+        171,
+        223,
+        187,
+        231,
+        197
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 188,
+      "reorder_level": 80,
+      "trend_7d": [
+        194,
+        202,
+        179,
+        168,
+        221,
+        212,
+        188
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 157,
+      "reorder_level": 60,
+      "trend_7d": [
+        145,
+        156,
+        139,
+        133,
+        166,
+        139,
+        157
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 204,
+      "reorder_level": 60,
+      "trend_7d": [
+        199,
+        208,
+        226,
+        195,
+        204,
+        227,
+        204
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 147,
+      "reorder_level": 60,
+      "trend_7d": [
+        145,
+        145,
+        154,
+        152,
+        145,
+        134,
+        147
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 50,
+      "reorder_level": 80,
+      "trend_7d": [
+        49,
+        49,
+        45,
+        49,
+        52,
+        46,
+        50
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1298,
-      "reorder_level": 150,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 332,
+      "reorder_level": 60,
       "trend_7d": [
-        1164,
-        1314,
-        1350,
-        1487,
-        1257,
-        1489,
-        1298
+        297,
+        336,
+        345,
+        380,
+        321,
+        380,
+        332
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 754,
-      "reorder_level": 150,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 196,
+      "reorder_level": 60,
       "trend_7d": [
-        739,
-        687,
-        682,
-        790,
-        729,
-        687,
-        754
+        192,
+        178,
+        177,
+        205,
+        189,
+        178,
+        196
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-DDW-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 1128,
-      "reorder_level": 150,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 289,
+      "reorder_level": 60,
       "trend_7d": [
-        1146,
-        966,
-        1227,
-        979,
-        1196,
-        1012,
-        1128
+        293,
+        247,
+        314,
+        250,
+        306,
+        259,
+        289
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-001",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-010",
       "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
@@ -9322,24 +9438,24 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 283,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 243,
+      "reorder_level": 60,
       "trend_7d": [
-        261,
-        251,
-        319,
-        320,
-        243,
-        242,
-        283
+        224,
+        216,
+        274,
+        275,
+        208,
+        208,
+        243
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-003",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-012",
       "qty_packs": 249,
       "reorder_level": 60,
       "trend_7d": [
@@ -9354,8 +9470,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-004",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-013",
       "qty_packs": 242,
       "reorder_level": 60,
       "trend_7d": [
@@ -9370,8 +9486,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-005",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-014",
       "qty_packs": 295,
       "reorder_level": 60,
       "trend_7d": [
@@ -9386,40 +9502,40 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 391,
-      "reorder_level": 80,
-      "trend_7d": [
-        395,
-        336,
-        388,
-        439,
-        432,
-        434,
-        391
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 426,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 351,
       "reorder_level": 60,
       "trend_7d": [
-        374,
-        419,
-        415,
-        484,
-        494,
-        419,
-        426
+        355,
+        301,
+        348,
+        394,
+        388,
+        389,
+        351
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-008",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 466,
+      "reorder_level": 80,
+      "trend_7d": [
+        409,
+        458,
+        454,
+        529,
+        540,
+        459,
+        466
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-017",
       "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
@@ -9434,8 +9550,8 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-009",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-018",
       "qty_packs": 305,
       "reorder_level": 60,
       "trend_7d": [
@@ -9450,8 +9566,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-010",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-019",
       "qty_packs": 332,
       "reorder_level": 60,
       "trend_7d": [
@@ -9466,8 +9582,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-011",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-020",
       "qty_packs": 231,
       "reorder_level": 60,
       "trend_7d": [
@@ -9482,8 +9598,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-012",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-021",
       "qty_packs": 431,
       "reorder_level": 60,
       "trend_7d": [
@@ -9498,8 +9614,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-013",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-022",
       "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
@@ -9514,8 +9630,8 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-014",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-023",
       "qty_packs": 376,
       "reorder_level": 60,
       "trend_7d": [
@@ -9530,8 +9646,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-015",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-024",
       "qty_packs": 284,
       "reorder_level": 60,
       "trend_7d": [
@@ -9546,8 +9662,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-016",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-025",
       "qty_packs": 547,
       "reorder_level": 80,
       "trend_7d": [
@@ -9562,8 +9678,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-017",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-026",
       "qty_packs": 36,
       "reorder_level": 60,
       "trend_7d": [
@@ -9578,8 +9694,8 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-018",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-027",
       "qty_packs": 162,
       "reorder_level": 60,
       "trend_7d": [
@@ -9594,56 +9710,56 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 330,
-      "reorder_level": 60,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 370,
+      "reorder_level": 80,
       "trend_7d": [
-        338,
-        315,
-        294,
-        363,
-        382,
-        346,
-        330
+        380,
+        354,
+        330,
+        407,
+        429,
+        388,
+        370
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 214,
-      "reorder_level": 60,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 254,
+      "reorder_level": 80,
       "trend_7d": [
-        239,
-        227,
-        240,
-        192,
-        224,
-        194,
-        214
+        283,
+        270,
+        285,
+        228,
+        266,
+        231,
+        254
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 452,
-      "reorder_level": 60,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 492,
+      "reorder_level": 80,
       "trend_7d": [
-        489,
-        399,
-        470,
-        461,
-        465,
-        430,
-        452
+        532,
+        434,
+        511,
+        502,
+        506,
+        468,
+        492
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-022",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-031",
       "qty_packs": 201,
       "reorder_level": 60,
       "trend_7d": [
@@ -9658,24 +9774,24 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 206,
-      "reorder_level": 60,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 246,
+      "reorder_level": 80,
       "trend_7d": [
-        196,
-        199,
-        191,
-        197,
-        242,
-        204,
-        206
+        234,
+        238,
+        228,
+        235,
+        289,
+        244,
+        246
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-024",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-033",
       "qty_packs": 205,
       "reorder_level": 60,
       "trend_7d": [
@@ -9690,24 +9806,24 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 41,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 26,
+      "reorder_level": 60,
       "trend_7d": [
-        45,
-        41,
-        46,
-        36,
-        37,
-        43,
-        41
+        28,
+        26,
+        29,
+        23,
+        23,
+        27,
+        26
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-026",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-035",
       "qty_packs": 415,
       "reorder_level": 60,
       "trend_7d": [
@@ -9722,8 +9838,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-027",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-036",
       "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
@@ -9738,56 +9854,56 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 396,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 356,
+      "reorder_level": 60,
       "trend_7d": [
-        424,
-        366,
-        428,
-        342,
-        391,
-        446,
-        396
+        381,
+        329,
+        385,
+        308,
+        351,
+        401,
+        356
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 498,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 458,
+      "reorder_level": 60,
       "trend_7d": [
-        531,
-        432,
-        569,
-        533,
-        562,
-        557,
-        498
+        488,
+        397,
+        523,
+        490,
+        517,
+        513,
+        458
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 389,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 349,
+      "reorder_level": 60,
       "trend_7d": [
-        371,
-        354,
-        393,
-        422,
-        354,
-        410,
-        389
+        333,
+        318,
+        352,
+        379,
+        318,
+        368,
+        349
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-031",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-040",
       "qty_packs": 446,
       "reorder_level": 60,
       "trend_7d": [
@@ -9802,24 +9918,24 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 619,
-      "reorder_level": 80,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 258,
+      "reorder_level": 60,
       "trend_7d": [
-        581,
-        584,
-        587,
-        671,
-        678,
-        682,
-        619
+        271,
+        249,
+        301,
+        261,
+        275,
+        221,
+        258
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-033",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-042",
       "qty_packs": 296,
       "reorder_level": 60,
       "trend_7d": [
@@ -9834,8 +9950,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-034",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-043",
       "qty_packs": 341,
       "reorder_level": 60,
       "trend_7d": [
@@ -9850,8 +9966,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-035",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-044",
       "qty_packs": 22,
       "reorder_level": 60,
       "trend_7d": [
@@ -9866,8 +9982,8 @@
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-036",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-045",
       "qty_packs": 437,
       "reorder_level": 60,
       "trend_7d": [
@@ -9882,8 +9998,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-037",
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-046",
       "qty_packs": 175,
       "reorder_level": 60,
       "trend_7d": [
@@ -9898,192 +10014,4144 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 123,
-      "reorder_level": 60,
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 163,
+      "reorder_level": 80,
       "trend_7d": [
-        124,
-        111,
-        134,
-        116,
+        164,
+        147,
+        178,
+        154,
+        145,
+        167,
+        163
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 491,
+      "reorder_level": 80,
+      "trend_7d": [
+        539,
+        514,
+        457,
+        545,
+        555,
+        460,
+        491
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 379,
+      "reorder_level": 80,
+      "trend_7d": [
+        445,
+        326,
+        435,
+        436,
+        373,
+        445,
+        379
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-MC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 609,
+      "reorder_level": 80,
+      "trend_7d": [
+        519,
+        666,
+        533,
+        598,
+        717,
+        632,
+        609
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 121,
+      "reorder_level": 30,
+      "trend_7d": [
+        128,
+        106,
+        104,
+        107,
+        142,
         109,
+        121
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 104,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        105,
+        100,
+        106,
+        107,
+        100,
+        104
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 91,
+      "reorder_level": 30,
+      "trend_7d": [
+        80,
+        95,
+        92,
+        81,
+        84,
+        105,
+        91
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 57,
+      "reorder_level": 30,
+      "trend_7d": [
+        62,
+        66,
+        65,
+        51,
+        66,
+        55,
+        57
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 8,
+      "reorder_level": 30,
+      "trend_7d": [
+        7,
+        7,
+        8,
+        7,
+        8,
+        9,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        53,
+        64,
+        62,
+        54,
+        54,
+        60,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 147,
+      "reorder_level": 30,
+      "trend_7d": [
+        135,
+        169,
+        168,
+        156,
+        146,
+        135,
+        147
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 84,
+      "reorder_level": 30,
+      "trend_7d": [
+        76,
+        77,
+        73,
+        87,
+        95,
+        80,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        86,
+        112,
+        102,
+        102,
+        108,
+        98,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 63,
+      "reorder_level": 30,
+      "trend_7d": [
+        54,
+        63,
+        68,
+        73,
+        60,
+        67,
+        63
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 146,
+      "reorder_level": 30,
+      "trend_7d": [
+        163,
+        135,
+        142,
+        151,
+        132,
+        154,
+        146
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 163,
+      "reorder_level": 40,
+      "trend_7d": [
+        156,
+        138,
+        185,
+        166,
+        171,
+        180,
+        163
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 96,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        87,
+        98,
+        106,
+        106,
+        98,
+        96
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        73,
+        84,
+        81,
+        81,
+        87,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 43,
+      "reorder_level": 30,
+      "trend_7d": [
+        46,
+        49,
+        47,
+        50,
+        48,
+        41,
+        43
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 9,
+      "reorder_level": 30,
+      "trend_7d": [
+        9,
+        7,
+        7,
+        9,
+        8,
+        10,
+        9
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 117,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        121,
+        105,
+        102,
+        132,
+        132,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 87,
+      "reorder_level": 30,
+      "trend_7d": [
+        86,
+        87,
+        87,
+        88,
+        97,
+        89,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 23,
+      "reorder_level": 30,
+      "trend_7d": [
+        24,
+        21,
+        22,
+        27,
+        23,
+        22,
+        23
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
+        113,
+        127,
+        117,
+        128,
+        120,
+        108,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 138,
+      "reorder_level": 40,
+      "trend_7d": [
+        134,
+        125,
+        140,
+        138,
+        161,
+        138,
+        138
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 144,
+      "reorder_level": 30,
+      "trend_7d": [
+        143,
+        140,
+        149,
+        133,
+        141,
+        138,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 146,
+      "reorder_level": 30,
+      "trend_7d": [
+        159,
+        142,
+        145,
         126,
+        138,
+        128,
+        146
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 138,
+      "reorder_level": 40,
+      "trend_7d": [
+        127,
+        136,
+        127,
+        149,
+        141,
+        143,
+        138
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 187,
+      "reorder_level": 40,
+      "trend_7d": [
+        169,
+        203,
+        186,
+        190,
+        220,
+        177,
+        187
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 79,
+      "reorder_level": 30,
+      "trend_7d": [
+        75,
+        69,
+        91,
+        78,
+        72,
+        88,
+        79
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 69,
+      "reorder_level": 40,
+      "trend_7d": [
+        79,
+        66,
+        81,
+        72,
+        81,
+        65,
+        69
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 12,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        13,
+        13,
+        13,
+        12,
+        11,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
+        122,
+        129,
+        107,
+        129,
+        117,
+        101,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 81,
+      "reorder_level": 30,
+      "trend_7d": [
+        77,
+        86,
+        81,
+        84,
+        84,
+        71,
+        81
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 111,
+      "reorder_level": 30,
+      "trend_7d": [
+        98,
+        123,
+        119,
+        130,
+        96,
+        117,
+        111
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 65,
+      "reorder_level": 30,
+      "trend_7d": [
+        76,
+        66,
+        63,
+        71,
+        59,
+        58,
+        65
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 21,
+      "reorder_level": 30,
+      "trend_7d": [
+        20,
+        22,
+        20,
+        21,
+        22,
+        21,
+        21
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 113,
+      "reorder_level": 30,
+      "trend_7d": [
+        107,
+        104,
+        111,
+        105,
+        118,
+        102,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 96,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        85,
+        96,
+        96,
+        93,
+        110,
+        96
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 14,
+      "reorder_level": 30,
+      "trend_7d": [
+        12,
+        14,
+        14,
+        12,
+        16,
+        12,
+        14
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 120,
+      "reorder_level": 30,
+      "trend_7d": [
+        121,
+        115,
+        106,
+        113,
+        136,
+        108,
+        120
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 12,
+      "reorder_level": 30,
+      "trend_7d": [
+        11,
+        13,
+        12,
+        11,
+        12,
+        11,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        85,
+        101,
+        110,
+        108,
+        97,
+        117,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 99,
+      "reorder_level": 40,
+      "trend_7d": [
+        104,
+        88,
+        112,
+        116,
+        101,
+        93,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 172,
+      "reorder_level": 40,
+      "trend_7d": [
+        192,
+        156,
+        185,
+        163,
+        179,
+        194,
+        172
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 75,
+      "reorder_level": 40,
+      "trend_7d": [
+        65,
+        71,
+        64,
+        86,
+        80,
+        69,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-001",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-002",
+      "qty_packs": 195,
+      "reorder_level": 40,
+      "trend_7d": [
+        225,
+        215,
+        196,
+        222,
+        215,
+        186,
+        195
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-003",
+      "qty_packs": 119,
+      "reorder_level": 30,
+      "trend_7d": [
+        137,
+        138,
+        121,
+        131,
+        126,
+        122,
+        119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-004",
+      "qty_packs": 130,
+      "reorder_level": 30,
+      "trend_7d": [
+        114,
+        129,
+        149,
+        122,
+        127,
+        118,
+        130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-005",
+      "qty_packs": 118,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        104,
+        100,
+        116,
+        114,
+        104,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-006",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-007",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        120,
+        103,
+        99,
+        115,
+        119,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-008",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-009",
+      "qty_packs": 129,
+      "reorder_level": 30,
+      "trend_7d": [
+        150,
+        136,
+        141,
+        142,
+        148,
+        144,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-010",
+      "qty_packs": 135,
+      "reorder_level": 30,
+      "trend_7d": [
+        141,
+        124,
+        135,
+        131,
+        158,
+        118,
+        135
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-011",
+      "qty_packs": 10,
+      "reorder_level": 30,
+      "trend_7d": [
+        10,
+        10,
+        9,
+        9,
+        9,
+        11,
+        10
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-012",
+      "qty_packs": 21,
+      "reorder_level": 30,
+      "trend_7d": [
+        18,
+        24,
+        22,
+        20,
+        24,
+        20,
+        21
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-013",
+      "qty_packs": 82,
+      "reorder_level": 30,
+      "trend_7d": [
+        93,
+        70,
+        96,
+        79,
+        82,
+        86,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-014",
+      "qty_packs": 18,
+      "reorder_level": 30,
+      "trend_7d": [
+        17,
+        16,
+        16,
+        20,
+        15,
+        18,
+        18
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-015",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-016",
+      "qty_packs": 8,
+      "reorder_level": 40,
+      "trend_7d": [
+        8,
+        8,
+        9,
+        7,
+        8,
+        8,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-017",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        139,
+        138,
+        144,
+        124,
+        125,
+        160,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-018",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        55,
+        55,
+        64,
+        70,
+        57,
+        64,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-019",
+      "qty_packs": 16,
+      "reorder_level": 30,
+      "trend_7d": [
+        18,
+        15,
+        16,
+        14,
+        13,
+        14,
+        16
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-020",
+      "qty_packs": 150,
+      "reorder_level": 30,
+      "trend_7d": [
+        152,
+        165,
+        132,
+        174,
+        168,
+        176,
+        150
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-021",
+      "qty_packs": 99,
+      "reorder_level": 30,
+      "trend_7d": [
+        86,
+        110,
+        102,
+        106,
+        110,
+        90,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-022",
+      "qty_packs": 123,
+      "reorder_level": 30,
+      "trend_7d": [
+        121,
+        117,
+        135,
+        122,
+        107,
+        118,
         123
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-023",
+      "qty_packs": 68,
+      "reorder_level": 30,
+      "trend_7d": [
+        60,
+        79,
+        75,
+        75,
+        73,
+        71,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-024",
+      "qty_packs": 104,
+      "reorder_level": 30,
+      "trend_7d": [
+        113,
+        94,
+        101,
+        115,
+        109,
+        92,
+        104
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-025",
+      "qty_packs": 110,
+      "reorder_level": 40,
+      "trend_7d": [
+        107,
+        118,
+        122,
+        94,
+        121,
+        102,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-026",
+      "qty_packs": 86,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        87,
+        81,
+        84,
+        74,
+        101,
+        86
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-027",
+      "qty_packs": 66,
+      "reorder_level": 30,
+      "trend_7d": [
+        61,
+        77,
+        67,
+        57,
+        60,
+        57,
+        66
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-028",
+      "qty_packs": 176,
+      "reorder_level": 40,
+      "trend_7d": [
+        153,
+        192,
+        190,
+        169,
+        204,
+        205,
+        176
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-029",
+      "qty_packs": 68,
+      "reorder_level": 40,
+      "trend_7d": [
+        66,
+        65,
+        59,
+        76,
+        71,
+        77,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-030",
+      "qty_packs": 183,
+      "reorder_level": 40,
+      "trend_7d": [
+        169,
+        207,
+        175,
+        157,
+        208,
+        165,
+        183
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-031",
+      "qty_packs": 88,
+      "reorder_level": 30,
+      "trend_7d": [
+        95,
+        101,
+        87,
+        93,
+        95,
+        95,
+        88
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-032",
+      "qty_packs": 195,
+      "reorder_level": 40,
+      "trend_7d": [
+        225,
+        210,
+        185,
+        183,
+        209,
+        207,
+        195
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-033",
+      "qty_packs": 52,
+      "reorder_level": 30,
+      "trend_7d": [
+        53,
+        55,
+        56,
+        59,
+        46,
+        53,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-034",
+      "qty_packs": 45,
+      "reorder_level": 30,
+      "trend_7d": [
+        52,
+        44,
+        49,
+        43,
+        52,
+        42,
+        45
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-035",
+      "qty_packs": 13,
+      "reorder_level": 30,
+      "trend_7d": [
+        12,
+        13,
+        13,
+        14,
+        14,
+        14,
+        13
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-036",
+      "qty_packs": 118,
+      "reorder_level": 30,
+      "trend_7d": [
+        116,
+        112,
+        109,
+        105,
+        110,
+        113,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-037",
+      "qty_packs": 148,
+      "reorder_level": 30,
+      "trend_7d": [
+        143,
+        151,
+        171,
+        172,
+        131,
+        170,
+        148
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-038",
+      "qty_packs": 73,
+      "reorder_level": 30,
+      "trend_7d": [
+        70,
+        84,
+        72,
+        72,
+        64,
+        83,
+        73
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
       "edl_code": "EDL-039",
-      "qty_packs": 451,
-      "reorder_level": 60,
+      "qty_packs": 142,
+      "reorder_level": 30,
       "trend_7d": [
-        495,
-        472,
-        419,
-        501,
-        510,
-        422,
-        451
+        158,
+        159,
+        163,
+        154,
+        141,
+        162,
+        142
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
+      "facility_id": "RPR-CHC-02",
       "edl_code": "EDL-040",
-      "qty_packs": 339,
-      "reorder_level": 60,
+      "qty_packs": 125,
+      "reorder_level": 30,
       "trend_7d": [
-        398,
-        292,
-        389,
-        390,
-        333,
-        398,
-        339
+        130,
+        143,
+        116,
+        141,
+        120,
+        138,
+        125
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
+      "facility_id": "RPR-CHC-02",
       "edl_code": "EDL-041",
-      "qty_packs": 124,
-      "reorder_level": 60,
+      "qty_packs": 105,
+      "reorder_level": 30,
+      "trend_7d": [
+        116,
+        98,
+        94,
+        117,
+        103,
+        103,
+        105
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-042",
+      "qty_packs": 5,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-043",
+      "qty_packs": 139,
+      "reorder_level": 30,
+      "trend_7d": [
+        162,
+        159,
+        156,
+        148,
+        139,
+        155,
+        139
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-044",
+      "qty_packs": 69,
+      "reorder_level": 30,
+      "trend_7d": [
+        73,
+        76,
+        76,
+        67,
+        59,
+        73,
+        69
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-045",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-046",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-047",
+      "qty_packs": 80,
+      "reorder_level": 40,
+      "trend_7d": [
+        83,
+        76,
+        86,
+        75,
+        81,
+        82,
+        80
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-048",
+      "qty_packs": 101,
+      "reorder_level": 40,
+      "trend_7d": [
+        98,
+        116,
+        92,
+        115,
+        94,
+        95,
+        101
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-049",
+      "qty_packs": 88,
+      "reorder_level": 40,
+      "trend_7d": [
+        77,
+        103,
+        81,
+        100,
+        87,
+        80,
+        88
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-02",
+      "edl_code": "EDL-050",
+      "qty_packs": 112,
+      "reorder_level": 40,
+      "trend_7d": [
+        111,
+        96,
+        132,
+        121,
+        103,
+        130,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-001",
+      "qty_packs": 107,
+      "reorder_level": 30,
+      "trend_7d": [
+        110,
+        105,
+        110,
+        113,
+        107,
+        109,
+        107
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-002",
+      "qty_packs": 94,
+      "reorder_level": 40,
+      "trend_7d": [
+        95,
+        84,
+        104,
+        83,
+        91,
+        80,
+        94
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-003",
+      "qty_packs": 70,
+      "reorder_level": 30,
+      "trend_7d": [
+        79,
+        70,
+        76,
+        64,
+        62,
+        81,
+        70
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-004",
+      "qty_packs": 51,
+      "reorder_level": 30,
+      "trend_7d": [
+        46,
+        53,
+        49,
+        49,
+        49,
+        45,
+        51
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-005",
+      "qty_packs": 90,
+      "reorder_level": 30,
+      "trend_7d": [
+        77,
+        90,
+        76,
+        96,
+        97,
+        93,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-006",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        86,
+        77,
+        86,
+        79,
+        86,
+        78,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-007",
+      "qty_packs": 72,
+      "reorder_level": 30,
+      "trend_7d": [
+        76,
+        79,
+        73,
+        67,
+        79,
+        74,
+        72
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-008",
+      "qty_packs": 84,
+      "reorder_level": 30,
+      "trend_7d": [
+        82,
+        79,
+        98,
+        85,
+        98,
+        84,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-009",
+      "qty_packs": 55,
+      "reorder_level": 30,
+      "trend_7d": [
+        62,
+        63,
+        64,
+        60,
+        56,
+        50,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-010",
+      "qty_packs": 95,
+      "reorder_level": 30,
+      "trend_7d": [
+        111,
+        95,
+        104,
+        84,
+        89,
+        84,
+        95
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-011",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        52,
+        58,
+        48,
+        60,
+        58,
+        49,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-012",
+      "qty_packs": 40,
+      "reorder_level": 30,
+      "trend_7d": [
+        39,
+        44,
+        42,
+        37,
+        45,
+        43,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-013",
+      "qty_packs": 144,
+      "reorder_level": 30,
+      "trend_7d": [
+        136,
+        139,
+        136,
+        165,
+        140,
+        125,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-014",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-015",
+      "qty_packs": 107,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        110,
+        113,
+        106,
+        123,
+        121,
+        107
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-016",
+      "qty_packs": 144,
+      "reorder_level": 40,
+      "trend_7d": [
+        132,
+        133,
+        148,
+        151,
+        158,
+        140,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-017",
+      "qty_packs": 81,
+      "reorder_level": 30,
+      "trend_7d": [
+        93,
+        77,
+        93,
+        73,
+        91,
+        81,
+        81
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-018",
+      "qty_packs": 77,
+      "reorder_level": 30,
+      "trend_7d": [
+        65,
+        86,
+        75,
+        68,
+        75,
+        66,
+        77
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-019",
+      "qty_packs": 115,
+      "reorder_level": 30,
+      "trend_7d": [
+        102,
+        133,
+        126,
+        103,
+        102,
+        103,
+        115
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-020",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-021",
+      "qty_packs": 24,
+      "reorder_level": 30,
+      "trend_7d": [
+        21,
+        27,
+        21,
+        28,
+        27,
+        24,
+        24
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-022",
+      "qty_packs": 71,
+      "reorder_level": 30,
+      "trend_7d": [
+        80,
+        78,
+        83,
+        82,
+        83,
+        80,
+        71
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-023",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        90,
+        110,
+        96,
+        101,
+        112,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-024",
+      "qty_packs": 132,
+      "reorder_level": 30,
+      "trend_7d": [
+        133,
+        136,
+        127,
+        125,
+        123,
+        112,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-025",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-026",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        56,
+        59,
+        70,
+        66,
+        56,
+        58,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-027",
+      "qty_packs": 105,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        101,
+        100,
+        121,
+        106,
+        100,
+        105
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-028",
+      "qty_packs": 174,
+      "reorder_level": 40,
+      "trend_7d": [
+        171,
+        178,
+        179,
+        171,
+        176,
+        171,
+        174
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-029",
+      "qty_packs": 102,
+      "reorder_level": 40,
+      "trend_7d": [
+        105,
+        107,
+        113,
+        119,
+        108,
+        94,
+        102
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-030",
+      "qty_packs": 144,
+      "reorder_level": 40,
+      "trend_7d": [
+        157,
+        162,
+        166,
+        169,
+        151,
+        134,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-031",
+      "qty_packs": 148,
+      "reorder_level": 30,
+      "trend_7d": [
+        173,
+        147,
+        136,
+        128,
+        162,
+        174,
+        148
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-032",
+      "qty_packs": 112,
+      "reorder_level": 40,
+      "trend_7d": [
+        110,
+        102,
+        113,
+        128,
+        108,
+        115,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-033",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        91,
+        95,
+        84,
+        101,
+        83,
+        98,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-034",
+      "qty_packs": 19,
+      "reorder_level": 30,
+      "trend_7d": [
+        19,
+        21,
+        16,
+        16,
+        20,
+        20,
+        19
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-035",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
+        118,
+        96,
+        109,
+        125,
+        112,
+        115,
+        112
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-036",
+      "qty_packs": 17,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        19,
+        18,
+        14,
+        15,
+        18,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-037",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        64,
+        50,
+        50,
+        63,
+        51,
+        47,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-038",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        89,
+        90,
+        110,
+        89,
+        105,
+        117,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-039",
+      "qty_packs": 132,
+      "reorder_level": 30,
+      "trend_7d": [
+        116,
+        151,
+        144,
+        144,
+        145,
+        118,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-040",
+      "qty_packs": 61,
+      "reorder_level": 30,
+      "trend_7d": [
+        54,
+        60,
+        71,
+        56,
+        58,
+        65,
+        61
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-041",
+      "qty_packs": 59,
+      "reorder_level": 30,
+      "trend_7d": [
+        67,
+        64,
+        67,
+        52,
+        65,
+        51,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-042",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        160,
+        128,
+        156,
+        161,
+        124,
+        126,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-043",
+      "qty_packs": 15,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        16,
+        14,
+        17,
+        13,
+        13,
+        15
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-044",
+      "qty_packs": 54,
+      "reorder_level": 30,
+      "trend_7d": [
+        61,
+        60,
+        63,
+        49,
+        51,
+        57,
+        54
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-045",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-046",
+      "qty_packs": 119,
+      "reorder_level": 30,
+      "trend_7d": [
+        129,
+        127,
+        117,
+        116,
+        129,
+        103,
+        119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-047",
+      "qty_packs": 17,
+      "reorder_level": 40,
+      "trend_7d": [
+        16,
+        16,
+        15,
+        17,
+        17,
+        15,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-048",
+      "qty_packs": 92,
+      "reorder_level": 40,
+      "trend_7d": [
+        106,
+        91,
+        106,
+        89,
+        79,
+        93,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-049",
+      "qty_packs": 125,
+      "reorder_level": 40,
       "trend_7d": [
         121,
-        108,
-        127,
-        139,
-        114,
-        139,
-        124
+        140,
+        144,
+        124,
+        140,
+        140,
+        125
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 445,
-      "reorder_level": 60,
+      "facility_id": "RPR-CHC-03",
+      "edl_code": "EDL-050",
+      "qty_packs": 138,
+      "reorder_level": 40,
       "trend_7d": [
-        487,
-        428,
-        386,
-        384,
-        434,
-        418,
-        445
+        137,
+        158,
+        157,
+        144,
+        154,
+        128,
+        138
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "BSP-MC-01",
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        41,
+        33,
+        36,
+        30,
+        35,
+        40,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 40,
+      "reorder_level": 20,
+      "trend_7d": [
+        43,
+        34,
+        36,
+        46,
+        42,
+        39,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 21,
+      "reorder_level": 15,
+      "trend_7d": [
+        19,
+        21,
+        21,
+        20,
+        19,
+        19,
+        21
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 40,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        40,
+        46,
+        42,
+        38,
+        46,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        24,
+        23,
+        25,
+        26,
+        25,
+        20,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        42,
+        42,
+        31,
+        41,
+        33,
+        41,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        39,
+        42,
+        32,
+        33,
+        43,
+        34,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 4,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 36,
+      "reorder_level": 20,
+      "trend_7d": [
+        35,
+        39,
+        38,
+        41,
+        37,
+        39,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 57,
+      "reorder_level": 15,
+      "trend_7d": [
+        61,
+        61,
+        56,
+        62,
+        63,
+        60,
+        57
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 28,
+      "reorder_level": 15,
+      "trend_7d": [
+        28,
+        24,
+        27,
+        25,
+        25,
+        28,
+        28
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 25,
+      "reorder_level": 15,
+      "trend_7d": [
+        22,
+        25,
+        25,
+        27,
+        28,
+        22,
+        25
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 5,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 44,
+      "reorder_level": 15,
+      "trend_7d": [
+        38,
+        44,
+        39,
+        45,
+        50,
+        37,
+        44
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        15,
+        10,
+        6,
+        3,
+        1,
+        0,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 39,
+      "reorder_level": 20,
+      "trend_7d": [
+        39,
+        42,
+        33,
+        36,
+        39,
+        45,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 5,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        41,
+        36,
+        42,
+        40,
+        37,
+        37,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 27,
+      "reorder_level": 15,
+      "trend_7d": [
+        28,
+        30,
+        23,
+        31,
+        24,
+        28,
+        27
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 35,
+      "reorder_level": 15,
+      "trend_7d": [
+        37,
+        38,
+        34,
+        35,
+        33,
+        37,
+        35
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 34,
+      "reorder_level": 15,
+      "trend_7d": [
+        32,
+        31,
+        36,
+        38,
+        36,
+        35,
+        34
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 34,
+      "reorder_level": 15,
+      "trend_7d": [
+        34,
+        36,
+        28,
+        30,
+        35,
+        32,
+        34
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        31,
+        37,
+        35,
+        33,
+        38,
+        36,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 53,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        48,
+        61,
+        61,
+        53,
+        53,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 42,
+      "reorder_level": 15,
+      "trend_7d": [
+        45,
+        44,
+        37,
+        39,
+        47,
+        41,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
       "edl_code": "EDL-043",
-      "qty_packs": 476,
-      "reorder_level": 60,
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        37,
+        39,
+        41,
+        40,
+        43,
+        40,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 58,
+      "reorder_level": 15,
+      "trend_7d": [
+        51,
+        58,
+        61,
+        52,
+        58,
+        57,
+        58
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 48,
+      "reorder_level": 20,
+      "trend_7d": [
+        42,
+        53,
+        47,
+        48,
+        43,
+        49,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 62,
+      "reorder_level": 20,
+      "trend_7d": [
+        60,
+        71,
+        71,
+        69,
+        58,
+        58,
+        62
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RPR-PHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 78,
+      "reorder_level": 20,
+      "trend_7d": [
+        83,
+        74,
+        68,
+        86,
+        66,
+        80,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 1006,
+      "reorder_level": 100,
+      "trend_7d": [
+        1160,
+        1164,
+        953,
+        913,
+        984,
+        865,
+        1006
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 0,
+      "reorder_level": 150,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 313,
+      "reorder_level": 100,
+      "trend_7d": [
+        368,
+        365,
+        277,
+        333,
+        360,
+        294,
+        313
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 1084,
+      "reorder_level": 100,
+      "trend_7d": [
+        1134,
+        1182,
+        1149,
+        1233,
+        1257,
+        1150,
+        1084
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 305,
+      "reorder_level": 100,
+      "trend_7d": [
+        306,
+        335,
+        261,
+        337,
+        282,
+        319,
+        305
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 911,
+      "reorder_level": 150,
+      "trend_7d": [
+        953,
+        1000,
+        1056,
+        1069,
+        929,
+        880,
+        911
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 595,
+      "reorder_level": 100,
+      "trend_7d": [
+        509,
+        608,
+        616,
+        700,
+        590,
+        623,
+        595
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 847,
+      "reorder_level": 100,
+      "trend_7d": [
+        960,
+        919,
+        795,
+        848,
+        833,
+        859,
+        847
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 1028,
+      "reorder_level": 100,
+      "trend_7d": [
+        1204,
+        1089,
+        1056,
+        1136,
+        994,
+        1128,
+        1028
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 806,
+      "reorder_level": 100,
+      "trend_7d": [
+        704,
+        690,
+        691,
+        716,
+        775,
+        923,
+        806
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 1093,
+      "reorder_level": 100,
+      "trend_7d": [
+        1126,
+        1213,
+        1199,
+        946,
+        1248,
+        1002,
+        1093
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 1117,
+      "reorder_level": 100,
+      "trend_7d": [
+        1161,
+        1111,
+        1057,
+        1198,
+        1191,
+        1017,
+        1117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 571,
+      "reorder_level": 100,
+      "trend_7d": [
+        615,
+        663,
+        507,
+        644,
+        507,
+        562,
+        571
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 1014,
+      "reorder_level": 100,
+      "trend_7d": [
+        1167,
+        1171,
+        973,
+        1104,
+        867,
+        1070,
+        1014
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 0,
+      "reorder_level": 150,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 1174,
+      "reorder_level": 100,
+      "trend_7d": [
+        1107,
+        1136,
+        1380,
+        1365,
+        1319,
+        1137,
+        1174
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 1047,
+      "reorder_level": 100,
+      "trend_7d": [
+        994,
+        1046,
+        909,
+        1006,
+        1118,
+        1149,
+        1047
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 356,
+      "reorder_level": 100,
+      "trend_7d": [
+        368,
+        392,
+        314,
+        383,
+        337,
+        346,
+        356
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 541,
+      "reorder_level": 100,
+      "trend_7d": [
+        572,
+        552,
+        564,
+        559,
+        567,
+        557,
+        541
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 998,
+      "reorder_level": 100,
+      "trend_7d": [
+        1073,
+        915,
+        886,
+        1156,
+        1160,
+        1000,
+        998
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 772,
+      "reorder_level": 100,
+      "trend_7d": [
+        838,
+        842,
+        866,
+        680,
+        665,
+        826,
+        772
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 397,
+      "reorder_level": 100,
+      "trend_7d": [
+        414,
+        413,
+        377,
+        446,
+        355,
+        424,
+        397
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 874,
+      "reorder_level": 150,
+      "trend_7d": [
+        862,
+        1008,
+        864,
+        811,
+        1014,
+        859,
+        874
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 60,
+      "reorder_level": 100,
+      "trend_7d": [
+        62,
+        52,
+        69,
+        59,
+        62,
+        60,
+        60
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 961,
+      "reorder_level": 100,
+      "trend_7d": [
+        853,
+        1068,
+        1132,
+        854,
+        1122,
+        884,
+        961
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 1484,
+      "reorder_level": 150,
+      "trend_7d": [
+        1487,
+        1603,
+        1358,
+        1395,
+        1508,
+        1336,
+        1484
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 1322,
+      "reorder_level": 150,
+      "trend_7d": [
+        1353,
+        1278,
+        1426,
+        1406,
+        1209,
+        1402,
+        1322
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 694,
+      "reorder_level": 150,
+      "trend_7d": [
+        665,
+        643,
+        662,
+        606,
+        622,
+        641,
+        694
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 534,
+      "reorder_level": 100,
       "trend_7d": [
         559,
-        546,
-        503,
-        498,
-        409,
+        486,
+        552,
         478,
-        476
+        523,
+        516,
+        534
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 547,
+      "reorder_level": 150,
+      "trend_7d": [
+        513,
+        606,
+        514,
+        514,
+        578,
+        624,
+        547
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 1044,
+      "reorder_level": 100,
+      "trend_7d": [
+        1203,
+        1218,
+        1137,
+        995,
+        980,
+        1018,
+        1044
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 650,
+      "reorder_level": 100,
+      "trend_7d": [
+        560,
+        637,
+        672,
+        678,
+        662,
+        647,
+        650
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 756,
+      "reorder_level": 100,
+      "trend_7d": [
+        855,
+        642,
+        793,
+        729,
+        888,
+        793,
+        756
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 1078,
+      "reorder_level": 100,
+      "trend_7d": [
+        1199,
+        1065,
+        1207,
+        950,
+        1088,
+        1030,
+        1078
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 64,
+      "reorder_level": 100,
+      "trend_7d": [
+        61,
+        55,
+        63,
+        65,
+        57,
+        55,
+        64
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 1013,
+      "reorder_level": 100,
+      "trend_7d": [
+        1179,
+        1147,
+        1095,
+        1119,
+        988,
+        1086,
+        1013
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 640,
+      "reorder_level": 100,
+      "trend_7d": [
+        618,
+        655,
+        546,
+        583,
+        708,
+        663,
+        640
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 973,
+      "reorder_level": 100,
+      "trend_7d": [
+        844,
+        847,
+        1092,
+        953,
+        1012,
+        876,
+        973
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 1006,
+      "reorder_level": 100,
+      "trend_7d": [
+        1182,
+        1178,
+        1058,
+        943,
+        1161,
+        1084,
+        1006
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 52,
+      "reorder_level": 100,
+      "trend_7d": [
+        55,
+        56,
+        60,
+        58,
+        49,
+        50,
+        52
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 581,
+      "reorder_level": 100,
+      "trend_7d": [
+        526,
+        526,
+        642,
+        505,
+        515,
+        497,
+        581
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 834,
+      "reorder_level": 100,
+      "trend_7d": [
+        825,
+        918,
+        956,
+        840,
+        865,
+        712,
+        834
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 606,
+      "reorder_level": 100,
+      "trend_7d": [
+        633,
+        688,
+        653,
+        595,
+        541,
+        646,
+        606
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 1726,
+      "reorder_level": 150,
+      "trend_7d": [
+        1631,
+        1887,
+        1914,
+        1897,
+        1958,
+        1620,
+        1726
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 1778,
+      "reorder_level": 150,
+      "trend_7d": [
+        1707,
+        1792,
+        2078,
+        1957,
+        1606,
+        1974,
+        1778
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 0,
+      "reorder_level": 150,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 1432,
+      "reorder_level": 150,
+      "trend_7d": [
+        1541,
+        1653,
+        1381,
+        1488,
+        1230,
+        1227,
+        1432
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 372,
+      "edl_code": "EDL-001",
+      "qty_packs": 199,
       "reorder_level": 60,
       "trend_7d": [
-        376,
-        383,
-        377,
-        395,
-        336,
-        338,
-        372
+        228,
+        221,
+        216,
+        191,
+        209,
+        185,
+        199
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-045",
+      "edl_code": "EDL-002",
+      "qty_packs": 468,
+      "reorder_level": 80,
+      "trend_7d": [
+        441,
+        399,
+        457,
+        508,
+        413,
+        461,
+        468
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 419,
+      "reorder_level": 60,
+      "trend_7d": [
+        415,
+        376,
+        436,
+        413,
+        484,
+        492,
+        419
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 456,
+      "reorder_level": 60,
+      "trend_7d": [
+        513,
+        498,
+        436,
+        461,
+        501,
+        500,
+        456
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 364,
+      "reorder_level": 60,
+      "trend_7d": [
+        352,
+        344,
+        417,
+        346,
+        348,
+        312,
+        364
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 177,
+      "reorder_level": 80,
+      "trend_7d": [
+        152,
+        168,
+        176,
+        208,
+        168,
+        193,
+        177
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 146,
+      "reorder_level": 60,
+      "trend_7d": [
+        134,
+        154,
+        153,
+        125,
+        164,
+        131,
+        146
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 288,
+      "reorder_level": 60,
+      "trend_7d": [
+        279,
+        266,
+        315,
+        328,
+        315,
+        335,
+        288
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 29,
+      "reorder_level": 60,
+      "trend_7d": [
+        24,
+        29,
+        31,
+        33,
+        34,
+        31,
+        29
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 400,
+      "reorder_level": 60,
+      "trend_7d": [
+        409,
+        457,
+        465,
+        443,
+        414,
+        429,
+        400
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-011",
       "qty_packs": 50,
       "reorder_level": 60,
       "trend_7d": [
-        55,
-        46,
+        56,
+        50,
+        49,
+        58,
+        57,
         42,
-        45,
-        45,
-        55,
         50
       ],
       "status": "LOW_STOCK"
     },
     {
       "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 410,
+      "edl_code": "EDL-012",
+      "qty_packs": 297,
       "reorder_level": 60,
       "trend_7d": [
-        390,
-        441,
-        408,
-        478,
-        354,
-        462,
-        410
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 264,
-      "reorder_level": 80,
-      "trend_7d": [
-        271,
-        283,
-        262,
-        303,
-        277,
-        236,
-        264
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 290,
-      "reorder_level": 80,
-      "trend_7d": [
-        334,
         263,
-        340,
-        282,
-        259,
-        256,
-        290
+        284,
+        254,
+        287,
+        318,
+        306,
+        297
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 28,
-      "reorder_level": 80,
+      "edl_code": "EDL-013",
+      "qty_packs": 365,
+      "reorder_level": 60,
       "trend_7d": [
-        26,
-        31,
+        396,
+        328,
+        347,
+        368,
+        354,
+        425,
+        365
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 270,
+      "reorder_level": 60,
+      "trend_7d": [
+        267,
+        278,
+        270,
+        308,
+        279,
+        243,
+        270
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 28,
+      "reorder_level": 60,
+      "trend_7d": [
+        29,
+        27,
+        29,
         24,
-        32,
-        26,
+        27,
         32,
         28
       ],
@@ -10091,323 +14159,867 @@
     },
     {
       "facility_id": "BSP-MC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 345,
+      "edl_code": "EDL-016",
+      "qty_packs": 29,
       "reorder_level": 80,
       "trend_7d": [
-        346,
+        34,
+        34,
+        29,
+        29,
+        31,
+        30,
+        29
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 322,
+      "reorder_level": 60,
+      "trend_7d": [
+        337,
+        325,
+        371,
+        286,
+        314,
+        351,
+        322
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 395,
+      "reorder_level": 60,
+      "trend_7d": [
+        410,
+        427,
+        362,
+        403,
+        370,
+        380,
+        395
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 268,
+      "reorder_level": 60,
+      "trend_7d": [
+        252,
+        309,
+        272,
+        305,
+        291,
+        258,
+        268
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 229,
+      "reorder_level": 60,
+      "trend_7d": [
+        247,
+        236,
+        217,
+        196,
+        213,
+        214,
+        229
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 384,
+      "reorder_level": 60,
+      "trend_7d": [
+        394,
+        333,
+        437,
+        374,
+        372,
+        389,
+        384
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 397,
+      "reorder_level": 60,
+      "trend_7d": [
+        390,
+        340,
+        402,
+        365,
+        411,
+        419,
+        397
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 251,
+      "reorder_level": 60,
+      "trend_7d": [
+        286,
+        258,
+        281,
+        232,
+        283,
+        251,
+        251
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 130,
+      "reorder_level": 60,
+      "trend_7d": [
+        139,
+        116,
+        135,
+        133,
+        146,
+        150,
+        130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 163,
+      "reorder_level": 80,
+      "trend_7d": [
+        174,
+        177,
+        159,
+        152,
+        174,
+        174,
+        163
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 388,
+      "reorder_level": 60,
+      "trend_7d": [
+        372,
+        408,
+        419,
+        354,
+        454,
+        403,
+        388
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 324,
+      "reorder_level": 60,
+      "trend_7d": [
+        347,
+        367,
+        285,
+        339,
+        343,
+        334,
+        324
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 362,
+      "reorder_level": 80,
+      "trend_7d": [
+        406,
+        357,
+        363,
+        376,
+        349,
+        317,
+        362
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 12,
+      "reorder_level": 80,
+      "trend_7d": [
+        11,
+        11,
+        10,
+        11,
+        13,
+        11,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 27,
+      "reorder_level": 80,
+      "trend_7d": [
+        27,
+        28,
+        27,
+        25,
+        30,
+        31,
+        27
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 410,
+      "reorder_level": 60,
+      "trend_7d": [
+        401,
+        379,
+        375,
+        452,
+        372,
+        474,
+        410
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 596,
+      "reorder_level": 80,
+      "trend_7d": [
+        625,
+        556,
+        612,
+        653,
+        695,
+        609,
+        596
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 54,
+      "reorder_level": 60,
+      "trend_7d": [
+        54,
+        46,
+        46,
+        63,
+        63,
+        57,
+        54
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 398,
+      "reorder_level": 60,
+      "trend_7d": [
+        347,
+        449,
+        344,
+        344,
+        437,
+        431,
+        398
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 156,
+      "reorder_level": 60,
+      "trend_7d": [
+        133,
+        159,
+        178,
+        163,
+        151,
+        168,
+        156
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 315,
+      "reorder_level": 60,
+      "trend_7d": [
+        275,
+        362,
+        331,
+        331,
+        310,
+        335,
+        315
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 275,
+      "reorder_level": 60,
+      "trend_7d": [
+        258,
+        256,
+        276,
+        294,
+        255,
+        306,
+        275
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 325,
+      "reorder_level": 60,
+      "trend_7d": [
+        302,
+        365,
+        323,
+        334,
         299,
-        393,
-        345,
-        318,
-        397,
-        345
+        357,
+        325
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 385,
+      "reorder_level": 60,
+      "trend_7d": [
+        382,
+        420,
+        367,
+        425,
+        330,
+        451,
+        385
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 182,
+      "reorder_level": 60,
+      "trend_7d": [
+        214,
+        156,
+        188,
+        186,
+        177,
+        198,
+        182
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 331,
+      "reorder_level": 60,
+      "trend_7d": [
+        300,
+        341,
+        348,
+        382,
+        380,
+        372,
+        331
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 129,
+      "reorder_level": 60,
+      "trend_7d": [
+        132,
+        131,
+        135,
+        146,
+        116,
+        132,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 358,
+      "reorder_level": 60,
+      "trend_7d": [
+        371,
+        335,
+        380,
+        350,
+        373,
+        398,
+        358
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 269,
+      "reorder_level": 60,
+      "trend_7d": [
+        289,
+        283,
+        276,
+        316,
+        275,
+        274,
+        269
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 251,
+      "reorder_level": 60,
+      "trend_7d": [
+        244,
+        236,
+        254,
+        214,
+        252,
+        246,
+        251
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 432,
+      "reorder_level": 60,
+      "trend_7d": [
+        448,
+        489,
+        505,
+        389,
+        436,
+        473,
+        432
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 609,
+      "reorder_level": 80,
+      "trend_7d": [
+        662,
+        561,
+        622,
+        543,
+        664,
+        568,
+        609
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 301,
+      "reorder_level": 80,
+      "trend_7d": [
+        264,
+        287,
+        306,
+        279,
+        289,
+        271,
+        301
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 530,
+      "reorder_level": 80,
+      "trend_7d": [
+        494,
+        513,
+        594,
+        525,
+        589,
+        505,
+        530
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-MC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 191,
+      "reorder_level": 80,
+      "trend_7d": [
+        171,
+        167,
+        211,
+        184,
+        208,
+        173,
+        191
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-001",
-      "qty_packs": 124,
+      "qty_packs": 42,
       "reorder_level": 30,
       "trend_7d": [
-        130,
-        130,
-        139,
-        127,
-        113,
-        115,
-        124
+        38,
+        48,
+        39,
+        47,
+        39,
+        36,
+        42
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-002",
-      "qty_packs": 0,
+      "qty_packs": 87,
       "reorder_level": 40,
       "trend_7d": [
-        5,
-        5,
-        4,
-        4,
-        4,
-        4,
-        0
+        93,
+        87,
+        101,
+        94,
+        96,
+        80,
+        87
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-003",
-      "qty_packs": 82,
+      "qty_packs": 51,
       "reorder_level": 30,
       "trend_7d": [
-        86,
-        91,
-        83,
-        93,
-        74,
-        91,
-        82
+        53,
+        58,
+        57,
+        46,
+        45,
+        59,
+        51
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-004",
-      "qty_packs": 137,
-      "reorder_level": 30,
-      "trend_7d": [
-        158,
-        132,
-        146,
-        144,
-        154,
-        135,
-        137
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 98,
-      "reorder_level": 30,
-      "trend_7d": [
-        101,
-        88,
-        103,
-        86,
-        95,
-        114,
-        98
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 82,
-      "reorder_level": 40,
-      "trend_7d": [
-        76,
-        94,
-        91,
-        82,
-        78,
-        69,
-        82
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 107,
-      "reorder_level": 30,
-      "trend_7d": [
-        118,
-        117,
-        105,
-        91,
-        118,
-        97,
-        107
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 139,
-      "reorder_level": 30,
-      "trend_7d": [
-        125,
-        132,
-        160,
-        151,
-        145,
-        135,
-        139
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 132,
-      "reorder_level": 30,
-      "trend_7d": [
-        149,
-        135,
-        127,
-        125,
-        141,
-        151,
-        132
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 67,
-      "reorder_level": 30,
-      "trend_7d": [
-        75,
-        65,
-        61,
-        60,
-        78,
-        69,
-        67
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 123,
-      "reorder_level": 30,
-      "trend_7d": [
-        119,
-        139,
-        124,
-        129,
-        131,
-        112,
-        123
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 88,
-      "reorder_level": 30,
-      "trend_7d": [
-        99,
-        99,
-        98,
-        85,
-        97,
-        81,
-        88
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 20,
-      "reorder_level": 30,
-      "trend_7d": [
-        22,
-        20,
-        18,
-        20,
-        22,
-        20,
-        20
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 128,
-      "reorder_level": 30,
-      "trend_7d": [
-        150,
-        149,
-        109,
-        124,
-        116,
-        129,
-        128
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 170,
-      "reorder_level": 40,
-      "trend_7d": [
-        194,
-        190,
-        169,
-        165,
-        176,
-        158,
-        170
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 83,
-      "reorder_level": 30,
-      "trend_7d": [
-        96,
-        79,
-        90,
-        80,
-        82,
-        72,
-        83
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-018",
       "qty_packs": 52,
       "reorder_level": 30,
       "trend_7d": [
-        50,
-        47,
-        47,
-        51,
-        47,
-        56,
+        44,
+        46,
+        58,
+        58,
+        60,
+        54,
         52
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-019",
+      "edl_code": "EDL-005",
+      "qty_packs": 131,
+      "reorder_level": 30,
+      "trend_7d": [
+        149,
+        113,
+        131,
+        151,
+        142,
+        131,
+        131
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 84,
+      "reorder_level": 40,
+      "trend_7d": [
+        90,
+        91,
+        81,
+        97,
+        85,
+        79,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        111,
+        102,
+        95,
+        111,
+        110,
+        102,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 108,
+      "reorder_level": 30,
+      "trend_7d": [
+        111,
+        122,
+        109,
+        108,
+        126,
+        111,
+        108
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        95,
+        80,
+        94,
+        87,
+        85,
+        79,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 84,
+      "reorder_level": 30,
+      "trend_7d": [
+        88,
+        81,
+        89,
+        74,
+        80,
+        91,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 95,
+      "reorder_level": 30,
+      "trend_7d": [
+        96,
+        80,
+        96,
+        84,
+        96,
+        93,
+        95
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 116,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        121,
+        117,
+        108,
+        130,
+        120,
+        116
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 91,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        88,
+        97,
+        99,
+        79,
+        80,
+        91
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 125,
+      "reorder_level": 30,
+      "trend_7d": [
+        119,
+        114,
+        109,
+        126,
+        137,
+        131,
+        125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 96,
+      "reorder_level": 40,
+      "trend_7d": [
+        109,
+        87,
+        90,
+        112,
+        110,
+        98,
+        96
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-017",
       "qty_packs": 112,
       "reorder_level": 30,
       "trend_7d": [
-        114,
-        104,
-        101,
-        121,
-        111,
-        114,
+        117,
+        97,
+        123,
+        95,
+        108,
+        103,
         112
       ],
       "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 96,
+      "reorder_level": 30,
+      "trend_7d": [
+        109,
+        99,
+        107,
+        109,
+        83,
+        82,
+        96
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
@@ -10428,80 +15040,80 @@
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-021",
-      "qty_packs": 78,
+      "qty_packs": 98,
       "reorder_level": 30,
       "trend_7d": [
-        82,
-        71,
-        74,
-        82,
-        77,
-        81,
-        78
+        100,
+        86,
+        91,
+        110,
+        86,
+        115,
+        98
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-022",
-      "qty_packs": 139,
+      "qty_packs": 108,
       "reorder_level": 30,
       "trend_7d": [
-        153,
-        132,
-        134,
-        162,
-        124,
-        136,
-        139
+        110,
+        122,
+        105,
+        103,
+        120,
+        118,
+        108
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-023",
-      "qty_packs": 0,
+      "qty_packs": 95,
       "reorder_level": 30,
       "trend_7d": [
-        5,
-        4,
-        4,
-        5,
-        4,
-        4,
-        0
+        82,
+        84,
+        96,
+        108,
+        87,
+        95,
+        95
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-024",
-      "qty_packs": 14,
+      "qty_packs": 141,
       "reorder_level": 30,
       "trend_7d": [
-        13,
-        14,
-        12,
-        16,
-        12,
-        16,
-        14
+        164,
+        155,
+        121,
+        132,
+        130,
+        125,
+        141
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-025",
-      "qty_packs": 122,
+      "qty_packs": 60,
       "reorder_level": 40,
       "trend_7d": [
-        135,
-        109,
-        142,
-        133,
-        140,
-        116,
-        122
+        65,
+        62,
+        53,
+        53,
+        62,
+        64,
+        60
       ],
       "status": "IN_STOCK"
     },
@@ -10511,12 +15123,12 @@
       "qty_packs": 117,
       "reorder_level": 30,
       "trend_7d": [
+        133,
+        133,
         101,
-        114,
+        134,
         121,
-        112,
-        124,
-        117,
+        108,
         117
       ],
       "status": "IN_STOCK"
@@ -10524,5014 +15136,566 @@
     {
       "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-027",
-      "qty_packs": 116,
+      "qty_packs": 115,
       "reorder_level": 30,
       "trend_7d": [
-        102,
-        119,
-        110,
-        107,
-        106,
         117,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 145,
-      "reorder_level": 40,
-      "trend_7d": [
-        151,
-        150,
-        164,
-        134,
-        154,
-        137,
-        145
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 152,
-      "reorder_level": 40,
-      "trend_7d": [
-        173,
-        139,
-        163,
-        165,
-        133,
-        146,
-        152
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 171,
-      "reorder_level": 40,
-      "trend_7d": [
-        152,
-        173,
-        195,
-        172,
-        168,
-        164,
-        171
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 136,
-      "reorder_level": 30,
-      "trend_7d": [
-        139,
-        141,
-        159,
-        155,
-        125,
-        136,
-        136
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 132,
-      "reorder_level": 40,
-      "trend_7d": [
-        127,
-        131,
-        112,
-        139,
-        148,
-        143,
-        132
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 43,
-      "reorder_level": 30,
-      "trend_7d": [
-        36,
-        44,
-        48,
-        38,
-        48,
-        38,
-        43
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 113,
-      "reorder_level": 30,
-      "trend_7d": [
-        125,
-        100,
-        114,
-        117,
-        99,
-        130,
-        113
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 22,
-      "reorder_level": 30,
-      "trend_7d": [
-        23,
-        22,
-        21,
-        19,
-        20,
-        25,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 10,
-      "reorder_level": 30,
-      "trend_7d": [
-        9,
-        11,
-        9,
-        10,
-        10,
-        9,
-        10
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 76,
-      "reorder_level": 30,
-      "trend_7d": [
-        82,
-        66,
-        65,
-        77,
-        83,
-        82,
-        76
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 51,
-      "reorder_level": 30,
-      "trend_7d": [
-        59,
-        46,
-        49,
-        48,
-        53,
-        56,
-        51
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 75,
-      "reorder_level": 30,
-      "trend_7d": [
-        74,
-        75,
-        78,
-        83,
-        84,
-        64,
-        75
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 22,
-      "reorder_level": 30,
-      "trend_7d": [
-        23,
-        19,
-        22,
-        21,
-        21,
-        21,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 145,
-      "reorder_level": 30,
-      "trend_7d": [
-        127,
-        140,
-        132,
-        139,
-        152,
-        125,
-        145
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        4,
-        4,
-        4,
-        5,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 78,
-      "reorder_level": 30,
-      "trend_7d": [
-        74,
-        88,
-        88,
-        90,
-        86,
-        78,
-        78
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 138,
-      "reorder_level": 30,
-      "trend_7d": [
-        146,
-        119,
-        159,
-        159,
-        160,
-        140,
-        138
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 121,
-      "reorder_level": 30,
-      "trend_7d": [
-        134,
         116,
-        106,
-        106,
-        120,
-        139,
-        121
+        105,
+        124,
+        116,
+        134,
+        115
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 89,
-      "reorder_level": 30,
-      "trend_7d": [
-        89,
-        95,
-        104,
-        80,
-        79,
-        75,
-        89
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 146,
-      "reorder_level": 40,
-      "trend_7d": [
-        128,
-        140,
-        158,
-        144,
-        170,
-        132,
-        146
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 95,
-      "reorder_level": 40,
-      "trend_7d": [
-        81,
-        97,
-        98,
-        111,
-        99,
-        109,
-        95
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 50,
-      "reorder_level": 40,
-      "trend_7d": [
-        42,
-        53,
-        50,
-        46,
-        56,
-        58,
-        50
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BSP-CHC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 165,
-      "reorder_level": 40,
-      "trend_7d": [
-        182,
-        190,
-        184,
-        162,
-        180,
-        150,
-        165
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 541,
-      "reorder_level": 100,
-      "trend_7d": [
-        525,
-        633,
-        475,
-        480,
-        491,
-        475,
-        541
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 1740,
-      "reorder_level": 150,
-      "trend_7d": [
-        1670,
-        1579,
-        2040,
-        1539,
-        2034,
-        1766,
-        1740
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 1132,
-      "reorder_level": 100,
-      "trend_7d": [
-        1216,
-        1129,
-        1296,
-        1101,
-        1220,
-        1301,
-        1132
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 316,
-      "reorder_level": 100,
-      "trend_7d": [
-        344,
-        290,
-        338,
-        360,
-        333,
-        321,
-        316
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 440,
-      "reorder_level": 100,
-      "trend_7d": [
-        386,
-        388,
-        455,
-        467,
-        434,
-        473,
-        440
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 1300,
-      "reorder_level": 150,
-      "trend_7d": [
-        1325,
-        1132,
-        1445,
-        1504,
-        1164,
-        1363,
-        1300
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 954,
-      "reorder_level": 100,
-      "trend_7d": [
-        1101,
-        932,
-        1048,
-        861,
-        827,
-        846,
-        954
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 718,
-      "reorder_level": 100,
-      "trend_7d": [
-        653,
-        789,
-        748,
-        813,
-        799,
-        696,
-        718
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 510,
-      "reorder_level": 100,
-      "trend_7d": [
-        499,
-        553,
-        573,
-        488,
-        462,
-        532,
-        510
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 754,
-      "reorder_level": 100,
-      "trend_7d": [
-        797,
-        846,
-        793,
-        662,
-        818,
-        774,
-        754
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 1090,
-      "reorder_level": 100,
-      "trend_7d": [
-        1203,
-        1154,
-        1222,
-        1257,
-        1068,
-        1025,
-        1090
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 300,
-      "reorder_level": 100,
-      "trend_7d": [
-        333,
-        310,
-        321,
-        334,
-        273,
-        312,
-        300
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 373,
-      "reorder_level": 100,
-      "trend_7d": [
-        356,
-        409,
-        371,
-        326,
-        358,
-        378,
-        373
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 702,
-      "reorder_level": 100,
-      "trend_7d": [
-        818,
-        782,
-        783,
-        761,
-        735,
-        717,
-        702
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 468,
-      "reorder_level": 100,
-      "trend_7d": [
-        438,
-        542,
-        510,
-        501,
-        470,
-        400,
-        468
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 931,
-      "reorder_level": 150,
-      "trend_7d": [
-        911,
-        1004,
-        1038,
-        799,
-        1025,
-        869,
-        931
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 675,
-      "reorder_level": 100,
-      "trend_7d": [
-        613,
-        690,
-        637,
-        666,
-        582,
-        796,
-        675
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 509,
-      "reorder_level": 100,
-      "trend_7d": [
-        476,
-        594,
-        523,
-        446,
-        463,
-        447,
-        509
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 988,
-      "reorder_level": 100,
-      "trend_7d": [
-        1001,
-        922,
-        1146,
-        943,
-        1011,
-        1049,
-        988
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 1127,
-      "reorder_level": 100,
-      "trend_7d": [
-        984,
-        1007,
-        1128,
-        974,
-        1084,
-        1148,
-        1127
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 938,
-      "reorder_level": 100,
-      "trend_7d": [
-        1074,
-        868,
-        1062,
-        897,
-        807,
-        1071,
-        938
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 1034,
-      "reorder_level": 100,
-      "trend_7d": [
-        1086,
-        1120,
-        1191,
-        1024,
-        1100,
-        1121,
-        1034
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 672,
-      "reorder_level": 100,
-      "trend_7d": [
-        705,
-        777,
-        725,
-        639,
-        632,
-        722,
-        672
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 958,
-      "reorder_level": 100,
-      "trend_7d": [
-        1104,
-        989,
-        1026,
-        1035,
-        1089,
-        856,
-        958
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 1538,
-      "reorder_level": 150,
-      "trend_7d": [
-        1329,
-        1472,
-        1588,
-        1743,
-        1740,
-        1360,
-        1538
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 1185,
-      "reorder_level": 100,
-      "trend_7d": [
-        1374,
-        1118,
-        1215,
-        1196,
-        1337,
-        1306,
-        1185
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 741,
-      "reorder_level": 100,
-      "trend_7d": [
-        830,
-        780,
-        793,
-        812,
-        763,
-        834,
-        741
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
       "edl_code": "EDL-028",
-      "qty_packs": 611,
-      "reorder_level": 150,
+      "qty_packs": 127,
+      "reorder_level": 40,
       "trend_7d": [
-        619,
-        689,
-        672,
-        531,
-        572,
-        653,
-        611
+        149,
+        119,
+        130,
+        129,
+        149,
+        133,
+        127
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "DRG-DDW-01",
+      "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-029",
-      "qty_packs": 545,
-      "reorder_level": 150,
-      "trend_7d": [
-        635,
-        510,
-        627,
-        519,
-        526,
-        580,
-        545
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 1321,
-      "reorder_level": 150,
-      "trend_7d": [
-        1425,
-        1472,
-        1408,
-        1394,
-        1309,
-        1524,
-        1321
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 56,
-      "reorder_level": 100,
-      "trend_7d": [
-        62,
-        63,
-        58,
-        64,
-        52,
-        63,
-        56
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 567,
-      "reorder_level": 150,
-      "trend_7d": [
-        606,
-        578,
-        547,
-        554,
-        552,
-        600,
-        567
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 566,
-      "reorder_level": 100,
-      "trend_7d": [
-        500,
-        481,
-        497,
-        607,
-        541,
-        640,
-        566
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 1087,
-      "reorder_level": 100,
-      "trend_7d": [
-        1050,
-        1202,
-        1214,
-        1240,
-        1216,
-        1264,
-        1087
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 615,
-      "reorder_level": 100,
-      "trend_7d": [
-        654,
-        709,
-        659,
-        678,
-        681,
-        602,
-        615
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 720,
-      "reorder_level": 100,
-      "trend_7d": [
-        623,
-        833,
-        693,
-        746,
-        800,
-        692,
-        720
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 1063,
-      "reorder_level": 100,
-      "trend_7d": [
-        945,
-        1036,
-        1226,
-        1010,
-        917,
-        973,
-        1063
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 407,
-      "reorder_level": 100,
-      "trend_7d": [
-        467,
-        372,
-        419,
-        477,
-        387,
-        396,
-        407
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 415,
-      "reorder_level": 100,
-      "trend_7d": [
-        441,
-        373,
-        423,
-        415,
-        414,
-        420,
-        415
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 910,
-      "reorder_level": 100,
-      "trend_7d": [
-        939,
-        846,
-        957,
-        852,
-        916,
-        913,
-        910
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 417,
-      "reorder_level": 100,
-      "trend_7d": [
-        414,
-        427,
-        403,
-        470,
-        421,
-        405,
-        417
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 68,
-      "reorder_level": 100,
-      "trend_7d": [
-        66,
-        80,
-        68,
-        61,
-        75,
-        60,
-        68
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 327,
-      "reorder_level": 100,
-      "trend_7d": [
-        331,
-        302,
-        371,
-        330,
-        359,
-        302,
-        327
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 32,
-      "reorder_level": 100,
-      "trend_7d": [
-        35,
-        28,
-        30,
-        35,
-        27,
-        28,
-        32
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 895,
-      "reorder_level": 100,
-      "trend_7d": [
-        851,
-        877,
-        913,
-        888,
-        919,
-        967,
-        895
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 0,
-      "reorder_level": 150,
-      "trend_7d": [
-        4,
-        5,
-        5,
-        4,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1150,
-      "reorder_level": 150,
-      "trend_7d": [
-        1136,
-        1042,
-        1225,
-        1265,
-        1170,
-        1081,
-        1150
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 1624,
-      "reorder_level": 150,
-      "trend_7d": [
-        1677,
-        1871,
-        1602,
-        1542,
-        1896,
-        1648,
-        1624
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DDW-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 1405,
-      "reorder_level": 150,
-      "trend_7d": [
-        1243,
-        1257,
-        1596,
-        1612,
-        1641,
-        1557,
-        1405
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 213,
-      "reorder_level": 60,
-      "trend_7d": [
-        204,
-        232,
-        250,
-        213,
-        234,
-        190,
-        213
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 226,
-      "reorder_level": 80,
-      "trend_7d": [
-        217,
-        241,
-        213,
-        235,
-        195,
-        242,
-        226
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-003",
       "qty_packs": 163,
-      "reorder_level": 60,
+      "reorder_level": 40,
       "trend_7d": [
-        183,
-        150,
-        159,
-        182,
-        172,
-        153,
+        178,
+        188,
+        141,
+        191,
+        185,
+        180,
         163
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 478,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 35,
+      "reorder_level": 40,
       "trend_7d": [
-        504,
-        534,
-        426,
-        413,
-        481,
-        449,
-        478
+        40,
+        31,
+        33,
+        37,
+        31,
+        32,
+        35
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 388,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 149,
+      "reorder_level": 30,
       "trend_7d": [
-        331,
-        386,
-        451,
-        399,
-        402,
-        423,
-        388
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 478,
-      "reorder_level": 80,
-      "trend_7d": [
-        484,
-        484,
-        493,
-        505,
-        477,
-        552,
-        478
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 300,
-      "reorder_level": 60,
-      "trend_7d": [
-        261,
-        275,
-        278,
-        309,
-        315,
-        330,
-        300
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 289,
-      "reorder_level": 60,
-      "trend_7d": [
-        251,
-        333,
-        277,
-        333,
-        261,
-        324,
-        289
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 414,
-      "reorder_level": 60,
-      "trend_7d": [
-        424,
-        352,
-        466,
-        404,
-        369,
-        405,
-        414
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 0,
-      "reorder_level": 60,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        5,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 142,
-      "reorder_level": 60,
-      "trend_7d": [
-        144,
-        143,
         161,
-        155,
+        145,
+        136,
+        171,
+        139,
         165,
-        126,
-        142
+        149
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 281,
-      "reorder_level": 60,
-      "trend_7d": [
-        329,
-        295,
-        299,
-        250,
-        262,
-        305,
-        281
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 196,
-      "reorder_level": 60,
-      "trend_7d": [
-        221,
-        182,
-        218,
-        213,
-        206,
-        172,
-        196
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 15,
-      "reorder_level": 60,
-      "trend_7d": [
-        14,
-        16,
-        15,
-        17,
-        17,
-        14,
-        15
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 420,
-      "reorder_level": 60,
-      "trend_7d": [
-        457,
-        489,
-        357,
-        470,
-        384,
-        464,
-        420
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 459,
-      "reorder_level": 80,
-      "trend_7d": [
-        406,
-        452,
-        504,
-        436,
-        409,
-        502,
-        459
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 201,
-      "reorder_level": 60,
-      "trend_7d": [
-        189,
-        200,
-        234,
-        221,
-        187,
-        195,
-        201
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 380,
-      "reorder_level": 60,
-      "trend_7d": [
-        367,
-        365,
-        364,
-        439,
-        384,
-        363,
-        380
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 368,
-      "reorder_level": 60,
-      "trend_7d": [
-        363,
-        377,
-        380,
-        361,
-        372,
-        363,
-        368
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 225,
-      "reorder_level": 60,
-      "trend_7d": [
-        232,
-        236,
-        249,
-        263,
-        238,
-        209,
-        225
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 309,
-      "reorder_level": 60,
-      "trend_7d": [
-        337,
-        348,
-        356,
-        362,
-        326,
-        287,
-        309
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 133,
-      "reorder_level": 60,
-      "trend_7d": [
-        132,
-        122,
-        115,
-        145,
-        156,
-        149,
-        133
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 334,
-      "reorder_level": 60,
-      "trend_7d": [
-        320,
-        313,
-        328,
-        376,
-        347,
-        294,
-        334
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 345,
-      "reorder_level": 60,
-      "trend_7d": [
-        352,
-        361,
-        310,
-        371,
-        326,
-        405,
-        345
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 71,
-      "reorder_level": 80,
-      "trend_7d": [
-        74,
-        80,
-        60,
-        61,
-        76,
-        75,
-        71
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 410,
-      "reorder_level": 60,
-      "trend_7d": [
-        433,
-        352,
-        401,
-        459,
-        412,
-        422,
-        410
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 318,
-      "reorder_level": 60,
-      "trend_7d": [
-        274,
-        356,
-        340,
-        276,
-        296,
-        348,
-        318
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 226,
-      "reorder_level": 80,
-      "trend_7d": [
-        260,
-        204,
-        203,
-        256,
-        206,
-        192,
-        226
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 402,
-      "reorder_level": 80,
-      "trend_7d": [
-        358,
-        362,
-        445,
-        359,
-        425,
-        472,
-        402
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 528,
-      "reorder_level": 80,
-      "trend_7d": [
-        467,
-        606,
-        579,
-        579,
-        581,
-        474,
-        528
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 206,
-      "reorder_level": 60,
-      "trend_7d": [
-        185,
-        203,
-        242,
-        189,
-        196,
-        222,
-        206
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
+      "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-032",
-      "qty_packs": 236,
-      "reorder_level": 80,
-      "trend_7d": [
-        271,
-        257,
-        270,
-        209,
-        260,
-        205,
-        236
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 247,
-      "reorder_level": 60,
-      "trend_7d": [
-        225,
-        274,
-        283,
-        217,
-        221,
-        224,
-        247
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 229,
-      "reorder_level": 60,
-      "trend_7d": [
-        224,
-        266,
-        206,
-        213,
-        221,
-        266,
-        229
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 239,
-      "reorder_level": 60,
-      "trend_7d": [
-        281,
-        217,
-        226,
-        253,
-        204,
-        211,
-        239
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 210,
-      "reorder_level": 60,
-      "trend_7d": [
-        233,
-        231,
-        178,
-        209,
-        185,
-        228,
-        210
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 327,
-      "reorder_level": 60,
-      "trend_7d": [
-        348,
-        292,
-        354,
-        329,
-        359,
-        364,
-        327
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 335,
-      "reorder_level": 60,
-      "trend_7d": [
-        313,
-        389,
-        374,
-        339,
-        315,
-        310,
-        335
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 338,
-      "reorder_level": 60,
-      "trend_7d": [
-        384,
-        396,
-        373,
-        298,
-        290,
-        287,
-        338
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 270,
-      "reorder_level": 60,
-      "trend_7d": [
-        263,
-        302,
-        311,
-        268,
-        303,
-        303,
-        270
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 297,
-      "reorder_level": 60,
-      "trend_7d": [
-        296,
-        340,
-        339,
-        310,
-        331,
-        276,
-        297
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 28,
-      "reorder_level": 60,
-      "trend_7d": [
-        24,
-        26,
-        24,
-        28,
-        28,
-        24,
-        28
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 13,
-      "reorder_level": 60,
-      "trend_7d": [
-        12,
-        12,
-        15,
-        15,
-        15,
-        14,
-        13
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 234,
-      "reorder_level": 60,
-      "trend_7d": [
-        216,
-        238,
-        199,
-        232,
-        260,
-        208,
-        234
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 210,
-      "reorder_level": 60,
-      "trend_7d": [
-        223,
-        182,
-        205,
-        223,
-        231,
-        195,
-        210
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 52,
-      "reorder_level": 60,
-      "trend_7d": [
-        47,
-        60,
-        54,
-        50,
-        60,
-        55,
-        52
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 61,
-      "reorder_level": 80,
-      "trend_7d": [
-        61,
-        58,
-        57,
-        55,
-        60,
-        58,
-        61
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 509,
-      "reorder_level": 80,
-      "trend_7d": [
-        594,
-        545,
-        492,
-        590,
-        443,
-        455,
-        509
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 429,
-      "reorder_level": 80,
-      "trend_7d": [
-        472,
-        504,
-        442,
-        500,
-        461,
-        465,
-        429
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-DH-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 548,
-      "reorder_level": 80,
-      "trend_7d": [
-        553,
-        487,
-        603,
-        610,
-        562,
-        515,
-        548
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 48,
-      "reorder_level": 30,
-      "trend_7d": [
-        40,
-        53,
-        43,
-        54,
-        50,
-        45,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 199,
-      "reorder_level": 40,
-      "trend_7d": [
-        172,
-        182,
-        233,
-        187,
-        183,
-        177,
-        199
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 44,
-      "reorder_level": 30,
-      "trend_7d": [
-        49,
-        47,
-        38,
-        43,
-        43,
-        39,
-        44
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 74,
-      "reorder_level": 30,
-      "trend_7d": [
-        79,
-        84,
-        76,
-        80,
-        78,
-        77,
-        74
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        4,
-        4,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 74,
-      "reorder_level": 40,
-      "trend_7d": [
-        68,
-        68,
-        82,
-        67,
-        80,
-        75,
-        74
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 84,
-      "reorder_level": 30,
-      "trend_7d": [
-        89,
-        80,
-        81,
-        92,
-        78,
-        78,
-        84
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 102,
-      "reorder_level": 30,
-      "trend_7d": [
-        106,
-        102,
-        100,
-        88,
-        119,
-        89,
-        102
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 109,
-      "reorder_level": 30,
-      "trend_7d": [
-        112,
-        93,
-        126,
-        122,
-        105,
-        123,
-        109
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 63,
-      "reorder_level": 30,
-      "trend_7d": [
-        54,
-        67,
-        66,
-        61,
-        55,
-        55,
-        63
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 59,
-      "reorder_level": 30,
-      "trend_7d": [
-        59,
-        61,
-        53,
-        66,
-        58,
-        55,
-        59
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 42,
-      "reorder_level": 30,
-      "trend_7d": [
-        43,
-        36,
-        37,
-        39,
-        37,
-        47,
-        42
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 52,
-      "reorder_level": 30,
-      "trend_7d": [
-        45,
-        60,
-        58,
-        48,
-        46,
-        49,
-        52
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 98,
-      "reorder_level": 30,
-      "trend_7d": [
-        87,
-        100,
-        98,
-        85,
-        87,
-        94,
-        98
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 104,
-      "reorder_level": 40,
-      "trend_7d": [
-        88,
-        90,
-        113,
-        89,
-        97,
-        92,
-        104
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 13,
-      "reorder_level": 30,
-      "trend_7d": [
-        14,
-        13,
-        13,
-        12,
-        15,
-        13,
-        13
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 47,
-      "reorder_level": 30,
-      "trend_7d": [
-        55,
-        54,
-        45,
-        45,
-        54,
-        55,
-        47
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 125,
-      "reorder_level": 30,
-      "trend_7d": [
-        107,
-        122,
-        121,
-        127,
-        127,
-        110,
-        125
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 77,
-      "reorder_level": 30,
-      "trend_7d": [
-        77,
-        67,
-        74,
-        67,
-        80,
-        85,
-        77
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        4,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 125,
-      "reorder_level": 30,
-      "trend_7d": [
-        117,
-        129,
-        141,
-        135,
-        128,
-        118,
-        125
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 142,
-      "reorder_level": 30,
-      "trend_7d": [
-        167,
-        145,
-        145,
-        157,
-        166,
-        145,
-        142
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 111,
-      "reorder_level": 30,
-      "trend_7d": [
-        106,
-        121,
-        116,
-        98,
-        104,
-        125,
-        111
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 120,
-      "reorder_level": 40,
-      "trend_7d": [
-        135,
-        114,
-        120,
-        127,
-        125,
-        134,
-        120
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 47,
-      "reorder_level": 30,
-      "trend_7d": [
-        48,
-        43,
-        54,
-        47,
-        41,
-        54,
-        47
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 104,
-      "reorder_level": 30,
-      "trend_7d": [
-        109,
-        97,
-        103,
-        111,
-        101,
-        116,
-        104
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 143,
-      "reorder_level": 40,
-      "trend_7d": [
-        125,
-        160,
-        141,
-        145,
-        130,
-        146,
-        143
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 199,
-      "reorder_level": 40,
-      "trend_7d": [
-        193,
-        229,
-        229,
-        222,
-        188,
-        186,
-        199
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 130,
-      "reorder_level": 40,
-      "trend_7d": [
-        149,
-        142,
-        126,
-        119,
-        149,
-        111,
-        130
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 116,
-      "reorder_level": 30,
-      "trend_7d": [
-        109,
-        105,
-        113,
-        99,
-        98,
-        120,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 126,
-      "reorder_level": 40,
-      "trend_7d": [
-        146,
-        145,
-        126,
-        128,
-        148,
-        147,
-        126
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 25,
-      "reorder_level": 30,
-      "trend_7d": [
-        29,
-        24,
-        21,
-        22,
-        26,
-        27,
-        25
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 128,
-      "reorder_level": 30,
-      "trend_7d": [
-        148,
-        135,
-        147,
-        149,
-        128,
-        140,
-        128
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        4,
-        5,
-        4,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 40,
-      "reorder_level": 30,
-      "trend_7d": [
-        46,
-        40,
-        38,
-        45,
-        37,
-        46,
-        40
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 126,
-      "reorder_level": 30,
-      "trend_7d": [
-        148,
-        125,
-        132,
-        113,
-        129,
-        126,
-        126
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 72,
-      "reorder_level": 30,
-      "trend_7d": [
-        72,
-        70,
-        73,
-        61,
-        75,
-        79,
-        72
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 116,
-      "reorder_level": 30,
-      "trend_7d": [
-        135,
-        131,
-        133,
-        126,
-        135,
-        122,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 139,
-      "reorder_level": 30,
-      "trend_7d": [
-        157,
-        163,
-        122,
-        144,
-        121,
-        119,
-        139
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        4,
-        4,
-        5,
-        5,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 8,
-      "reorder_level": 30,
-      "trend_7d": [
-        6,
-        9,
-        7,
-        9,
-        8,
-        8,
-        8
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 126,
-      "reorder_level": 30,
-      "trend_7d": [
-        127,
-        145,
-        140,
-        125,
-        135,
-        146,
-        126
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 8,
-      "reorder_level": 30,
-      "trend_7d": [
-        7,
-        7,
-        8,
-        9,
-        9,
-        7,
-        8
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 42,
-      "reorder_level": 30,
-      "trend_7d": [
-        37,
-        41,
-        48,
-        46,
-        45,
-        41,
-        42
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-046",
       "qty_packs": 138,
-      "reorder_level": 30,
+      "reorder_level": 40,
       "trend_7d": [
-        134,
-        129,
-        158,
+        157,
         130,
-        133,
-        162,
+        149,
+        118,
+        141,
+        143,
         138
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 60,
-      "reorder_level": 40,
-      "trend_7d": [
-        58,
-        70,
-        65,
-        65,
-        61,
-        56,
-        60
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 105,
-      "reorder_level": 40,
-      "trend_7d": [
-        123,
-        91,
-        108,
-        107,
-        97,
-        120,
-        105
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 31,
-      "reorder_level": 40,
-      "trend_7d": [
-        36,
-        35,
-        32,
-        31,
-        32,
-        32,
-        31
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "DRG-CHC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 189,
-      "reorder_level": 40,
-      "trend_7d": [
-        170,
-        187,
-        203,
-        173,
-        167,
-        219,
-        189
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 773,
-      "reorder_level": 100,
-      "trend_7d": [
-        705,
-        748,
-        676,
-        746,
-        867,
-        776,
-        773
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 92,
-      "reorder_level": 150,
-      "trend_7d": [
-        87,
-        92,
-        99,
-        96,
-        90,
-        87,
-        92
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 607,
-      "reorder_level": 100,
-      "trend_7d": [
-        553,
-        535,
-        570,
-        613,
-        524,
-        599,
-        607
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 561,
-      "reorder_level": 100,
-      "trend_7d": [
-        645,
-        515,
-        494,
-        620,
-        522,
-        636,
-        561
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 515,
-      "reorder_level": 100,
-      "trend_7d": [
-        457,
-        579,
-        532,
-        451,
-        600,
-        511,
-        515
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 1409,
-      "reorder_level": 150,
-      "trend_7d": [
-        1440,
-        1494,
-        1251,
-        1566,
-        1660,
-        1252,
-        1409
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 518,
-      "reorder_level": 100,
-      "trend_7d": [
-        566,
-        592,
-        519,
-        559,
-        474,
-        487,
-        518
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 457,
-      "reorder_level": 100,
-      "trend_7d": [
-        500,
-        499,
-        494,
-        467,
-        441,
-        493,
-        457
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 501,
-      "reorder_level": 100,
-      "trend_7d": [
-        560,
-        581,
-        481,
-        570,
-        579,
-        480,
-        501
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 623,
-      "reorder_level": 100,
-      "trend_7d": [
-        596,
-        712,
-        566,
-        729,
-        703,
-        653,
-        623
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 875,
-      "reorder_level": 100,
-      "trend_7d": [
-        1007,
-        837,
-        921,
-        865,
-        1002,
-        822,
-        875
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 580,
-      "reorder_level": 100,
-      "trend_7d": [
-        640,
-        683,
-        562,
-        529,
-        565,
-        538,
-        580
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 565,
-      "reorder_level": 100,
-      "trend_7d": [
-        491,
-        554,
-        491,
-        592,
-        653,
-        615,
-        565
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 982,
-      "reorder_level": 100,
-      "trend_7d": [
-        1070,
-        936,
-        921,
-        957,
-        991,
-        1148,
-        982
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        4,
-        5,
-        5,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 1496,
-      "reorder_level": 150,
-      "trend_7d": [
-        1272,
-        1569,
-        1443,
-        1759,
-        1569,
-        1710,
-        1496
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 730,
-      "reorder_level": 100,
-      "trend_7d": [
-        829,
-        713,
-        677,
-        840,
-        660,
-        651,
-        730
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 664,
-      "reorder_level": 100,
-      "trend_7d": [
-        732,
-        755,
-        670,
-        569,
-        722,
-        673,
-        664
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 650,
-      "reorder_level": 100,
-      "trend_7d": [
-        736,
-        703,
-        718,
-        634,
-        696,
-        614,
-        650
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 840,
-      "reorder_level": 100,
-      "trend_7d": [
-        985,
-        804,
-        774,
-        924,
-        976,
-        777,
-        840
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 33,
-      "reorder_level": 100,
-      "trend_7d": [
-        37,
-        34,
-        28,
-        29,
-        31,
-        32,
-        33
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 725,
-      "reorder_level": 100,
-      "trend_7d": [
-        763,
-        680,
-        836,
-        781,
-        637,
-        815,
-        725
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 1134,
-      "reorder_level": 100,
-      "trend_7d": [
-        1232,
-        1329,
-        1269,
-        1088,
-        1090,
-        1207,
-        1134
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 473,
-      "reorder_level": 100,
-      "trend_7d": [
-        553,
-        461,
-        504,
-        445,
-        454,
-        538,
-        473
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 1318,
-      "reorder_level": 150,
-      "trend_7d": [
-        1490,
-        1160,
-        1250,
-        1255,
-        1384,
-        1420,
-        1318
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        4,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 938,
-      "reorder_level": 100,
-      "trend_7d": [
-        886,
-        1025,
-        1040,
-        1031,
-        1064,
-        880,
-        938
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 1778,
-      "reorder_level": 150,
-      "trend_7d": [
-        1707,
-        1792,
-        2078,
-        1957,
-        1606,
-        1974,
-        1778
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 0,
-      "reorder_level": 150,
-      "trend_7d": [
-        4,
-        4,
-        5,
-        4,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 1432,
-      "reorder_level": 150,
-      "trend_7d": [
-        1541,
-        1653,
-        1381,
-        1488,
-        1230,
-        1227,
-        1432
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 458,
-      "reorder_level": 100,
-      "trend_7d": [
-        526,
-        509,
-        498,
-        441,
-        481,
-        427,
-        458
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 1684,
-      "reorder_level": 150,
-      "trend_7d": [
-        1590,
-        1436,
-        1644,
-        1829,
-        1488,
-        1660,
-        1684
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
+      "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-033",
-      "qty_packs": 898,
-      "reorder_level": 100,
+      "qty_packs": 48,
+      "reorder_level": 30,
       "trend_7d": [
-        889,
-        806,
-        935,
-        885,
-        1038,
-        1055,
-        898
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 972,
-      "reorder_level": 100,
-      "trend_7d": [
-        1094,
-        1062,
-        929,
-        984,
-        1068,
-        1067,
-        972
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 789,
-      "reorder_level": 100,
-      "trend_7d": [
-        764,
-        746,
-        904,
-        751,
-        754,
-        676,
-        789
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 335,
-      "reorder_level": 100,
-      "trend_7d": [
-        289,
-        319,
-        334,
-        395,
-        317,
-        366,
-        335
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 352,
-      "reorder_level": 100,
-      "trend_7d": [
-        323,
-        373,
-        369,
-        301,
-        395,
-        316,
-        352
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 637,
-      "reorder_level": 100,
-      "trend_7d": [
-        618,
-        590,
-        696,
-        726,
-        698,
-        742,
-        637
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 60,
-      "reorder_level": 100,
-      "trend_7d": [
-        51,
-        61,
-        66,
-        69,
-        70,
-        64,
-        60
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 860,
-      "reorder_level": 100,
-      "trend_7d": [
-        881,
-        984,
-        1001,
-        952,
-        891,
-        923,
-        860
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 908,
-      "reorder_level": 100,
-      "trend_7d": [
-        1017,
-        920,
-        900,
-        1058,
-        1048,
-        773,
-        908
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 655,
-      "reorder_level": 100,
-      "trend_7d": [
-        582,
-        626,
-        560,
-        634,
-        702,
-        675,
-        655
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 791,
-      "reorder_level": 100,
-      "trend_7d": [
-        859,
-        712,
-        753,
-        797,
-        768,
-        921,
-        791
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 1125,
-      "reorder_level": 100,
-      "trend_7d": [
-        1065,
-        1225,
-        1040,
-        1064,
-        1296,
-        1249,
-        1125
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 860,
-      "reorder_level": 100,
-      "trend_7d": [
-        975,
-        909,
-        852,
-        897,
-        759,
-        855,
-        860
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 429,
-      "reorder_level": 100,
-      "trend_7d": [
-        505,
-        504,
-        505,
-        441,
-        438,
-        472,
-        429
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 1271,
-      "reorder_level": 150,
-      "trend_7d": [
-        1435,
-        1333,
-        1284,
-        1466,
-        1129,
-        1241,
-        1271
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1553,
-      "reorder_level": 150,
-      "trend_7d": [
-        1613,
-        1680,
-        1424,
-        1585,
-        1458,
-        1494,
-        1553
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 1044,
-      "reorder_level": 150,
-      "trend_7d": [
-        982,
-        1205,
-        1060,
-        1190,
-        1135,
-        1005,
-        1044
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-DDW-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 887,
-      "reorder_level": 150,
-      "trend_7d": [
-        959,
-        915,
-        840,
-        759,
-        826,
-        830,
-        887
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 384,
-      "reorder_level": 60,
-      "trend_7d": [
-        394,
-        333,
-        437,
-        374,
-        372,
-        389,
-        384
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 437,
-      "reorder_level": 80,
-      "trend_7d": [
-        429,
-        374,
-        442,
-        401,
-        453,
-        461,
-        437
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 251,
-      "reorder_level": 60,
-      "trend_7d": [
-        286,
-        258,
-        281,
-        232,
-        283,
-        251,
-        251
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 130,
-      "reorder_level": 60,
-      "trend_7d": [
-        139,
-        116,
-        135,
-        133,
-        146,
-        150,
-        130
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 123,
-      "reorder_level": 60,
-      "trend_7d": [
-        131,
-        133,
-        120,
-        115,
-        131,
-        131,
-        123
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 428,
-      "reorder_level": 80,
-      "trend_7d": [
-        410,
-        450,
-        462,
-        390,
-        501,
-        445,
-        428
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 324,
-      "reorder_level": 60,
-      "trend_7d": [
-        347,
-        367,
-        285,
-        339,
-        343,
-        334,
-        324
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 322,
-      "reorder_level": 60,
-      "trend_7d": [
-        361,
-        317,
-        323,
-        334,
-        310,
-        282,
-        322
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 44,
-      "reorder_level": 60,
-      "trend_7d": [
-        47,
-        37,
-        44,
+        42,
+        53,
+        42,
+        41,
+        40,
         48,
-        49,
-        51,
-        44
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 22,
-      "reorder_level": 60,
-      "trend_7d": [
-        22,
-        22,
-        23,
-        22,
-        21,
-        24,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 418,
-      "reorder_level": 60,
-      "trend_7d": [
-        402,
-        408,
-        387,
-        383,
-        461,
-        379,
-        418
+        48
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 357,
-      "reorder_level": 60,
-      "trend_7d": [
-        413,
-        374,
-        333,
-        367,
-        391,
-        416,
-        357
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 149,
-      "reorder_level": 60,
-      "trend_7d": [
-        140,
-        150,
-        129,
-        129,
-        175,
-        175,
-        149
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 398,
-      "reorder_level": 60,
-      "trend_7d": [
-        347,
-        449,
-        344,
-        344,
-        437,
-        431,
-        398
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 156,
-      "reorder_level": 60,
-      "trend_7d": [
-        133,
-        159,
-        178,
-        163,
-        151,
-        168,
-        156
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 355,
-      "reorder_level": 80,
-      "trend_7d": [
-        310,
-        408,
-        374,
-        373,
-        350,
-        378,
-        355
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 275,
-      "reorder_level": 60,
-      "trend_7d": [
-        258,
-        256,
-        276,
-        294,
-        255,
-        306,
-        275
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 325,
-      "reorder_level": 60,
-      "trend_7d": [
-        302,
-        365,
-        323,
-        334,
-        299,
-        357,
-        325
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 385,
-      "reorder_level": 60,
-      "trend_7d": [
-        382,
-        420,
-        367,
-        425,
-        330,
-        451,
-        385
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 182,
-      "reorder_level": 60,
-      "trend_7d": [
-        214,
-        156,
-        188,
-        186,
-        177,
-        198,
-        182
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 331,
-      "reorder_level": 60,
-      "trend_7d": [
-        300,
-        341,
-        348,
-        382,
-        380,
-        372,
-        331
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 129,
-      "reorder_level": 60,
-      "trend_7d": [
-        132,
-        131,
-        135,
-        146,
-        116,
-        132,
-        129
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 358,
-      "reorder_level": 60,
-      "trend_7d": [
-        371,
-        335,
-        380,
-        350,
-        373,
-        398,
-        358
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 269,
-      "reorder_level": 60,
-      "trend_7d": [
-        289,
-        283,
-        276,
-        316,
-        275,
-        274,
-        269
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 291,
-      "reorder_level": 80,
-      "trend_7d": [
-        283,
-        274,
-        295,
-        248,
-        293,
-        285,
-        291
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 432,
-      "reorder_level": 60,
-      "trend_7d": [
-        448,
-        489,
-        505,
-        389,
-        436,
-        473,
-        432
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 232,
-      "reorder_level": 60,
-      "trend_7d": [
-        224,
-        259,
-        235,
-        215,
-        201,
-        269,
-        232
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 52,
-      "reorder_level": 80,
-      "trend_7d": [
-        44,
-        56,
-        52,
-        57,
-        45,
-        49,
-        52
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 343,
-      "reorder_level": 80,
-      "trend_7d": [
-        322,
-        359,
-        394,
-        297,
-        396,
-        379,
-        343
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 21,
-      "reorder_level": 80,
-      "trend_7d": [
-        18,
-        23,
-        20,
-        22,
-        19,
-        20,
-        21
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-031",
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-034",
       "qty_packs": 0,
-      "reorder_level": 60,
+      "reorder_level": 30,
       "trend_7d": [
-        5,
         4,
         4,
         5,
-        4,
+        5,
+        5,
         5,
         0
       ],
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 504,
-      "reorder_level": 80,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 144,
+      "reorder_level": 30,
       "trend_7d": [
-        442,
-        581,
-        537,
-        516,
-        582,
-        558,
-        504
+        127,
+        131,
+        124,
+        138,
+        153,
+        147,
+        144
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 50,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 55,
+      "reorder_level": 30,
       "trend_7d": [
-        54,
+        55,
+        53,
+        64,
+        59,
+        58,
         50,
-        52,
-        51,
-        56,
-        46,
-        50
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 9,
+      "reorder_level": 30,
+      "trend_7d": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 141,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 54,
+      "reorder_level": 30,
       "trend_7d": [
-        140,
-        159,
-        120,
-        127,
-        152,
-        131,
+        62,
+        60,
+        50,
+        59,
+        60,
+        58,
+        54
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 63,
+      "reorder_level": 30,
+      "trend_7d": [
+        61,
+        54,
+        72,
+        72,
+        59,
+        56,
+        63
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 13,
+      "reorder_level": 30,
+      "trend_7d": [
+        12,
+        11,
+        15,
+        11,
+        14,
+        11,
+        13
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        145,
+        124,
+        145,
+        160,
+        125,
+        121,
         141
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 182,
-      "reorder_level": 60,
-      "trend_7d": [
-        157,
-        182,
-        210,
-        197,
-        182,
-        184,
-        182
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 468,
-      "reorder_level": 60,
-      "trend_7d": [
-        402,
-        547,
-        398,
-        463,
-        551,
-        469,
-        468
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 348,
-      "reorder_level": 60,
-      "trend_7d": [
-        357,
-        333,
-        386,
-        386,
-        358,
-        349,
-        348
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 467,
-      "reorder_level": 60,
-      "trend_7d": [
-        529,
-        473,
-        468,
-        548,
-        482,
-        460,
-        467
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 155,
-      "reorder_level": 60,
-      "trend_7d": [
-        139,
-        153,
-        146,
-        151,
-        140,
-        142,
-        155
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 300,
-      "reorder_level": 60,
-      "trend_7d": [
-        347,
-        310,
-        283,
-        263,
-        336,
-        301,
-        300
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 122,
-      "reorder_level": 60,
-      "trend_7d": [
-        128,
-        110,
-        133,
-        137,
-        124,
-        137,
-        122
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
+      "facility_id": "BSP-CHC-01",
       "edl_code": "EDL-042",
-      "qty_packs": 422,
-      "reorder_level": 60,
-      "trend_7d": [
-        422,
-        432,
-        369,
-        446,
-        425,
-        457,
-        422
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 306,
-      "reorder_level": 60,
-      "trend_7d": [
-        328,
-        320,
-        281,
-        281,
-        354,
-        279,
-        306
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 220,
-      "reorder_level": 60,
-      "trend_7d": [
-        206,
-        252,
-        232,
-        229,
-        219,
-        192,
-        220
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 139,
-      "reorder_level": 60,
-      "trend_7d": [
-        147,
-        125,
-        127,
-        148,
-        134,
-        159,
-        139
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 269,
-      "reorder_level": 60,
-      "trend_7d": [
-        264,
-        261,
-        276,
-        263,
-        310,
-        283,
-        269
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 55,
-      "reorder_level": 80,
-      "trend_7d": [
-        46,
-        53,
-        50,
-        51,
-        54,
-        60,
-        55
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 571,
-      "reorder_level": 80,
-      "trend_7d": [
-        650,
-        495,
-        488,
-        500,
-        639,
-        567,
-        571
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 425,
-      "reorder_level": 80,
-      "trend_7d": [
-        408,
-        470,
-        363,
-        424,
-        437,
-        374,
-        425
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-MC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 592,
-      "reorder_level": 80,
-      "trend_7d": [
-        601,
-        562,
-        548,
-        585,
-        603,
-        673,
-        592
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 81,
-      "reorder_level": 30,
-      "trend_7d": [
-        80,
-        82,
-        80,
-        81,
-        70,
-        72,
-        81
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 186,
-      "reorder_level": 40,
-      "trend_7d": [
-        170,
-        186,
-        186,
-        206,
-        161,
-        188,
-        186
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 68,
-      "reorder_level": 30,
-      "trend_7d": [
-        69,
-        76,
-        59,
-        74,
-        70,
-        60,
-        68
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 22,
-      "reorder_level": 30,
-      "trend_7d": [
-        24,
-        24,
-        22,
-        25,
-        25,
-        19,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 114,
-      "reorder_level": 30,
-      "trend_7d": [
-        103,
-        119,
-        119,
-        116,
-        115,
-        104,
-        114
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 175,
-      "reorder_level": 40,
-      "trend_7d": [
-        197,
-        152,
-        200,
-        205,
-        164,
-        179,
-        175
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 116,
+      "qty_packs": 100,
       "reorder_level": 30,
       "trend_7d": [
         101,
-        112,
-        115,
-        136,
-        124,
-        110,
-        116
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 12,
-      "reorder_level": 30,
-      "trend_7d": [
-        11,
-        14,
-        10,
-        11,
-        12,
-        10,
-        12
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 22,
-      "reorder_level": 30,
-      "trend_7d": [
-        24,
-        19,
-        20,
-        23,
-        19,
-        23,
-        22
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        4,
-        5,
-        4,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 90,
-      "reorder_level": 30,
-      "trend_7d": [
-        90,
-        104,
-        79,
-        100,
-        79,
-        77,
-        90
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        4,
-        4,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 149,
-      "reorder_level": 30,
-      "trend_7d": [
-        172,
-        152,
-        132,
-        135,
-        128,
-        143,
-        149
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 106,
-      "reorder_level": 30,
-      "trend_7d": [
-        107,
-        92,
-        106,
-        103,
-        123,
-        115,
-        106
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 65,
-      "reorder_level": 30,
-      "trend_7d": [
-        70,
-        70,
-        59,
-        64,
-        64,
-        63,
-        65
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 94,
-      "reorder_level": 40,
-      "trend_7d": [
-        110,
-        100,
+        97,
         109,
-        105,
         88,
-        104,
-        94
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 129,
-      "reorder_level": 30,
-      "trend_7d": [
-        138,
-        129,
-        125,
-        112,
-        149,
-        148,
-        129
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 58,
-      "reorder_level": 30,
-      "trend_7d": [
-        59,
-        62,
-        53,
-        51,
-        67,
-        50,
-        58
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 52,
-      "reorder_level": 30,
-      "trend_7d": [
-        51,
-        59,
-        53,
-        45,
-        53,
-        59,
-        52
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 6,
-      "reorder_level": 30,
-      "trend_7d": [
-        6,
-        6,
-        6,
-        5,
-        6,
-        5,
-        6
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 132,
-      "reorder_level": 30,
-      "trend_7d": [
-        119,
         113,
-        121,
-        112,
-        137,
-        154,
-        132
+        108,
+        100
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 0,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 88,
       "reorder_level": 30,
       "trend_7d": [
-        5,
-        4,
-        5,
-        4,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 62,
-      "reorder_level": 30,
-      "trend_7d": [
-        63,
-        60,
-        68,
-        64,
-        59,
-        60,
-        62
+        80,
+        75,
+        91,
+        102,
+        77,
+        101,
+        88
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 21,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 24,
       "reorder_level": 30,
       "trend_7d": [
         23,
         23,
-        19,
-        18,
-        19,
-        18,
-        21
+        23,
+        22,
+        24,
+        21,
+        24
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 175,
-      "reorder_level": 40,
-      "trend_7d": [
-        200,
-        206,
-        167,
-        194,
-        198,
-        204,
-        175
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 53,
-      "reorder_level": 30,
-      "trend_7d": [
-        58,
-        59,
-        52,
-        59,
-        46,
-        61,
-        53
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 85,
-      "reorder_level": 30,
-      "trend_7d": [
-        87,
-        99,
-        78,
-        85,
-        99,
-        76,
-        85
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 183,
-      "reorder_level": 40,
-      "trend_7d": [
-        198,
-        183,
-        211,
-        210,
-        185,
-        180,
-        183
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 146,
-      "reorder_level": 40,
-      "trend_7d": [
-        167,
-        150,
-        148,
-        134,
-        148,
-        129,
-        146
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 130,
-      "reorder_level": 40,
-      "trend_7d": [
-        125,
-        142,
-        133,
-        112,
-        126,
-        123,
-        130
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 44,
-      "reorder_level": 30,
-      "trend_7d": [
-        48,
-        43,
-        47,
-        39,
-        48,
-        41,
-        44
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-032",
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-045",
       "qty_packs": 19,
-      "reorder_level": 40,
+      "reorder_level": 30,
       "trend_7d": [
-        16,
-        21,
         20,
+        19,
+        18,
+        18,
         16,
-        17,
-        22,
+        19,
         19
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 17,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 11,
       "reorder_level": 30,
       "trend_7d": [
-        19,
-        14,
-        14,
-        15,
-        18,
-        16,
-        17
+        10,
+        12,
+        12,
+        11,
+        9,
+        12,
+        11
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 101,
-      "reorder_level": 30,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 131,
+      "reorder_level": 40,
       "trend_7d": [
-        94,
-        103,
-        91,
-        96,
-        96,
-        115,
-        101
+        140,
+        119,
+        112,
+        141,
+        130,
+        145,
+        131
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 61,
-      "reorder_level": 30,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 163,
+      "reorder_level": 40,
       "trend_7d": [
-        59,
-        58,
-        67,
-        57,
-        61,
-        71,
-        61
+        142,
+        185,
+        142,
+        173,
+        163,
+        157,
+        163
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 46,
-      "reorder_level": 30,
-      "trend_7d": [
-        51,
-        46,
-        45,
-        40,
-        45,
-        41,
-        46
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 103,
-      "reorder_level": 30,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 115,
+      "reorder_level": 40,
       "trend_7d": [
         106,
-        101,
-        88,
-        88,
-        88,
-        119,
-        103
+        116,
+        135,
+        103,
+        124,
+        117,
+        115
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 46,
+      "facility_id": "BSP-CHC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 178,
+      "reorder_level": 40,
+      "trend_7d": [
+        180,
+        175,
+        172,
+        192,
+        203,
+        183,
+        178
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-001",
+      "qty_packs": 66,
       "reorder_level": 30,
       "trend_7d": [
-        48,
-        49,
-        51,
-        49,
-        42,
-        53,
-        46
+        62,
+        61,
+        76,
+        76,
+        73,
+        63,
+        66
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 45,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-002",
+      "qty_packs": 188,
+      "reorder_level": 40,
+      "trend_7d": [
+        195,
+        200,
+        212,
+        208,
+        180,
+        162,
+        188
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-003",
+      "qty_packs": 143,
       "reorder_level": 30,
       "trend_7d": [
-        39,
-        52,
-        50,
-        38,
-        50,
-        52,
-        45
+        154,
+        129,
+        156,
+        134,
+        129,
+        132,
+        143
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-040",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-004",
+      "qty_packs": 129,
+      "reorder_level": 30,
+      "trend_7d": [
+        144,
+        145,
+        131,
+        117,
+        116,
+        145,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-005",
+      "qty_packs": 145,
+      "reorder_level": 30,
+      "trend_7d": [
+        144,
+        145,
+        141,
+        163,
+        129,
+        163,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-006",
+      "qty_packs": 113,
+      "reorder_level": 40,
+      "trend_7d": [
+        98,
+        105,
+        108,
+        109,
+        98,
+        103,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-007",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        72,
+        93,
+        94,
+        91,
+        79,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-008",
+      "qty_packs": 144,
+      "reorder_level": 30,
+      "trend_7d": [
+        130,
+        135,
+        156,
+        148,
+        137,
+        147,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-009",
+      "qty_packs": 109,
+      "reorder_level": 30,
+      "trend_7d": [
+        117,
+        125,
+        127,
+        102,
+        110,
+        120,
+        109
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-010",
+      "qty_packs": 115,
+      "reorder_level": 30,
+      "trend_7d": [
+        133,
+        104,
+        125,
+        114,
+        117,
+        110,
+        115
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-011",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-012",
       "qty_packs": 61,
       "reorder_level": 30,
       "trend_7d": [
@@ -15546,8 +15710,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-041",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-013",
       "qty_packs": 100,
       "reorder_level": 30,
       "trend_7d": [
@@ -15562,8 +15726,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-042",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-014",
       "qty_packs": 150,
       "reorder_level": 30,
       "trend_7d": [
@@ -15578,8 +15742,8 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-043",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-015",
       "qty_packs": 142,
       "reorder_level": 30,
       "trend_7d": [
@@ -15594,40 +15758,40 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 150,
-      "reorder_level": 30,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-016",
+      "qty_packs": 62,
+      "reorder_level": 40,
       "trend_7d": [
-        130,
-        164,
-        142,
-        153,
-        151,
-        176,
-        150
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 73,
-      "reorder_level": 30,
-      "trend_7d": [
-        84,
         71,
-        74,
-        64,
-        77,
-        62,
-        73
+        59,
+        61,
+        53,
+        72,
+        68,
+        62
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-046",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-017",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-018",
       "qty_packs": 150,
       "reorder_level": 30,
       "trend_7d": [
@@ -15642,1116 +15806,636 @@
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 0,
-      "reorder_level": 40,
-      "trend_7d": [
-        5,
-        4,
-        4,
-        5,
-        5,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 144,
-      "reorder_level": 40,
-      "trend_7d": [
-        161,
-        165,
-        129,
-        160,
-        147,
-        127,
-        144
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 90,
-      "reorder_level": 40,
-      "trend_7d": [
-        102,
-        88,
-        94,
-        76,
-        103,
-        86,
-        90
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "RJN-CHC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 74,
-      "reorder_level": 40,
-      "trend_7d": [
-        80,
-        71,
-        76,
-        69,
-        78,
-        68,
-        74
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 517,
-      "reorder_level": 100,
-      "trend_7d": [
-        458,
-        583,
-        549,
-        568,
-        537,
-        492,
-        517
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 1022,
-      "reorder_level": 150,
-      "trend_7d": [
-        1150,
-        997,
-        933,
-        918,
-        1154,
-        1166,
-        1022
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 602,
-      "reorder_level": 100,
-      "trend_7d": [
-        651,
-        543,
-        537,
-        653,
-        594,
-        687,
-        602
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 952,
-      "reorder_level": 100,
-      "trend_7d": [
-        867,
-        1021,
-        907,
-        889,
-        907,
-        1094,
-        952
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 780,
-      "reorder_level": 100,
-      "trend_7d": [
-        733,
-        873,
-        779,
-        903,
-        719,
-        775,
-        780
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 993,
-      "reorder_level": 150,
-      "trend_7d": [
-        1046,
-        930,
-        1090,
-        1040,
-        1039,
-        895,
-        993
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 473,
-      "reorder_level": 100,
-      "trend_7d": [
-        403,
-        487,
-        468,
-        511,
-        457,
-        427,
-        473
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 922,
-      "reorder_level": 100,
-      "trend_7d": [
-        917,
-        1084,
-        816,
-        810,
-        826,
-        877,
-        922
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 518,
-      "reorder_level": 100,
-      "trend_7d": [
-        591,
-        493,
-        516,
-        523,
-        523,
-        446,
-        518
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 885,
-      "reorder_level": 100,
-      "trend_7d": [
-        825,
-        906,
-        987,
-        928,
-        840,
-        911,
-        885
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 541,
-      "reorder_level": 100,
-      "trend_7d": [
-        527,
-        618,
-        574,
-        625,
-        555,
-        561,
-        541
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 84,
-      "reorder_level": 100,
-      "trend_7d": [
-        87,
-        85,
-        75,
-        78,
-        95,
-        92,
-        84
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 305,
-      "reorder_level": 100,
-      "trend_7d": [
-        358,
-        304,
-        283,
-        296,
-        297,
-        274,
-        305
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 761,
-      "reorder_level": 100,
-      "trend_7d": [
-        729,
-        865,
-        811,
-        697,
-        677,
-        837,
-        761
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 987,
-      "reorder_level": 100,
-      "trend_7d": [
-        925,
-        1062,
-        985,
-        1137,
-        1094,
-        1026,
-        987
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 615,
-      "reorder_level": 150,
-      "trend_7d": [
-        670,
-        543,
-        692,
-        652,
-        537,
-        605,
-        615
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 764,
-      "reorder_level": 100,
-      "trend_7d": [
-        738,
-        721,
-        887,
-        750,
-        795,
-        879,
-        764
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 658,
-      "reorder_level": 100,
-      "trend_7d": [
-        635,
-        672,
-        637,
-        766,
-        614,
-        731,
-        658
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
+      "facility_id": "BSP-CHC-02",
       "edl_code": "EDL-019",
-      "qty_packs": 762,
-      "reorder_level": 100,
+      "qty_packs": 0,
+      "reorder_level": 30,
       "trend_7d": [
-        701,
-        728,
-        680,
-        863,
-        791,
-        685,
-        762
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "SRG-DDW-01",
+      "facility_id": "BSP-CHC-02",
       "edl_code": "EDL-020",
-      "qty_packs": 771,
-      "reorder_level": 100,
+      "qty_packs": 87,
+      "reorder_level": 30,
       "trend_7d": [
-        802,
-        806,
-        711,
-        839,
-        762,
-        880,
-        771
+        97,
+        99,
+        78,
+        97,
+        89,
+        76,
+        87
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-DDW-01",
+      "facility_id": "BSP-CHC-02",
       "edl_code": "EDL-021",
-      "qty_packs": 1098,
-      "reorder_level": 100,
+      "qty_packs": 60,
+      "reorder_level": 30,
       "trend_7d": [
-        1219,
-        1136,
-        1249,
-        1213,
-        1062,
-        1171,
-        1098
+        68,
+        59,
+        63,
+        51,
+        69,
+        57,
+        60
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-DDW-01",
+      "facility_id": "BSP-CHC-02",
       "edl_code": "EDL-022",
-      "qty_packs": 1052,
-      "reorder_level": 100,
+      "qty_packs": 117,
+      "reorder_level": 30,
       "trend_7d": [
-        1018,
-        1063,
-        907,
-        1170,
-        996,
-        943,
-        1052
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 911,
-      "reorder_level": 100,
-      "trend_7d": [
-        852,
-        822,
-        789,
-        987,
-        921,
-        928,
-        911
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 28,
-      "reorder_level": 100,
-      "trend_7d": [
-        24,
-        32,
-        29,
-        26,
-        24,
-        27,
-        28
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 83,
-      "reorder_level": 150,
-      "trend_7d": [
-        93,
-        86,
-        84,
-        80,
-        71,
-        88,
-        83
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 1073,
-      "reorder_level": 100,
-      "trend_7d": [
-        1197,
-        972,
-        1012,
-        949,
-        1263,
-        1151,
-        1073
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 564,
-      "reorder_level": 100,
-      "trend_7d": [
-        520,
-        518,
-        652,
-        586,
-        529,
-        608,
-        564
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 116,
-      "reorder_level": 150,
-      "trend_7d": [
-        113,
-        118,
-        127,
-        114,
-        119,
-        112,
-        116
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 692,
-      "reorder_level": 150,
-      "trend_7d": [
-        624,
-        687,
-        618,
-        790,
-        598,
-        778,
-        692
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 921,
-      "reorder_level": 150,
-      "trend_7d": [
-        970,
-        1042,
-        1043,
-        1010,
-        926,
-        1066,
-        921
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 1122,
-      "reorder_level": 100,
-      "trend_7d": [
-        1055,
-        990,
-        1104,
-        967,
-        1096,
-        1097,
-        1122
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 483,
-      "reorder_level": 150,
-      "trend_7d": [
-        419,
-        450,
-        511,
-        554,
-        425,
-        533,
-        483
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 332,
-      "reorder_level": 100,
-      "trend_7d": [
-        321,
-        288,
-        339,
-        334,
-        357,
-        310,
-        332
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 551,
-      "reorder_level": 100,
-      "trend_7d": [
-        541,
-        512,
-        626,
-        559,
-        555,
-        638,
-        551
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 449,
-      "reorder_level": 100,
-      "trend_7d": [
-        450,
-        461,
-        396,
-        411,
-        467,
-        424,
-        449
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 768,
-      "reorder_level": 100,
-      "trend_7d": [
-        881,
-        820,
-        688,
-        864,
-        661,
-        867,
-        768
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        4,
-        5,
-        5,
-        5,
-        4,
-        4,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 717,
-      "reorder_level": 100,
-      "trend_7d": [
-        753,
-        793,
-        794,
-        738,
-        827,
-        742,
-        717
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 628,
-      "reorder_level": 100,
-      "trend_7d": [
-        652,
-        651,
-        613,
-        604,
-        554,
-        581,
-        628
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 340,
-      "reorder_level": 100,
-      "trend_7d": [
-        354,
-        313,
-        324,
-        398,
-        352,
-        374,
-        340
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 1098,
-      "reorder_level": 100,
-      "trend_7d": [
-        1069,
-        1078,
-        1179,
-        1159,
-        1090,
-        1169,
-        1098
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 663,
-      "reorder_level": 100,
-      "trend_7d": [
-        738,
-        593,
-        689,
-        567,
-        603,
-        739,
-        663
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 0,
-      "reorder_level": 100,
-      "trend_7d": [
-        5,
-        5,
-        5,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 1009,
-      "reorder_level": 100,
-      "trend_7d": [
-        1188,
-        954,
-        953,
-        906,
-        953,
-        913,
-        1009
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 77,
-      "reorder_level": 100,
-      "trend_7d": [
-        87,
-        73,
-        72,
-        75,
-        72,
-        87,
-        77
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 646,
-      "reorder_level": 100,
-      "trend_7d": [
-        618,
-        556,
-        574,
-        740,
-        641,
-        739,
-        646
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 558,
-      "reorder_level": 150,
-      "trend_7d": [
-        529,
-        574,
-        560,
-        609,
-        585,
-        487,
-        558
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1392,
-      "reorder_level": 150,
-      "trend_7d": [
-        1187,
-        1559,
-        1631,
-        1481,
-        1509,
-        1212,
-        1392
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 1418,
-      "reorder_level": 150,
-      "trend_7d": [
-        1310,
-        1436,
-        1359,
-        1396,
-        1345,
-        1519,
-        1418
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-DDW-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 988,
-      "reorder_level": 150,
-      "trend_7d": [
-        841,
-        1116,
-        1048,
-        965,
-        1112,
-        1061,
-        988
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 270,
-      "reorder_level": 60,
-      "trend_7d": [
-        291,
-        251,
-        282,
-        266,
-        269,
-        262,
-        270
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 396,
-      "reorder_level": 80,
-      "trend_7d": [
-        449,
-        431,
-        386,
-        431,
-        438,
-        447,
-        396
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 327,
-      "reorder_level": 60,
-      "trend_7d": [
-        299,
-        318,
-        354,
-        355,
-        366,
-        307,
-        327
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 138,
-      "reorder_level": 60,
-      "trend_7d": [
-        146,
-        157,
-        146,
-        154,
-        117,
-        126,
-        138
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 403,
-      "reorder_level": 60,
-      "trend_7d": [
-        466,
-        402,
-        355,
-        385,
-        414,
-        437,
-        403
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-006",
-      "qty_packs": 550,
-      "reorder_level": 80,
-      "trend_7d": [
-        517,
-        473,
-        508,
-        495,
-        637,
-        544,
-        550
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 299,
-      "reorder_level": 60,
-      "trend_7d": [
-        339,
-        263,
-        319,
-        350,
-        296,
-        295,
-        299
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 30,
-      "reorder_level": 60,
-      "trend_7d": [
-        35,
-        25,
-        26,
-        30,
-        35,
-        34,
-        30
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 278,
-      "reorder_level": 60,
-      "trend_7d": [
-        310,
-        257,
-        277,
-        305,
-        248,
-        245,
-        278
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 121,
-      "reorder_level": 60,
-      "trend_7d": [
-        106,
         103,
-        112,
-        129,
         108,
-        116,
+        106,
+        135,
+        111,
+        110,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-023",
+      "qty_packs": 54,
+      "reorder_level": 30,
+      "trend_7d": [
+        49,
+        48,
+        52,
+        49,
+        60,
+        63,
+        54
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-024",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        84,
+        73,
+        68,
+        67,
+        84,
+        85,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-025",
+      "qty_packs": 125,
+      "reorder_level": 40,
+      "trend_7d": [
+        135,
+        112,
+        111,
+        135,
+        123,
+        142,
+        125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-026",
+      "qty_packs": 121,
+      "reorder_level": 30,
+      "trend_7d": [
+        110,
+        129,
+        115,
+        113,
+        115,
+        139,
         121
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 397,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-027",
+      "qty_packs": 100,
+      "reorder_level": 30,
       "trend_7d": [
-        468,
-        419,
-        445,
-        387,
-        395,
-        432,
-        397
+        94,
+        112,
+        99,
+        115,
+        92,
+        99,
+        100
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 191,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-028",
+      "qty_packs": 117,
+      "reorder_level": 40,
       "trend_7d": [
+        123,
+        109,
+        128,
+        122,
+        122,
+        105,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-029",
+      "qty_packs": 93,
+      "reorder_level": 40,
+      "trend_7d": [
+        79,
+        95,
+        92,
+        100,
+        90,
+        84,
+        93
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-030",
+      "qty_packs": 162,
+      "reorder_level": 40,
+      "trend_7d": [
+        156,
+        163,
+        146,
+        152,
+        172,
+        168,
+        162
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-031",
+      "qty_packs": 149,
+      "reorder_level": 30,
+      "trend_7d": [
+        141,
+        148,
+        150,
+        150,
+        128,
+        136,
+        149
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-032",
+      "qty_packs": 196,
+      "reorder_level": 40,
+      "trend_7d": [
+        182,
+        200,
         218,
-        190,
-        166,
-        212,
-        165,
-        175,
-        191
+        205,
+        186,
+        201,
+        196
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 20,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-033",
+      "qty_packs": 70,
+      "reorder_level": 30,
       "trend_7d": [
-        21,
-        22,
-        18,
+        68,
+        79,
+        74,
+        80,
+        71,
+        72,
+        70
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-034",
+      "qty_packs": 19,
+      "reorder_level": 30,
+      "trend_7d": [
+        19,
+        19,
+        17,
+        17,
         21,
         20,
-        22,
-        20
+        19
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-014",
-      "qty_packs": 55,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-035",
+      "qty_packs": 40,
+      "reorder_level": 30,
       "trend_7d": [
-        48,
-        48,
-        51,
-        56,
+        47,
+        39,
+        37,
+        38,
+        38,
+        36,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-036",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        92,
+        110,
+        103,
+        88,
+        86,
+        106,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-037",
+      "qty_packs": 125,
+      "reorder_level": 30,
+      "trend_7d": [
+        117,
+        134,
+        124,
+        144,
+        138,
+        130,
+        125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-038",
+      "qty_packs": 50,
+      "reorder_level": 30,
+      "trend_7d": [
         54,
-        60,
-        55
+        44,
+        56,
+        53,
+        43,
+        49,
+        50
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 24,
-      "reorder_level": 60,
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-039",
+      "qty_packs": 98,
+      "reorder_level": 30,
       "trend_7d": [
-        23,
-        21,
-        22,
-        25,
-        24,
-        22,
-        24
+        94,
+        92,
+        113,
+        96,
+        102,
+        112,
+        98
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-016",
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-040",
+      "qty_packs": 84,
+      "reorder_level": 30,
+      "trend_7d": [
+        81,
+        85,
+        81,
+        97,
+        78,
+        93,
+        84
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-041",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        89,
+        92,
+        86,
+        109,
+        100,
+        87,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-042",
+      "qty_packs": 98,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        102,
+        90,
+        106,
+        96,
+        111,
+        98
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-043",
+      "qty_packs": 139,
+      "reorder_level": 30,
+      "trend_7d": [
+        154,
+        143,
+        158,
+        153,
+        134,
+        148,
+        139
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-044",
+      "qty_packs": 134,
+      "reorder_level": 30,
+      "trend_7d": [
+        129,
+        135,
+        115,
+        149,
+        126,
+        120,
+        134
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-045",
+      "qty_packs": 116,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        104,
+        100,
+        125,
+        117,
+        118,
+        116
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-046",
       "qty_packs": 0,
-      "reorder_level": 80,
+      "reorder_level": 30,
       "trend_7d": [
         5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-047",
+      "qty_packs": 31,
+      "reorder_level": 40,
+      "trend_7d": [
+        30,
+        30,
+        34,
+        32,
+        31,
+        30,
+        31
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-048",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-049",
+      "qty_packs": 70,
+      "reorder_level": 40,
+      "trend_7d": [
+        82,
+        75,
+        74,
+        65,
+        66,
+        71,
+        70
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-CHC-02",
+      "edl_code": "EDL-050",
+      "qty_packs": 118,
+      "reorder_level": 40,
+      "trend_7d": [
+        134,
+        138,
+        131,
+        115,
+        120,
+        129,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 55,
+      "reorder_level": 15,
+      "trend_7d": [
+        58,
+        59,
+        55,
+        49,
+        54,
+        49,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 27,
+      "reorder_level": 20,
+      "trend_7d": [
+        30,
+        26,
+        27,
+        24,
+        31,
+        24,
+        27
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 30,
+      "reorder_level": 15,
+      "trend_7d": [
+        30,
+        34,
+        29,
+        33,
+        28,
+        29,
+        30
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 56,
+      "reorder_level": 15,
+      "trend_7d": [
+        54,
+        54,
+        50,
+        47,
+        49,
+        59,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 50,
+      "reorder_level": 15,
+      "trend_7d": [
+        52,
+        45,
+        44,
+        57,
+        49,
+        46,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 52,
+      "reorder_level": 15,
+      "trend_7d": [
+        55,
+        51,
+        56,
+        48,
+        52,
+        53,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
         5,
         4,
         5,
@@ -16762,639 +16446,2159 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 46,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        45,
+        39,
+        46,
+        45,
+        46,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 54,
+      "reorder_level": 15,
+      "trend_7d": [
+        53,
+        55,
+        63,
+        59,
+        56,
+        56,
+        54
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 41,
+      "reorder_level": 15,
+      "trend_7d": [
+        38,
+        44,
+        48,
+        44,
+        42,
+        37,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 46,
+      "reorder_level": 20,
+      "trend_7d": [
+        47,
+        50,
+        44,
+        50,
+        40,
+        49,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
       "edl_code": "EDL-017",
-      "qty_packs": 182,
-      "reorder_level": 60,
+      "qty_packs": 41,
+      "reorder_level": 15,
       "trend_7d": [
-        186,
-        158,
-        177,
-        198,
-        192,
-        164,
-        182
+        40,
+        43,
+        44,
+        39,
+        39,
+        36,
+        41
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
+      "facility_id": "BSP-PHC-01",
       "edl_code": "EDL-018",
-      "qty_packs": 301,
-      "reorder_level": 60,
+      "qty_packs": 53,
+      "reorder_level": 15,
       "trend_7d": [
-        268,
-        336,
-        256,
-        267,
-        277,
-        339,
-        301
+        48,
+        59,
+        45,
+        53,
+        59,
+        58,
+        53
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
+      "facility_id": "BSP-PHC-01",
       "edl_code": "EDL-019",
+      "qty_packs": 10,
+      "reorder_level": 15,
+      "trend_7d": [
+        8,
+        10,
+        11,
+        9,
+        9,
+        8,
+        10
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 5,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        32,
+        36,
+        34,
+        34,
+        31,
+        32,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 47,
+      "reorder_level": 15,
+      "trend_7d": [
+        43,
+        55,
+        43,
+        44,
+        48,
+        47,
+        47
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 58,
+      "reorder_level": 15,
+      "trend_7d": [
+        54,
+        59,
+        61,
+        49,
+        64,
+        67,
+        58
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        20,
+        24,
+        26,
+        23,
+        26,
+        20,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        44,
+        41,
+        37,
+        33,
+        44,
+        41,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 78,
+      "reorder_level": 20,
+      "trend_7d": [
+        90,
+        86,
+        78,
+        84,
+        72,
+        81,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 53,
+      "reorder_level": 20,
+      "trend_7d": [
+        56,
+        61,
+        58,
+        60,
+        57,
+        51,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 24,
+      "reorder_level": 15,
+      "trend_7d": [
+        27,
+        23,
+        23,
+        20,
+        23,
+        26,
+        24
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 37,
+      "reorder_level": 20,
+      "trend_7d": [
+        34,
+        39,
+        31,
+        43,
+        36,
+        36,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 32,
+      "reorder_level": 15,
+      "trend_7d": [
+        37,
+        34,
+        37,
+        31,
+        28,
+        30,
+        32
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 51,
+      "reorder_level": 15,
+      "trend_7d": [
+        48,
+        56,
+        60,
+        45,
+        43,
+        44,
+        51
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 42,
+      "reorder_level": 15,
+      "trend_7d": [
+        47,
+        36,
+        44,
+        49,
+        41,
+        41,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 47,
+      "reorder_level": 15,
+      "trend_7d": [
+        41,
+        44,
+        45,
+        42,
+        44,
+        44,
+        47
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 8,
+      "reorder_level": 15,
+      "trend_7d": [
+        8,
+        7,
+        8,
+        9,
+        7,
+        8,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 59,
+      "reorder_level": 15,
+      "trend_7d": [
+        64,
+        61,
+        52,
+        61,
+        58,
+        51,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 53,
+      "reorder_level": 15,
+      "trend_7d": [
+        49,
+        58,
+        55,
+        46,
+        46,
+        49,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 48,
+      "reorder_level": 15,
+      "trend_7d": [
+        49,
+        48,
+        53,
+        47,
+        43,
+        44,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 61,
+      "reorder_level": 20,
+      "trend_7d": [
+        65,
+        57,
+        68,
+        56,
+        53,
+        56,
+        61
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 56,
+      "reorder_level": 20,
+      "trend_7d": [
+        64,
+        62,
+        49,
+        49,
+        56,
+        53,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BSP-PHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 46,
+      "reorder_level": 20,
+      "trend_7d": [
+        41,
+        44,
+        44,
+        41,
+        45,
+        43,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 1158,
+      "reorder_level": 100,
+      "trend_7d": [
+        1149,
+        1305,
+        1004,
+        1310,
+        1291,
+        1085,
+        1158
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 853,
+      "reorder_level": 150,
+      "trend_7d": [
+        728,
+        1005,
+        839,
+        804,
+        980,
+        977,
+        853
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 1118,
+      "reorder_level": 100,
+      "trend_7d": [
+        981,
+        1095,
+        954,
+        1221,
+        952,
+        1302,
+        1118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 389,
+      "reorder_level": 100,
+      "trend_7d": [
+        393,
+        424,
+        444,
+        347,
+        414,
+        389,
+        389
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 634,
+      "reorder_level": 100,
+      "trend_7d": [
+        541,
+        564,
+        744,
+        634,
+        729,
+        654,
+        634
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 645,
+      "reorder_level": 150,
+      "trend_7d": [
+        672,
+        685,
+        574,
+        557,
+        663,
+        736,
+        645
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 795,
+      "reorder_level": 100,
+      "trend_7d": [
+        828,
+        911,
+        724,
+        720,
+        887,
+        761,
+        795
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 51,
+      "reorder_level": 100,
+      "trend_7d": [
+        51,
+        56,
+        56,
+        46,
+        58,
+        45,
+        51
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 555,
+      "reorder_level": 100,
+      "trend_7d": [
+        607,
+        556,
+        584,
+        636,
+        538,
+        483,
+        555
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 732,
+      "reorder_level": 100,
+      "trend_7d": [
+        835,
+        688,
+        668,
+        743,
+        650,
+        860,
+        732
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 638,
+      "reorder_level": 100,
+      "trend_7d": [
+        617,
+        659,
+        594,
+        641,
+        727,
+        672,
+        638
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 321,
+      "reorder_level": 100,
+      "trend_7d": [
+        309,
+        299,
+        282,
+        336,
+        284,
+        301,
+        321
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 888,
+      "reorder_level": 100,
+      "trend_7d": [
+        796,
+        820,
+        944,
+        831,
+        929,
+        959,
+        888
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 391,
+      "reorder_level": 100,
+      "trend_7d": [
+        374,
+        452,
+        366,
+        345,
+        439,
+        404,
+        391
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 55,
+      "reorder_level": 100,
+      "trend_7d": [
+        49,
+        53,
+        50,
+        57,
+        54,
+        56,
+        55
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 1199,
+      "reorder_level": 150,
+      "trend_7d": [
+        1223,
+        1083,
+        1352,
+        1106,
+        1334,
+        1203,
+        1199
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 941,
+      "reorder_level": 100,
+      "trend_7d": [
+        947,
+        903,
+        986,
+        861,
+        1033,
+        936,
+        941
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 593,
+      "reorder_level": 100,
+      "trend_7d": [
+        666,
+        639,
+        605,
+        632,
+        588,
+        510,
+        593
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 706,
+      "reorder_level": 100,
+      "trend_7d": [
+        623,
+        767,
+        700,
+        709,
+        805,
+        644,
+        706
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 433,
+      "reorder_level": 100,
+      "trend_7d": [
+        482,
+        411,
+        489,
+        459,
+        433,
+        454,
+        433
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 541,
+      "reorder_level": 100,
+      "trend_7d": [
+        597,
+        579,
+        508,
+        532,
+        518,
+        547,
+        541
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 678,
+      "reorder_level": 100,
+      "trend_7d": [
+        704,
+        681,
+        690,
+        652,
+        666,
+        610,
+        678
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 1312,
+      "reorder_level": 150,
+      "trend_7d": [
+        1388,
+        1232,
+        1330,
+        1185,
+        1474,
+        1123,
+        1312
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 770,
+      "reorder_level": 100,
+      "trend_7d": [
+        716,
+        781,
+        670,
+        700,
+        665,
+        654,
+        770
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 647,
+      "reorder_level": 100,
+      "trend_7d": [
+        717,
+        566,
+        723,
+        685,
+        655,
+        661,
+        647
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 1327,
+      "reorder_level": 150,
+      "trend_7d": [
+        1236,
+        1512,
+        1216,
+        1197,
+        1236,
+        1472,
+        1327
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 962,
+      "reorder_level": 150,
+      "trend_7d": [
+        896,
+        880,
+        894,
+        1098,
+        874,
+        1083,
+        962
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 592,
+      "reorder_level": 150,
+      "trend_7d": [
+        641,
+        630,
+        663,
+        614,
+        545,
+        662,
+        592
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 55,
+      "reorder_level": 100,
+      "trend_7d": [
+        52,
+        48,
+        53,
+        59,
+        50,
+        47,
+        55
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 1588,
+      "reorder_level": 150,
+      "trend_7d": [
+        1474,
+        1800,
+        1569,
+        1513,
+        1424,
+        1586,
+        1588
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 994,
+      "reorder_level": 100,
+      "trend_7d": [
+        1128,
+        1098,
+        1125,
+        1025,
+        1097,
+        1003,
+        994
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 329,
+      "reorder_level": 100,
+      "trend_7d": [
+        315,
+        339,
+        285,
+        295,
+        308,
+        367,
+        329
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 43,
+      "reorder_level": 100,
+      "trend_7d": [
+        40,
+        38,
+        47,
+        45,
+        46,
+        46,
+        43
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 463,
+      "reorder_level": 100,
+      "trend_7d": [
+        407,
+        515,
+        438,
+        541,
+        501,
+        448,
+        463
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 1119,
+      "reorder_level": 100,
+      "trend_7d": [
+        1012,
+        1046,
+        1100,
+        1008,
+        1297,
+        984,
+        1119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 89,
+      "reorder_level": 100,
+      "trend_7d": [
+        102,
+        88,
+        97,
+        97,
+        79,
+        78,
+        89
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 460,
+      "reorder_level": 100,
+      "trend_7d": [
+        486,
+        438,
+        481,
+        409,
+        414,
+        534,
+        460
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 1135,
+      "reorder_level": 100,
+      "trend_7d": [
+        1071,
+        1080,
+        1218,
+        1018,
+        987,
+        1276,
+        1135
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 90,
+      "reorder_level": 100,
+      "trend_7d": [
+        105,
+        90,
+        96,
+        100,
+        97,
+        83,
+        90
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 891,
+      "reorder_level": 100,
+      "trend_7d": [
+        879,
+        1038,
+        985,
+        781,
+        949,
+        996,
+        891
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 1154,
+      "reorder_level": 100,
+      "trend_7d": [
+        1161,
+        1038,
+        1100,
+        1334,
+        1026,
+        1058,
+        1154
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 685,
+      "reorder_level": 100,
+      "trend_7d": [
+        798,
+        711,
+        597,
+        736,
+        737,
+        663,
+        685
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 488,
+      "reorder_level": 100,
+      "trend_7d": [
+        521,
+        467,
+        504,
+        505,
+        527,
+        450,
+        488
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 584,
+      "reorder_level": 100,
+      "trend_7d": [
+        564,
+        585,
+        655,
+        678,
+        672,
+        543,
+        584
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 97,
+      "reorder_level": 150,
+      "trend_7d": [
+        83,
+        88,
+        95,
+        86,
+        105,
+        82,
+        97
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 0,
+      "reorder_level": 150,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 1176,
+      "reorder_level": 150,
+      "trend_7d": [
+        1045,
+        1091,
+        1182,
+        1097,
+        1380,
+        1323,
+        1176
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 881,
+      "reorder_level": 150,
+      "trend_7d": [
+        799,
+        917,
+        895,
+        904,
+        1003,
+        941,
+        881
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 0,
+      "reorder_level": 60,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 492,
+      "reorder_level": 80,
+      "trend_7d": [
+        521,
+        560,
+        509,
+        512,
+        451,
+        575,
+        492
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 0,
+      "reorder_level": 60,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 134,
+      "reorder_level": 60,
+      "trend_7d": [
+        142,
+        115,
+        128,
+        142,
+        151,
+        156,
+        134
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 145,
+      "reorder_level": 60,
+      "trend_7d": [
+        170,
+        164,
+        142,
+        137,
+        161,
+        147,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 193,
+      "reorder_level": 80,
+      "trend_7d": [
+        169,
+        166,
+        198,
+        217,
+        189,
+        192,
+        193
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-007",
       "qty_packs": 15,
       "reorder_level": 60,
       "trend_7d": [
-        17,
-        14,
-        17,
-        17,
+        16,
+        15,
         13,
-        12,
+        16,
+        16,
+        16,
         15
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 328,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 232,
       "reorder_level": 60,
       "trend_7d": [
-        359,
-        325,
-        374,
-        282,
-        361,
-        288,
-        328
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 126,
-      "reorder_level": 60,
-      "trend_7d": [
-        127,
-        120,
-        136,
-        147,
-        132,
-        127,
-        126
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 187,
-      "reorder_level": 60,
-      "trend_7d": [
-        187,
-        200,
-        199,
-        192,
-        159,
-        166,
-        187
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 353,
-      "reorder_level": 60,
-      "trend_7d": [
-        302,
-        367,
-        393,
-        404,
-        368,
-        374,
-        353
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-024",
-      "qty_packs": 14,
-      "reorder_level": 60,
-      "trend_7d": [
-        16,
-        12,
-        15,
-        16,
-        14,
-        16,
-        14
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 246,
-      "reorder_level": 80,
-      "trend_7d": [
-        287,
-        226,
-        211,
-        215,
-        247,
-        270,
-        246
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 202,
-      "reorder_level": 60,
-      "trend_7d": [
-        216,
-        178,
-        198,
-        211,
-        221,
-        202,
-        202
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-027",
-      "qty_packs": 302,
-      "reorder_level": 60,
-      "trend_7d": [
-        292,
-        262,
-        330,
-        298,
-        267,
-        335,
-        302
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 569,
-      "reorder_level": 80,
-      "trend_7d": [
-        505,
-        669,
-        557,
-        545,
-        542,
-        504,
-        569
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 19,
-      "reorder_level": 80,
-      "trend_7d": [
-        20,
-        16,
-        20,
-        16,
-        21,
-        17,
-        19
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 30,
-      "reorder_level": 80,
-      "trend_7d": [
-        33,
-        31,
-        27,
-        32,
-        33,
-        29,
-        30
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 17,
-      "reorder_level": 60,
-      "trend_7d": [
-        15,
-        14,
-        15,
-        17,
-        14,
-        18,
-        17
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 579,
-      "reorder_level": 80,
-      "trend_7d": [
-        513,
-        659,
-        523,
-        560,
-        534,
-        604,
-        579
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 396,
-      "reorder_level": 60,
-      "trend_7d": [
-        367,
-        374,
-        404,
-        357,
-        446,
-        365,
-        396
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 358,
-      "reorder_level": 60,
-      "trend_7d": [
-        364,
-        414,
-        360,
-        343,
-        375,
-        327,
-        358
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 345,
-      "reorder_level": 60,
-      "trend_7d": [
-        356,
-        324,
-        388,
-        372,
-        352,
-        368,
-        345
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 137,
-      "reorder_level": 60,
-      "trend_7d": [
-        134,
-        148,
-        118,
-        151,
-        123,
-        134,
-        137
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 324,
-      "reorder_level": 60,
-      "trend_7d": [
-        320,
-        317,
-        377,
-        323,
-        279,
-        374,
-        324
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 131,
-      "reorder_level": 60,
-      "trend_7d": [
-        115,
-        146,
-        151,
-        143,
-        125,
-        113,
-        131
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 367,
-      "reorder_level": 60,
-      "trend_7d": [
-        327,
-        406,
-        373,
-        380,
-        394,
-        323,
-        367
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 240,
-      "reorder_level": 60,
-      "trend_7d": [
-        264,
-        257,
-        225,
-        236,
-        230,
+        255,
+        239,
+        263,
         242,
-        240
+        205,
+        216,
+        232
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 309,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 335,
       "reorder_level": 60,
       "trend_7d": [
-        321,
-        310,
-        314,
-        297,
-        303,
-        278,
-        309
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 479,
-      "reorder_level": 60,
-      "trend_7d": [
-        473,
-        504,
-        529,
-        497,
-        439,
-        517,
-        479
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 355,
-      "reorder_level": 60,
-      "trend_7d": [
-        330,
-        360,
-        309,
-        322,
-        306,
-        301,
-        355
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 293,
-      "reorder_level": 60,
-      "trend_7d": [
-        324,
-        256,
-        327,
-        310,
-        297,
-        299,
-        293
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 339,
-      "reorder_level": 60,
-      "trend_7d": [
-        315,
-        386,
-        310,
+        393,
+        288,
+        302,
+        290,
+        370,
         305,
-        315,
-        376,
-        339
+        335
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 248,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 143,
       "reorder_level": 60,
       "trend_7d": [
-        231,
-        227,
-        230,
-        283,
-        225,
-        279,
-        248
+        121,
+        148,
+        149,
+        158,
+        140,
+        146,
+        143
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 195,
-      "reorder_level": 80,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 273,
+      "reorder_level": 60,
       "trend_7d": [
-        211,
-        207,
-        218,
-        202,
-        179,
-        218,
-        195
+        242,
+        285,
+        261,
+        281,
+        266,
+        313,
+        273
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-048",
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-012",
       "qty_packs": 42,
-      "reorder_level": 80,
+      "reorder_level": 60,
       "trend_7d": [
+        43,
         40,
-        37,
-        40,
-        45,
-        38,
+        39,
+        46,
+        41,
         36,
         42
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 444,
-      "reorder_level": 80,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 160,
+      "reorder_level": 60,
       "trend_7d": [
-        412,
-        503,
-        438,
-        423,
-        398,
+        168,
+        138,
+        174,
+        144,
+        162,
+        159,
+        160
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 26,
+      "reorder_level": 60,
+      "trend_7d": [
+        29,
+        24,
+        29,
+        26,
+        27,
+        25,
+        26
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 378,
+      "reorder_level": 60,
+      "trend_7d": [
         443,
-        444
+        413,
+        328,
+        375,
+        430,
+        347,
+        378
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-MC-01",
-      "edl_code": "EDL-050",
-      "qty_packs": 613,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 584,
       "reorder_level": 80,
       "trend_7d": [
-        658,
-        710,
-        586,
-        566,
-        604,
-        704,
-        613
+        617,
+        498,
+        544,
+        563,
+        528,
+        661,
+        584
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-001",
-      "qty_packs": 118,
-      "reorder_level": 30,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 343,
+      "reorder_level": 60,
       "trend_7d": [
-        101,
-        101,
-        123,
-        133,
-        135,
-        128,
-        118
+        320,
+        304,
+        357,
+        372,
+        344,
+        351,
+        343
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-002",
-      "qty_packs": 140,
-      "reorder_level": 40,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 30,
+      "reorder_level": 60,
       "trend_7d": [
-        150,
-        130,
-        125,
-        155,
-        149,
-        149,
-        140
+        34,
+        30,
+        33,
+        29,
+        32,
+        35,
+        30
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 380,
+      "reorder_level": 60,
+      "trend_7d": [
+        447,
+        404,
+        417,
+        362,
+        413,
+        409,
+        380
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-003",
-      "qty_packs": 105,
-      "reorder_level": 30,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 356,
+      "reorder_level": 60,
       "trend_7d": [
-        94,
-        94,
-        105,
-        101,
-        105,
-        91,
-        105
+        314,
+        409,
+        417,
+        360,
+        390,
+        319,
+        356
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-004",
-      "qty_packs": 70,
-      "reorder_level": 30,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 207,
+      "reorder_level": 60,
       "trend_7d": [
-        77,
-        74,
-        69,
-        70,
-        72,
-        78,
-        70
+        206,
+        195,
+        210,
+        207,
+        216,
+        208,
+        207
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-005",
-      "qty_packs": 134,
-      "reorder_level": 30,
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 253,
+      "reorder_level": 60,
       "trend_7d": [
-        150,
-        154,
-        133,
+        223,
+        222,
+        295,
+        277,
+        245,
+        264,
+        253
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 129,
+      "reorder_level": 60,
+      "trend_7d": [
+        124,
+        142,
+        148,
+        136,
+        151,
         146,
-        147,
-        119,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 134,
+      "reorder_level": 60,
+      "trend_7d": [
+        149,
+        136,
+        117,
+        122,
+        116,
+        129,
         134
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-006",
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 234,
+      "reorder_level": 80,
+      "trend_7d": [
+        210,
+        244,
+        210,
+        250,
+        237,
+        202,
+        234
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-026",
       "qty_packs": 0,
-      "reorder_level": 40,
+      "reorder_level": 60,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 132,
+      "reorder_level": 60,
+      "trend_7d": [
+        150,
+        153,
+        152,
+        121,
+        116,
+        136,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 292,
+      "reorder_level": 80,
+      "trend_7d": [
+        335,
+        335,
+        329,
+        258,
+        277,
+        294,
+        292
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 0,
+      "reorder_level": 80,
       "trend_7d": [
         5,
         5,
         5,
         4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 66,
+      "reorder_level": 80,
+      "trend_7d": [
+        67,
+        56,
+        68,
+        70,
+        64,
+        69,
+        66
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 120,
+      "reorder_level": 60,
+      "trend_7d": [
+        103,
+        116,
+        107,
+        111,
+        111,
+        128,
+        120
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 34,
+      "reorder_level": 80,
+      "trend_7d": [
+        32,
+        30,
+        36,
+        38,
+        39,
+        32,
+        34
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 413,
+      "reorder_level": 60,
+      "trend_7d": [
+        399,
+        394,
+        435,
+        373,
+        392,
+        379,
+        413
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 298,
+      "reorder_level": 60,
+      "trend_7d": [
+        322,
+        320,
+        342,
+        314,
+        337,
+        263,
+        298
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 218,
+      "reorder_level": 60,
+      "trend_7d": [
+        202,
+        236,
+        224,
+        212,
+        199,
+        208,
+        218
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 368,
+      "reorder_level": 60,
+      "trend_7d": [
+        335,
+        419,
+        314,
+        394,
+        391,
+        416,
+        368
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 36,
+      "reorder_level": 60,
+      "trend_7d": [
+        37,
+        39,
+        42,
+        40,
+        36,
+        34,
+        36
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 358,
+      "reorder_level": 60,
+      "trend_7d": [
+        408,
+        344,
+        358,
+        332,
+        398,
+        346,
+        358
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 276,
+      "reorder_level": 60,
+      "trend_7d": [
+        262,
+        316,
+        298,
+        303,
+        236,
+        270,
+        276
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 54,
+      "reorder_level": 60,
+      "trend_7d": [
+        51,
+        62,
+        47,
+        51,
+        50,
+        56,
+        54
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 27,
+      "reorder_level": 60,
+      "trend_7d": [
+        31,
+        26,
+        30,
+        27,
+        31,
+        23,
+        27
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 185,
+      "reorder_level": 60,
+      "trend_7d": [
+        160,
+        205,
+        175,
+        184,
+        188,
+        195,
+        185
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 357,
+      "reorder_level": 60,
+      "trend_7d": [
+        334,
+        365,
+        351,
+        381,
+        391,
+        370,
+        357
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 455,
+      "reorder_level": 60,
+      "trend_7d": [
+        518,
+        423,
+        483,
+        488,
+        514,
+        528,
+        455
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 270,
+      "reorder_level": 60,
+      "trend_7d": [
+        316,
+        237,
+        249,
+        229,
+        300,
+        297,
+        270
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 149,
+      "reorder_level": 60,
+      "trend_7d": [
+        149,
+        146,
+        161,
+        150,
+        147,
+        170,
+        149
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 481,
+      "reorder_level": 80,
+      "trend_7d": [
+        534,
+        531,
+        489,
+        418,
+        441,
+        479,
+        481
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 402,
+      "reorder_level": 80,
+      "trend_7d": [
+        401,
+        388,
+        416,
+        457,
+        382,
+        441,
+        402
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 186,
+      "reorder_level": 80,
+      "trend_7d": [
+        164,
+        206,
+        198,
+        168,
+        196,
+        169,
+        186
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-DH-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 482,
+      "reorder_level": 80,
+      "trend_7d": [
+        415,
+        423,
+        488,
+        509,
+        494,
+        538,
+        482
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 87,
+      "reorder_level": 30,
+      "trend_7d": [
+        95,
+        90,
+        100,
+        97,
+        91,
+        85,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 69,
+      "reorder_level": 40,
+      "trend_7d": [
+        71,
+        79,
+        80,
+        70,
+        71,
+        68,
+        69
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
         5,
         4,
         0
@@ -17402,24 +18606,4200 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 96,
+      "reorder_level": 30,
+      "trend_7d": [
+        96,
+        101,
+        89,
+        108,
+        110,
+        89,
+        96
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        78,
+        94,
+        89,
+        95,
+        96,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 110,
+      "reorder_level": 40,
+      "trend_7d": [
+        95,
+        111,
+        114,
+        125,
+        100,
+        127,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
       "edl_code": "EDL-007",
+      "qty_packs": 41,
+      "reorder_level": 30,
+      "trend_7d": [
+        46,
+        41,
+        37,
+        43,
+        37,
+        45,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 65,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        74,
+        58,
+        58,
+        66,
+        74,
+        65
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 138,
+      "reorder_level": 30,
+      "trend_7d": [
+        142,
+        138,
+        157,
+        126,
+        140,
+        128,
+        138
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 81,
+      "reorder_level": 30,
+      "trend_7d": [
+        77,
+        76,
+        91,
+        84,
+        71,
+        85,
+        81
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 98,
+      "reorder_level": 30,
+      "trend_7d": [
+        103,
+        90,
+        106,
+        103,
+        102,
+        83,
+        98
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 42,
+      "reorder_level": 30,
+      "trend_7d": [
+        39,
+        48,
+        41,
+        48,
+        44,
+        36,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        51,
+        49,
+        61,
+        58,
+        54,
+        59,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 99,
+      "reorder_level": 30,
+      "trend_7d": [
+        113,
+        115,
+        100,
+        108,
+        109,
+        105,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 24,
+      "reorder_level": 40,
+      "trend_7d": [
+        20,
+        27,
+        23,
+        25,
+        23,
+        27,
+        24
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        88,
+        89,
+        75,
+        96,
+        99,
+        90,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 23,
+      "reorder_level": 30,
+      "trend_7d": [
+        22,
+        23,
+        23,
+        20,
+        21,
+        25,
+        23
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 130,
+      "reorder_level": 30,
+      "trend_7d": [
+        133,
+        149,
+        112,
+        134,
+        125,
+        144,
+        130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 57,
+      "reorder_level": 30,
+      "trend_7d": [
+        62,
+        62,
+        62,
+        48,
+        55,
+        59,
+        57
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 48,
+      "reorder_level": 30,
+      "trend_7d": [
+        48,
+        42,
+        45,
+        54,
+        42,
+        54,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 116,
+      "reorder_level": 30,
+      "trend_7d": [
+        114,
+        125,
+        116,
+        126,
+        132,
+        109,
+        116
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        103,
+        90,
+        100,
+        83,
+        89,
+        96,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 48,
+      "reorder_level": 30,
+      "trend_7d": [
+        49,
+        55,
+        51,
+        42,
+        52,
+        48,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 94,
+      "reorder_level": 40,
+      "trend_7d": [
+        88,
+        93,
+        99,
+        102,
+        100,
+        110,
+        94
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 8,
+      "reorder_level": 30,
+      "trend_7d": [
+        8,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 182,
+      "reorder_level": 40,
+      "trend_7d": [
+        172,
+        196,
+        203,
+        183,
+        189,
+        194,
+        182
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 68,
+      "reorder_level": 40,
+      "trend_7d": [
+        68,
+        67,
+        63,
+        72,
+        69,
+        58,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 145,
+      "reorder_level": 40,
+      "trend_7d": [
+        143,
+        138,
+        134,
+        133,
+        153,
+        130,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 79,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        73,
+        82,
+        78,
+        82,
+        70,
+        79
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 193,
+      "reorder_level": 40,
+      "trend_7d": [
+        171,
+        209,
+        206,
+        185,
+        192,
+        197,
+        193
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 90,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        85,
+        82,
+        100,
+        88,
+        90,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 130,
+      "reorder_level": 30,
+      "trend_7d": [
+        118,
+        110,
+        148,
+        151,
+        124,
+        121,
+        130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-035",
       "qty_packs": 20,
       "reorder_level": 30,
       "trend_7d": [
+        21,
+        17,
         18,
         22,
         17,
-        19,
-        19,
-        20,
+        18,
         20
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 140,
+      "reorder_level": 30,
+      "trend_7d": [
+        124,
+        149,
+        151,
+        161,
+        136,
+        146,
+        140
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 80,
+      "reorder_level": 30,
+      "trend_7d": [
+        89,
+        74,
+        81,
+        75,
+        82,
+        70,
+        80
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 93,
+      "reorder_level": 30,
+      "trend_7d": [
+        83,
+        100,
+        89,
+        108,
+        103,
+        82,
+        93
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 49,
+      "reorder_level": 30,
+      "trend_7d": [
+        51,
+        56,
+        51,
+        52,
+        53,
+        52,
+        49
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 46,
+      "reorder_level": 30,
+      "trend_7d": [
+        39,
+        48,
+        46,
+        45,
+        53,
+        43,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 123,
+      "reorder_level": 30,
+      "trend_7d": [
+        121,
+        130,
+        126,
+        131,
+        124,
+        117,
+        123
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 99,
+      "reorder_level": 30,
+      "trend_7d": [
+        88,
+        96,
+        95,
+        87,
+        98,
+        94,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 18,
+      "reorder_level": 30,
+      "trend_7d": [
+        18,
+        16,
+        18,
+        19,
+        15,
+        18,
+        18
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 67,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        64,
+        78,
+        67,
+        67,
+        75,
+        67
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 97,
+      "reorder_level": 40,
+      "trend_7d": [
+        104,
+        100,
+        109,
+        95,
+        92,
+        83,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 51,
+      "reorder_level": 40,
+      "trend_7d": [
+        58,
+        49,
+        45,
+        55,
+        44,
+        47,
+        51
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 171,
+      "reorder_level": 40,
+      "trend_7d": [
+        164,
+        196,
+        193,
+        160,
+        189,
+        181,
+        171
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-001",
+      "qty_packs": 145,
+      "reorder_level": 30,
+      "trend_7d": [
+        126,
+        170,
+        150,
+        125,
+        123,
+        159,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-002",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-003",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        59,
+        64,
+        58,
+        65,
+        58,
+        57,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-004",
+      "qty_packs": 7,
+      "reorder_level": 30,
+      "trend_7d": [
+        8,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-005",
+      "qty_packs": 82,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        85,
+        89,
+        92,
+        88,
+        69,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-006",
+      "qty_packs": 192,
+      "reorder_level": 40,
+      "trend_7d": [
+        198,
+        201,
+        207,
+        218,
+        187,
+        183,
+        192
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-007",
+      "qty_packs": 61,
+      "reorder_level": 30,
+      "trend_7d": [
+        53,
+        58,
+        66,
+        65,
+        61,
+        64,
+        61
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
       "edl_code": "EDL-008",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-009",
+      "qty_packs": 110,
+      "reorder_level": 30,
+      "trend_7d": [
+        117,
+        123,
+        120,
+        102,
+        129,
+        115,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-010",
+      "qty_packs": 95,
+      "reorder_level": 30,
+      "trend_7d": [
+        108,
+        88,
+        104,
+        109,
+        99,
+        85,
+        95
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-011",
+      "qty_packs": 103,
+      "reorder_level": 30,
+      "trend_7d": [
+        97,
+        103,
+        116,
+        109,
+        100,
+        108,
+        103
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-012",
+      "qty_packs": 6,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-013",
+      "qty_packs": 129,
+      "reorder_level": 30,
+      "trend_7d": [
+        139,
+        142,
+        151,
+        147,
+        151,
+        127,
+        129
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-014",
+      "qty_packs": 113,
+      "reorder_level": 30,
+      "trend_7d": [
+        112,
+        129,
+        114,
+        110,
+        124,
+        99,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-015",
+      "qty_packs": 59,
+      "reorder_level": 30,
+      "trend_7d": [
+        69,
+        68,
+        57,
+        65,
+        50,
+        54,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-016",
+      "qty_packs": 67,
+      "reorder_level": 40,
+      "trend_7d": [
+        57,
+        61,
+        64,
+        70,
+        74,
+        62,
+        67
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-017",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-018",
+      "qty_packs": 87,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        89,
+        78,
+        82,
+        93,
+        100,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-019",
+      "qty_packs": 117,
+      "reorder_level": 30,
+      "trend_7d": [
+        127,
+        102,
+        115,
+        107,
+        118,
+        131,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-020",
+      "qty_packs": 137,
+      "reorder_level": 30,
+      "trend_7d": [
+        129,
+        150,
+        138,
+        142,
+        127,
+        127,
+        137
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-021",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-022",
+      "qty_packs": 16,
+      "reorder_level": 30,
+      "trend_7d": [
+        15,
+        13,
+        16,
+        14,
+        14,
+        15,
+        16
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-023",
+      "qty_packs": 50,
+      "reorder_level": 30,
+      "trend_7d": [
+        52,
+        56,
+        44,
+        44,
+        47,
+        45,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-024",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        105,
+        106,
+        92,
+        113,
+        90,
+        101,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-025",
+      "qty_packs": 62,
+      "reorder_level": 40,
+      "trend_7d": [
+        56,
+        56,
+        70,
+        59,
+        63,
+        60,
+        62
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-026",
+      "qty_packs": 118,
+      "reorder_level": 30,
+      "trend_7d": [
+        109,
+        130,
+        109,
+        116,
+        122,
+        101,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-027",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        75,
+        88,
+        84,
+        65,
+        85,
+        78,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-028",
+      "qty_packs": 147,
+      "reorder_level": 40,
+      "trend_7d": [
+        173,
+        150,
+        131,
+        128,
+        142,
+        145,
+        147
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-029",
+      "qty_packs": 71,
+      "reorder_level": 40,
+      "trend_7d": [
+        75,
+        64,
+        77,
+        65,
+        80,
+        62,
+        71
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-030",
+      "qty_packs": 87,
+      "reorder_level": 40,
+      "trend_7d": [
+        76,
+        83,
+        98,
+        84,
+        83,
+        96,
+        87
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-031",
+      "qty_packs": 47,
+      "reorder_level": 30,
+      "trend_7d": [
+        41,
+        49,
+        50,
+        52,
+        54,
+        42,
+        47
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-032",
+      "qty_packs": 122,
+      "reorder_level": 40,
+      "trend_7d": [
+        130,
+        143,
+        121,
+        113,
+        114,
+        128,
+        122
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-033",
+      "qty_packs": 77,
+      "reorder_level": 30,
+      "trend_7d": [
+        69,
+        69,
+        75,
+        85,
+        75,
+        90,
+        77
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-034",
+      "qty_packs": 68,
+      "reorder_level": 30,
+      "trend_7d": [
+        79,
+        70,
+        63,
+        72,
+        77,
+        75,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-035",
+      "qty_packs": 18,
+      "reorder_level": 30,
+      "trend_7d": [
+        20,
+        16,
+        19,
+        19,
+        18,
+        18,
+        18
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-036",
+      "qty_packs": 110,
+      "reorder_level": 30,
+      "trend_7d": [
+        126,
+        118,
+        124,
+        108,
+        122,
+        100,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-037",
+      "qty_packs": 73,
+      "reorder_level": 30,
+      "trend_7d": [
+        77,
+        83,
+        63,
+        64,
+        78,
+        75,
+        73
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-038",
+      "qty_packs": 79,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        80,
+        82,
+        87,
+        82,
+        83,
+        79
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-039",
+      "qty_packs": 147,
+      "reorder_level": 30,
+      "trend_7d": [
+        132,
+        143,
+        153,
+        136,
+        127,
+        155,
+        147
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-040",
+      "qty_packs": 93,
+      "reorder_level": 30,
+      "trend_7d": [
+        101,
+        82,
+        98,
+        86,
+        106,
+        106,
+        93
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-041",
+      "qty_packs": 127,
+      "reorder_level": 30,
+      "trend_7d": [
+        119,
+        131,
+        132,
+        126,
+        129,
+        123,
+        127
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-042",
+      "qty_packs": 42,
+      "reorder_level": 30,
+      "trend_7d": [
+        47,
+        36,
+        47,
+        38,
+        39,
+        45,
+        42
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-043",
+      "qty_packs": 83,
+      "reorder_level": 30,
+      "trend_7d": [
+        95,
+        84,
+        75,
+        95,
+        87,
+        80,
+        83
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-044",
+      "qty_packs": 125,
+      "reorder_level": 30,
+      "trend_7d": [
+        136,
+        113,
+        128,
+        113,
+        139,
+        137,
+        125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-045",
+      "qty_packs": 133,
+      "reorder_level": 30,
+      "trend_7d": [
+        123,
+        115,
+        137,
+        124,
+        151,
+        138,
+        133
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-046",
+      "qty_packs": 110,
+      "reorder_level": 30,
+      "trend_7d": [
+        123,
+        94,
+        95,
+        97,
+        125,
+        101,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-047",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-048",
+      "qty_packs": 90,
+      "reorder_level": 40,
+      "trend_7d": [
+        90,
+        90,
+        85,
+        77,
+        92,
+        76,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-049",
+      "qty_packs": 86,
+      "reorder_level": 40,
+      "trend_7d": [
+        88,
+        91,
+        99,
+        80,
+        87,
+        85,
+        86
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-CHC-02",
+      "edl_code": "EDL-050",
+      "qty_packs": 97,
+      "reorder_level": 40,
+      "trend_7d": [
+        109,
+        110,
+        92,
+        102,
+        86,
+        108,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 38,
+      "reorder_level": 15,
+      "trend_7d": [
+        43,
+        40,
+        33,
+        34,
+        40,
+        44,
+        38
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 50,
+      "reorder_level": 20,
+      "trend_7d": [
+        44,
+        49,
+        44,
+        56,
+        55,
+        55,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 35,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        29,
+        39,
+        35,
+        37,
+        30,
+        35
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 25,
+      "reorder_level": 15,
+      "trend_7d": [
+        29,
+        26,
+        25,
+        28,
+        24,
+        23,
+        25
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 52,
+      "reorder_level": 20,
+      "trend_7d": [
+        52,
+        54,
+        59,
+        49,
+        59,
+        44,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 20,
+      "reorder_level": 15,
+      "trend_7d": [
+        19,
+        19,
+        20,
+        19,
+        18,
+        20,
+        20
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        21,
+        19,
+        19,
+        21,
+        21,
+        23,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 59,
+      "reorder_level": 15,
+      "trend_7d": [
+        60,
+        68,
+        52,
+        56,
+        63,
+        62,
+        59
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 52,
+      "reorder_level": 15,
+      "trend_7d": [
+        48,
+        50,
+        45,
+        48,
+        53,
+        47,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 22,
+      "reorder_level": 15,
+      "trend_7d": [
+        21,
+        21,
+        20,
+        21,
+        25,
+        18,
+        22
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 28,
+      "reorder_level": 15,
+      "trend_7d": [
+        28,
+        31,
+        31,
+        29,
+        31,
+        27,
+        28
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 22,
+      "reorder_level": 15,
+      "trend_7d": [
+        19,
+        21,
+        20,
+        23,
+        25,
+        18,
+        22
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 53,
+      "reorder_level": 20,
+      "trend_7d": [
+        48,
+        55,
+        54,
+        53,
+        61,
+        58,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 48,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        53,
+        49,
+        54,
+        47,
+        48,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 10,
+      "reorder_level": 15,
+      "trend_7d": [
+        9,
+        10,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        19,
+        21,
+        21,
+        25,
+        21,
+        21,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 45,
+      "reorder_level": 15,
+      "trend_7d": [
+        49,
+        50,
+        45,
+        42,
+        49,
+        49,
+        45
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        20,
+        21,
+        27,
+        25,
+        23,
+        25,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 40,
+      "reorder_level": 15,
+      "trend_7d": [
+        36,
+        42,
+        45,
+        38,
+        46,
+        41,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 30,
+      "reorder_level": 15,
+      "trend_7d": [
+        30,
+        35,
+        26,
+        33,
+        33,
+        26,
+        30
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 23,
+      "reorder_level": 15,
+      "trend_7d": [
+        23,
+        21,
+        20,
+        21,
+        19,
+        23,
+        23
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 24,
+      "reorder_level": 15,
+      "trend_7d": [
+        22,
+        27,
+        27,
+        25,
+        26,
+        26,
+        24
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 27,
+      "reorder_level": 20,
+      "trend_7d": [
+        29,
+        28,
+        24,
+        23,
+        24,
+        27,
+        27
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 34,
+      "reorder_level": 20,
+      "trend_7d": [
+        29,
+        40,
+        34,
+        33,
+        29,
+        29,
+        34
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 12,
+      "reorder_level": 15,
+      "trend_7d": [
+        11,
+        13,
+        11,
+        13,
+        11,
+        12,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 0,
+      "reorder_level": 20,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 57,
+      "reorder_level": 15,
+      "trend_7d": [
+        62,
+        55,
+        54,
+        54,
+        54,
+        58,
+        57
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        35,
+        36,
+        36,
+        36,
+        38,
+        35,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 25,
+      "reorder_level": 15,
+      "trend_7d": [
+        24,
+        27,
+        21,
+        23,
+        25,
+        24,
+        25
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 37,
+      "reorder_level": 15,
+      "trend_7d": [
+        40,
+        33,
+        43,
+        32,
+        34,
+        35,
+        37
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 3,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        3
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 6,
+      "reorder_level": 15,
+      "trend_7d": [
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 0,
+      "reorder_level": 15,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 36,
+      "reorder_level": 15,
+      "trend_7d": [
+        34,
+        36,
+        37,
+        34,
+        38,
+        36,
+        36
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 43,
+      "reorder_level": 15,
+      "trend_7d": [
+        50,
+        46,
+        40,
+        37,
+        39,
+        44,
+        43
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 39,
+      "reorder_level": 15,
+      "trend_7d": [
+        34,
+        35,
+        44,
+        42,
+        44,
+        38,
+        39
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 35,
+      "reorder_level": 15,
+      "trend_7d": [
+        38,
+        37,
+        40,
+        34,
+        37,
+        40,
+        35
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 35,
+      "reorder_level": 20,
+      "trend_7d": [
+        32,
+        30,
+        40,
+        32,
+        37,
+        34,
+        35
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 78,
+      "reorder_level": 20,
+      "trend_7d": [
+        80,
+        89,
+        85,
+        71,
+        70,
+        70,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "DRG-PHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 56,
+      "reorder_level": 20,
+      "trend_7d": [
+        58,
+        59,
+        60,
+        61,
+        49,
+        58,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 1080,
+      "reorder_level": 100,
+      "trend_7d": [
+        1060,
+        1105,
+        998,
+        1212,
+        980,
+        997,
+        1080
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 489,
+      "reorder_level": 150,
+      "trend_7d": [
+        523,
+        535,
+        432,
+        503,
+        511,
+        558,
+        489
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 971,
+      "reorder_level": 100,
+      "trend_7d": [
+        863,
+        943,
+        1090,
+        955,
+        964,
+        1081,
+        971
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 311,
+      "reorder_level": 100,
+      "trend_7d": [
+        321,
+        340,
+        319,
+        332,
+        359,
+        304,
+        311
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 1033,
+      "reorder_level": 100,
+      "trend_7d": [
+        1059,
+        1034,
+        932,
+        955,
+        1172,
+        1157,
+        1033
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 1331,
+      "reorder_level": 150,
+      "trend_7d": [
+        1203,
+        1262,
+        1488,
+        1165,
+        1147,
+        1479,
+        1331
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 360,
+      "reorder_level": 100,
+      "trend_7d": [
+        406,
+        379,
+        314,
+        318,
+        395,
+        316,
+        360
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 786,
+      "reorder_level": 100,
+      "trend_7d": [
+        907,
+        793,
+        705,
+        694,
+        843,
+        863,
+        786
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 90,
+      "reorder_level": 100,
+      "trend_7d": [
+        104,
+        99,
+        103,
+        80,
+        85,
+        80,
+        90
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 46,
+      "reorder_level": 100,
+      "trend_7d": [
+        40,
+        52,
+        40,
+        45,
+        49,
+        41,
+        46
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 481,
+      "reorder_level": 100,
+      "trend_7d": [
+        488,
+        511,
+        444,
+        516,
+        534,
+        537,
+        481
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 326,
+      "reorder_level": 100,
+      "trend_7d": [
+        382,
+        366,
+        286,
+        286,
+        364,
+        353,
+        326
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 837,
+      "reorder_level": 100,
+      "trend_7d": [
+        733,
+        726,
+        852,
+        778,
+        889,
+        720,
+        837
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 483,
+      "reorder_level": 100,
+      "trend_7d": [
+        564,
+        439,
+        443,
+        542,
+        519,
+        524,
+        483
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 468,
+      "reorder_level": 100,
+      "trend_7d": [
+        494,
+        540,
+        513,
+        422,
+        486,
+        435,
+        468
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 739,
+      "reorder_level": 150,
+      "trend_7d": [
+        698,
+        645,
+        647,
+        639,
+        772,
+        765,
+        739
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 625,
+      "reorder_level": 100,
+      "trend_7d": [
+        628,
+        587,
+        545,
+        575,
+        553,
+        685,
+        625
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 479,
+      "reorder_level": 100,
+      "trend_7d": [
+        475,
+        422,
+        419,
+        545,
+        415,
+        522,
+        479
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 475,
+      "reorder_level": 100,
+      "trend_7d": [
+        404,
+        423,
+        509,
+        406,
+        510,
+        455,
+        475
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 729,
+      "reorder_level": 100,
+      "trend_7d": [
+        660,
+        812,
+        776,
+        761,
+        821,
+        669,
+        729
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 878,
+      "reorder_level": 100,
+      "trend_7d": [
+        748,
+        848,
+        814,
+        786,
+        988,
+        828,
+        878
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 603,
+      "reorder_level": 100,
+      "trend_7d": [
+        657,
+        696,
+        624,
+        544,
+        672,
+        589,
+        603
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 1191,
+      "reorder_level": 100,
+      "trend_7d": [
+        1322,
+        1072,
+        1267,
+        1066,
+        1105,
+        1345,
+        1191
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 905,
+      "reorder_level": 150,
+      "trend_7d": [
+        1001,
+        911,
+        1060,
+        799,
+        806,
+        816,
+        905
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 380,
+      "reorder_level": 100,
+      "trend_7d": [
+        388,
+        353,
+        364,
+        326,
+        415,
+        373,
+        380
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 1018,
+      "reorder_level": 100,
+      "trend_7d": [
+        1101,
+        1176,
+        1033,
+        1015,
+        1083,
+        1198,
+        1018
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 67,
+      "reorder_level": 150,
+      "trend_7d": [
+        77,
+        76,
+        68,
+        59,
+        63,
+        63,
+        67
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 1405,
+      "reorder_level": 150,
+      "trend_7d": [
+        1307,
+        1312,
+        1621,
+        1237,
+        1373,
+        1220,
+        1405
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 913,
+      "reorder_level": 150,
+      "trend_7d": [
+        789,
+        964,
+        866,
+        823,
+        905,
+        866,
+        913
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 852,
+      "reorder_level": 100,
+      "trend_7d": [
+        964,
+        868,
+        970,
+        850,
+        751,
+        892,
+        852
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 34,
+      "reorder_level": 150,
+      "trend_7d": [
+        39,
+        31,
+        36,
+        29,
+        39,
+        28,
+        34
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 728,
+      "reorder_level": 100,
+      "trend_7d": [
+        841,
+        678,
+        799,
+        850,
+        838,
+        737,
+        728
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 544,
+      "reorder_level": 100,
+      "trend_7d": [
+        624,
+        623,
+        537,
+        585,
+        501,
+        556,
+        544
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 455,
+      "reorder_level": 100,
+      "trend_7d": [
+        452,
+        474,
+        412,
+        450,
+        469,
+        390,
+        455
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 673,
+      "reorder_level": 100,
+      "trend_7d": [
+        611,
+        604,
+        693,
+        733,
+        736,
+        638,
+        673
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 650,
+      "reorder_level": 100,
+      "trend_7d": [
+        738,
+        606,
+        659,
+        566,
+        561,
+        726,
+        650
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 472,
+      "reorder_level": 100,
+      "trend_7d": [
+        516,
+        480,
+        525,
+        431,
+        487,
+        423,
+        472
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 362,
+      "reorder_level": 100,
+      "trend_7d": [
+        375,
+        366,
+        321,
+        310,
+        352,
+        355,
+        362
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 26,
+      "reorder_level": 100,
+      "trend_7d": [
+        26,
+        25,
+        23,
+        23,
+        23,
+        25,
+        26
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 618,
+      "reorder_level": 100,
+      "trend_7d": [
+        598,
+        547,
+        625,
+        663,
+        676,
+        688,
+        618
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 650,
+      "reorder_level": 100,
+      "trend_7d": [
+        723,
+        679,
+        764,
+        715,
+        663,
+        568,
+        650
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 305,
+      "reorder_level": 100,
+      "trend_7d": [
+        290,
+        337,
+        293,
+        266,
+        318,
+        298,
+        305
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 564,
+      "reorder_level": 100,
+      "trend_7d": [
+        646,
+        648,
+        569,
+        588,
+        634,
+        627,
+        564
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 490,
+      "reorder_level": 100,
+      "trend_7d": [
+        445,
+        565,
+        461,
+        490,
+        573,
+        457,
+        490
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 1048,
+      "reorder_level": 150,
+      "trend_7d": [
+        1010,
+        1111,
+        903,
+        1076,
+        932,
+        973,
+        1048
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 940,
+      "reorder_level": 150,
+      "trend_7d": [
+        912,
+        848,
+        1097,
+        820,
+        905,
+        883,
+        940
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 1032,
+      "reorder_level": 150,
+      "trend_7d": [
+        1109,
+        983,
+        958,
+        972,
+        1131,
+        1058,
+        1032
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 1674,
+      "reorder_level": 150,
+      "trend_7d": [
+        1935,
+        1898,
+        1918,
+        1707,
+        1942,
+        1871,
+        1674
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 381,
+      "reorder_level": 60,
+      "trend_7d": [
+        332,
+        376,
+        369,
+        324,
+        382,
+        366,
+        381
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 596,
+      "reorder_level": 80,
+      "trend_7d": [
+        581,
+        678,
+        655,
+        518,
+        662,
+        572,
+        596
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 164,
+      "reorder_level": 60,
+      "trend_7d": [
+        146,
+        158,
+        168,
+        167,
+        174,
+        154,
+        164
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 267,
+      "reorder_level": 60,
+      "trend_7d": [
+        268,
+        232,
+        242,
+        253,
+        275,
+        296,
+        267
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 184,
+      "reorder_level": 60,
+      "trend_7d": [
+        182,
+        184,
+        178,
+        174,
+        187,
+        205,
+        184
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 313,
+      "reorder_level": 80,
+      "trend_7d": [
+        307,
+        284,
+        322,
+        355,
+        324,
+        323,
+        313
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 250,
+      "reorder_level": 60,
+      "trend_7d": [
+        235,
+        252,
+        243,
+        289,
+        287,
+        271,
+        250
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 332,
+      "reorder_level": 60,
+      "trend_7d": [
+        389,
+        373,
+        331,
+        298,
+        377,
+        360,
+        332
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 132,
+      "reorder_level": 60,
+      "trend_7d": [
+        120,
+        126,
+        152,
+        150,
+        143,
+        116,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 379,
+      "reorder_level": 60,
+      "trend_7d": [
+        440,
+        425,
+        341,
+        446,
+        421,
+        348,
+        379
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 188,
+      "reorder_level": 60,
+      "trend_7d": [
+        196,
+        213,
+        202,
+        219,
+        197,
+        217,
+        188
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 251,
+      "reorder_level": 60,
+      "trend_7d": [
+        248,
+        229,
+        266,
+        249,
+        292,
+        278,
+        251
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 25,
+      "reorder_level": 60,
+      "trend_7d": [
+        27,
+        24,
+        29,
+        29,
+        21,
+        28,
+        25
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 206,
+      "reorder_level": 60,
+      "trend_7d": [
+        223,
+        184,
+        214,
+        180,
+        212,
+        175,
+        206
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 369,
+      "reorder_level": 60,
+      "trend_7d": [
+        421,
+        383,
+        423,
+        366,
+        401,
+        371,
+        369
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 198,
+      "reorder_level": 80,
+      "trend_7d": [
+        223,
+        193,
+        185,
+        188,
+        228,
+        221,
+        198
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 423,
+      "reorder_level": 60,
+      "trend_7d": [
+        411,
+        373,
+        455,
+        390,
+        491,
+        426,
+        423
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 124,
+      "reorder_level": 60,
+      "trend_7d": [
+        144,
+        114,
+        141,
+        137,
+        120,
+        114,
+        124
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 434,
+      "reorder_level": 60,
+      "trend_7d": [
+        498,
+        497,
+        410,
+        436,
+        391,
+        461,
+        434
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 218,
+      "reorder_level": 60,
+      "trend_7d": [
+        192,
+        196,
+        238,
+        210,
+        198,
+        215,
+        218
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 189,
+      "reorder_level": 60,
+      "trend_7d": [
+        173,
+        194,
+        212,
+        204,
+        184,
+        196,
+        189
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 436,
+      "reorder_level": 60,
+      "trend_7d": [
+        461,
+        493,
+        468,
+        398,
+        481,
+        459,
+        436
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 428,
+      "reorder_level": 60,
+      "trend_7d": [
+        465,
+        423,
+        452,
+        437,
+        398,
+        479,
+        428
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 215,
+      "reorder_level": 60,
+      "trend_7d": [
+        196,
+        215,
+        242,
+        218,
+        186,
+        187,
+        215
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 636,
+      "reorder_level": 80,
+      "trend_7d": [
+        687,
+        653,
+        628,
+        698,
+        733,
+        709,
+        636
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 369,
+      "reorder_level": 60,
+      "trend_7d": [
+        389,
+        417,
+        393,
+        404,
+        323,
+        373,
+        369
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 398,
+      "reorder_level": 60,
+      "trend_7d": [
+        397,
+        393,
+        404,
+        457,
+        387,
+        379,
+        398
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 216,
+      "reorder_level": 80,
+      "trend_7d": [
+        239,
+        218,
+        199,
+        218,
+        240,
+        251,
+        216
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 500,
+      "reorder_level": 80,
+      "trend_7d": [
+        458,
+        478,
+        557,
+        566,
+        551,
+        501,
+        500
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 294,
+      "reorder_level": 80,
+      "trend_7d": [
+        271,
+        256,
+        250,
+        266,
+        326,
+        296,
+        294
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 131,
+      "reorder_level": 60,
+      "trend_7d": [
+        113,
+        136,
+        132,
+        134,
+        154,
+        113,
+        131
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 316,
+      "reorder_level": 80,
+      "trend_7d": [
+        295,
+        331,
+        366,
+        280,
+        342,
+        277,
+        316
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 148,
+      "reorder_level": 60,
+      "trend_7d": [
+        146,
+        139,
+        171,
+        143,
+        131,
+        158,
+        148
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 206,
+      "reorder_level": 60,
+      "trend_7d": [
+        193,
+        207,
+        225,
+        237,
+        199,
+        232,
+        206
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 451,
+      "reorder_level": 60,
+      "trend_7d": [
+        436,
+        413,
+        521,
+        462,
+        483,
+        494,
+        451
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 384,
+      "reorder_level": 60,
+      "trend_7d": [
+        379,
+        359,
+        393,
+        348,
+        411,
+        422,
+        384
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 469,
+      "reorder_level": 60,
+      "trend_7d": [
+        550,
+        490,
+        475,
+        404,
+        415,
+        440,
+        469
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 355,
+      "reorder_level": 60,
+      "trend_7d": [
+        331,
+        330,
+        314,
+        350,
+        304,
+        363,
+        355
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 177,
+      "reorder_level": 60,
+      "trend_7d": [
+        200,
+        166,
+        181,
+        199,
+        165,
+        178,
+        177
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 359,
+      "reorder_level": 60,
+      "trend_7d": [
+        324,
+        321,
+        413,
+        395,
+        385,
+        396,
+        359
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 308,
+      "reorder_level": 60,
+      "trend_7d": [
+        318,
+        333,
+        302,
+        302,
+        307,
+        261,
+        308
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 313,
+      "reorder_level": 60,
+      "trend_7d": [
+        331,
+        359,
+        340,
+        323,
+        341,
+        289,
+        313
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 354,
+      "reorder_level": 60,
+      "trend_7d": [
+        410,
+        346,
+        402,
+        408,
+        314,
+        408,
+        354
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 364,
+      "reorder_level": 60,
+      "trend_7d": [
+        382,
+        381,
+        345,
+        408,
+        338,
+        372,
+        364
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 477,
+      "reorder_level": 60,
+      "trend_7d": [
+        544,
+        501,
+        545,
+        453,
+        474,
+        421,
+        477
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 130,
+      "reorder_level": 60,
+      "trend_7d": [
+        127,
+        121,
+        153,
+        145,
+        134,
+        123,
+        130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 461,
+      "reorder_level": 80,
+      "trend_7d": [
+        421,
+        469,
+        503,
+        411,
+        504,
+        413,
+        461
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 563,
+      "reorder_level": 80,
+      "trend_7d": [
+        525,
+        641,
+        521,
+        610,
+        517,
+        580,
+        563
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 298,
+      "reorder_level": 80,
+      "trend_7d": [
+        266,
+        270,
+        307,
+        268,
+        262,
+        346,
+        298
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-MC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 162,
+      "reorder_level": 80,
+      "trend_7d": [
+        151,
+        159,
+        161,
+        153,
+        157,
+        164,
+        162
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 127,
+      "reorder_level": 30,
+      "trend_7d": [
+        112,
+        143,
+        122,
+        110,
+        111,
+        148,
+        127
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 119,
+      "reorder_level": 40,
+      "trend_7d": [
+        125,
+        125,
+        117,
+        124,
+        117,
+        130,
+        119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 105,
+      "reorder_level": 30,
+      "trend_7d": [
+        94,
+        89,
+        105,
+        117,
+        98,
+        110,
+        105
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 26,
+      "reorder_level": 30,
+      "trend_7d": [
+        25,
+        24,
+        27,
+        24,
+        30,
+        24,
+        26
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 143,
+      "reorder_level": 30,
+      "trend_7d": [
+        162,
+        143,
+        135,
+        155,
+        151,
+        137,
+        143
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 182,
+      "reorder_level": 40,
+      "trend_7d": [
+        192,
+        163,
+        166,
+        212,
+        171,
+        182,
+        182
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 5,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 94,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        93,
+        89,
+        107,
+        90,
+        80,
+        94
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 41,
+      "reorder_level": 30,
+      "trend_7d": [
+        46,
+        41,
+        42,
+        46,
+        35,
+        45,
+        41
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        54,
+        52,
+        51,
+        65,
+        66,
+        57,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        144,
+        130,
+        157,
+        121,
+        127,
+        146,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 99,
+      "reorder_level": 30,
+      "trend_7d": [
+        102,
+        116,
+        92,
+        108,
+        102,
+        84,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 116,
+      "reorder_level": 30,
+      "trend_7d": [
+        122,
+        132,
+        116,
+        127,
+        125,
+        105,
+        116
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 85,
+      "reorder_level": 30,
+      "trend_7d": [
+        81,
+        80,
+        91,
+        99,
+        97,
+        94,
+        85
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 48,
+      "reorder_level": 30,
+      "trend_7d": [
+        42,
+        46,
+        50,
+        51,
+        42,
+        48,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 166,
+      "reorder_level": 40,
+      "trend_7d": [
+        147,
+        153,
+        143,
+        194,
+        161,
+        142,
+        166
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 17,
+      "reorder_level": 30,
+      "trend_7d": [
+        17,
+        17,
+        14,
+        18,
+        17,
+        18,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        59,
+        52,
+        54,
+        48,
+        57,
+        55,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 71,
+      "reorder_level": 30,
+      "trend_7d": [
+        60,
+        67,
+        69,
+        61,
+        62,
+        76,
+        71
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 46,
+      "reorder_level": 30,
+      "trend_7d": [
+        44,
+        41,
+        50,
+        49,
+        40,
+        44,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        88,
+        90,
+        97,
+        84,
+        97,
+        101,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 143,
+      "reorder_level": 30,
+      "trend_7d": [
+        139,
+        138,
+        156,
+        132,
+        141,
+        123,
+        143
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 14,
+      "reorder_level": 30,
+      "trend_7d": [
+        15,
+        14,
+        13,
+        16,
+        12,
+        14,
+        14
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 79,
+      "reorder_level": 40,
+      "trend_7d": [
+        79,
+        71,
+        92,
+        82,
+        82,
+        78,
+        79
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-026",
       "qty_packs": 7,
       "reorder_level": 30,
       "trend_7d": [
@@ -17428,306 +22808,2482 @@
         7,
         6,
         6,
-        7,
+        5,
         7
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 60,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 89,
       "reorder_level": 30,
       "trend_7d": [
-        63,
-        62,
-        60,
-        61,
-        69,
-        53,
-        60
+        99,
+        79,
+        100,
+        95,
+        77,
+        89,
+        89
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 24,
-      "reorder_level": 30,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 20,
+      "reorder_level": 40,
       "trend_7d": [
-        27,
-        27,
+        18,
+        18,
+        21,
+        18,
+        17,
+        21,
+        20
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 56,
+      "reorder_level": 40,
+      "trend_7d": [
+        51,
+        64,
+        58,
+        52,
+        51,
+        53,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 24,
+      "reorder_level": 40,
+      "trend_7d": [
+        22,
+        25,
         24,
         21,
         22,
-        27,
+        24,
         24
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 11,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 0,
       "reorder_level": 30,
       "trend_7d": [
-        12,
-        9,
-        12,
-        11,
-        9,
-        11,
-        11
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 78,
+      "reorder_level": 40,
+      "trend_7d": [
+        88,
+        68,
+        79,
+        85,
+        79,
+        68,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        90,
+        87,
+        105,
+        106,
+        90,
+        86,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 133,
+      "reorder_level": 30,
+      "trend_7d": [
+        131,
+        141,
+        127,
+        153,
+        115,
+        145,
+        133
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 106,
+      "reorder_level": 30,
+      "trend_7d": [
+        122,
+        105,
+        109,
+        97,
+        91,
+        102,
+        106
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 60,
+      "reorder_level": 30,
+      "trend_7d": [
+        56,
+        55,
+        62,
+        57,
+        64,
+        51,
+        60
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 99,
+      "reorder_level": 30,
+      "trend_7d": [
+        86,
+        106,
+        103,
+        99,
+        97,
+        93,
+        99
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 23,
+      "reorder_level": 30,
+      "trend_7d": [
+        25,
+        24,
+        25,
+        25,
+        24,
+        21,
+        23
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 85,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 139,
       "reorder_level": 30,
       "trend_7d": [
-        75,
-        80,
-        90,
-        81,
-        87,
-        88,
-        85
+        147,
+        160,
+        121,
+        136,
+        162,
+        146,
+        139
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-013",
-      "qty_packs": 68,
-      "reorder_level": 30,
-      "trend_7d": [
-        71,
-        64,
-        65,
-        68,
-        76,
-        79,
-        68
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-014",
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-041",
       "qty_packs": 71,
       "reorder_level": 30,
       "trend_7d": [
-        66,
-        66,
-        61,
-        64,
+        68,
+        62,
+        62,
+        83,
         69,
-        63,
+        78,
         71
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-015",
-      "qty_packs": 41,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 26,
       "reorder_level": 30,
       "trend_7d": [
-        41,
-        44,
-        46,
-        41,
-        39,
-        45,
-        41
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-016",
-      "qty_packs": 12,
-      "reorder_level": 40,
-      "trend_7d": [
-        11,
-        11,
-        13,
-        13,
-        12,
-        12,
-        12
+        27,
+        23,
+        27,
+        27,
+        29,
+        22,
+        26
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-017",
-      "qty_packs": 81,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 108,
       "reorder_level": 30,
       "trend_7d": [
-        93,
-        74,
-        93,
-        89,
-        90,
-        82,
-        81
+        103,
+        115,
+        124,
+        113,
+        94,
+        112,
+        108
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-018",
-      "qty_packs": 76,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 124,
       "reorder_level": 30,
       "trend_7d": [
-        65,
-        82,
-        65,
-        69,
-        89,
-        85,
-        76
+        136,
+        129,
+        129,
+        122,
+        132,
+        122,
+        124
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 72,
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 124,
       "reorder_level": 30,
       "trend_7d": [
+        144,
+        133,
+        141,
+        131,
+        130,
+        127,
+        124
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 56,
+      "reorder_level": 30,
+      "trend_7d": [
+        60,
+        64,
+        52,
+        65,
+        65,
         63,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 111,
+      "reorder_level": 40,
+      "trend_7d": [
+        94,
+        120,
+        109,
+        96,
+        123,
+        106,
+        111
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 133,
+      "reorder_level": 40,
+      "trend_7d": [
+        137,
+        117,
+        141,
+        124,
+        134,
+        156,
+        133
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 155,
+      "reorder_level": 40,
+      "trend_7d": [
+        139,
+        170,
+        146,
+        170,
+        171,
+        143,
+        155
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-001",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-002",
+      "qty_packs": 90,
+      "reorder_level": 40,
+      "trend_7d": [
+        96,
+        105,
+        104,
+        77,
+        83,
+        78,
+        90
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-003",
+      "qty_packs": 144,
+      "reorder_level": 30,
+      "trend_7d": [
+        164,
+        135,
+        156,
+        145,
+        166,
+        138,
+        144
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-004",
+      "qty_packs": 111,
+      "reorder_level": 30,
+      "trend_7d": [
+        99,
+        112,
+        123,
+        112,
+        126,
+        112,
+        111
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-005",
+      "qty_packs": 118,
+      "reorder_level": 30,
+      "trend_7d": [
+        106,
+        116,
+        132,
+        104,
+        121,
+        102,
+        118
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-006",
+      "qty_packs": 182,
+      "reorder_level": 40,
+      "trend_7d": [
+        198,
+        176,
+        167,
+        159,
+        203,
+        180,
+        182
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-007",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-008",
+      "qty_packs": 131,
+      "reorder_level": 30,
+      "trend_7d": [
+        128,
+        127,
+        148,
+        130,
+        148,
+        126,
+        131
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-009",
+      "qty_packs": 104,
+      "reorder_level": 30,
+      "trend_7d": [
+        100,
+        110,
+        98,
+        88,
+        119,
+        108,
+        104
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-010",
+      "qty_packs": 40,
+      "reorder_level": 30,
+      "trend_7d": [
+        41,
+        36,
+        40,
+        37,
+        41,
+        43,
+        40
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-011",
+      "qty_packs": 16,
+      "reorder_level": 30,
+      "trend_7d": [
+        14,
+        18,
+        14,
+        16,
+        17,
+        16,
+        16
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-012",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-013",
+      "qty_packs": 52,
+      "reorder_level": 30,
+      "trend_7d": [
+        46,
+        55,
+        54,
+        60,
+        55,
+        56,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-014",
+      "qty_packs": 145,
+      "reorder_level": 30,
+      "trend_7d": [
+        170,
+        148,
+        143,
+        165,
+        157,
+        137,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-015",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-016",
+      "qty_packs": 23,
+      "reorder_level": 40,
+      "trend_7d": [
+        19,
+        23,
+        19,
+        24,
+        22,
+        22,
+        23
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-017",
+      "qty_packs": 126,
+      "reorder_level": 30,
+      "trend_7d": [
+        134,
+        133,
+        124,
+        112,
+        111,
+        131,
+        126
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-018",
+      "qty_packs": 74,
+      "reorder_level": 30,
+      "trend_7d": [
         76,
-        82,
         74,
-        75,
-        66,
-        72
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 44,
-      "reorder_level": 30,
-      "trend_7d": [
-        50,
-        39,
-        45,
-        39,
-        45,
-        50,
-        44
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 85,
-      "reorder_level": 30,
-      "trend_7d": [
-        73,
-        73,
-        89,
-        90,
-        92,
-        76,
-        85
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 72,
-      "reorder_level": 30,
-      "trend_7d": [
-        84,
-        84,
-        81,
+        65,
         70,
-        68,
-        80,
-        72
+        76,
+        85,
+        74
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 96,
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-019",
+      "qty_packs": 110,
+      "reorder_level": 30,
+      "trend_7d": [
+        112,
+        109,
+        104,
+        94,
+        105,
+        101,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-020",
+      "qty_packs": 117,
+      "reorder_level": 30,
+      "trend_7d": [
+        130,
+        137,
+        102,
+        121,
+        109,
+        103,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-021",
+      "qty_packs": 92,
       "reorder_level": 30,
       "trend_7d": [
         96,
-        84,
-        82,
-        98,
-        108,
         94,
-        96
+        88,
+        108,
+        81,
+        107,
+        92
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-022",
+      "qty_packs": 128,
+      "reorder_level": 30,
+      "trend_7d": [
+        120,
+        136,
+        146,
+        118,
+        140,
+        130,
+        128
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-023",
+      "qty_packs": 83,
+      "reorder_level": 30,
+      "trend_7d": [
+        73,
+        83,
+        74,
+        87,
+        96,
+        72,
+        83
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
       "edl_code": "EDL-024",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        64,
+        66,
+        67,
+        69,
+        77,
+        78,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-025",
+      "qty_packs": 146,
+      "reorder_level": 40,
+      "trend_7d": [
+        160,
+        128,
+        161,
+        156,
+        170,
+        132,
+        146
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-026",
+      "qty_packs": 106,
+      "reorder_level": 30,
+      "trend_7d": [
+        90,
+        114,
+        123,
+        124,
+        108,
+        118,
+        106
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-027",
+      "qty_packs": 115,
+      "reorder_level": 30,
+      "trend_7d": [
+        100,
+        120,
+        105,
+        108,
+        130,
+        105,
+        115
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-028",
+      "qty_packs": 189,
+      "reorder_level": 40,
+      "trend_7d": [
+        177,
+        218,
+        192,
+        186,
+        193,
+        185,
+        189
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-029",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        86,
+        95,
+        85,
+        83,
+        89,
+        84,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-030",
+      "qty_packs": 20,
+      "reorder_level": 40,
+      "trend_7d": [
+        21,
+        22,
+        21,
+        23,
+        17,
+        20,
+        20
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-031",
       "qty_packs": 55,
       "reorder_level": 30,
       "trend_7d": [
-        59,
+        49,
         47,
-        50,
+        57,
         52,
-        52,
+        60,
         58,
         55
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-025",
-      "qty_packs": 130,
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-032",
+      "qty_packs": 148,
       "reorder_level": 40,
       "trend_7d": [
-        119,
-        119,
-        142,
-        126,
-        145,
-        127,
-        130
+        133,
+        137,
+        143,
+        165,
+        138,
+        157,
+        148
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-026",
-      "qty_packs": 127,
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-033",
+      "qty_packs": 145,
       "reorder_level": 30,
       "trend_7d": [
-        125,
-        138,
-        149,
-        149,
-        109,
-        114,
-        127
+        146,
+        170,
+        159,
+        131,
+        163,
+        157,
+        145
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-027",
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-034",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        156,
+        124,
+        122,
+        145,
+        143,
+        126,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-035",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        110,
+        115,
+        108,
+        112,
+        112,
+        94,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-036",
+      "qty_packs": 104,
+      "reorder_level": 30,
+      "trend_7d": [
+        115,
+        119,
+        115,
+        119,
+        114,
+        118,
+        104
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-037",
+      "qty_packs": 62,
+      "reorder_level": 30,
+      "trend_7d": [
+        72,
+        66,
+        66,
+        71,
+        63,
+        66,
+        62
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-038",
+      "qty_packs": 100,
+      "reorder_level": 30,
+      "trend_7d": [
+        86,
+        85,
+        103,
+        94,
+        107,
+        101,
+        100
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-039",
+      "qty_packs": 50,
+      "reorder_level": 30,
+      "trend_7d": [
+        47,
+        54,
+        51,
+        49,
+        52,
+        47,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-040",
+      "qty_packs": 131,
+      "reorder_level": 30,
+      "trend_7d": [
+        144,
+        145,
+        143,
+        139,
+        120,
+        142,
+        131
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-041",
       "qty_packs": 0,
       "reorder_level": 30,
       "trend_7d": [
+        4,
         5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-042",
+      "qty_packs": 113,
+      "reorder_level": 30,
+      "trend_7d": [
+        117,
+        97,
+        124,
+        104,
+        106,
+        126,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-043",
+      "qty_packs": 103,
+      "reorder_level": 30,
+      "trend_7d": [
+        88,
+        119,
+        117,
+        94,
+        90,
+        95,
+        103
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-044",
+      "qty_packs": 141,
+      "reorder_level": 30,
+      "trend_7d": [
+        154,
+        120,
+        121,
+        128,
+        139,
+        130,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-045",
+      "qty_packs": 52,
+      "reorder_level": 30,
+      "trend_7d": [
+        56,
+        46,
+        49,
+        50,
+        52,
+        57,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-046",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-047",
+      "qty_packs": 73,
+      "reorder_level": 40,
+      "trend_7d": [
+        64,
+        79,
+        65,
+        65,
+        84,
+        79,
+        73
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-048",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        76,
+        71,
+        93,
+        96,
+        71,
+        78,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-049",
+      "qty_packs": 141,
+      "reorder_level": 40,
+      "trend_7d": [
+        140,
+        136,
+        148,
+        149,
+        156,
+        144,
+        141
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "RJN-CHC-02",
+      "edl_code": "EDL-050",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 45,
+      "reorder_level": 100,
+      "trend_7d": [
+        38,
+        50,
+        50,
+        42,
+        44,
+        49,
+        45
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 1135,
+      "reorder_level": 150,
+      "trend_7d": [
+        1202,
+        1245,
+        1048,
+        1058,
+        1013,
+        965,
+        1135
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 562,
+      "reorder_level": 100,
+      "trend_7d": [
+        617,
+        565,
+        573,
+        627,
+        568,
+        588,
+        562
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 672,
+      "reorder_level": 100,
+      "trend_7d": [
+        621,
+        620,
+        621,
+        764,
+        639,
+        651,
+        672
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 694,
+      "reorder_level": 150,
+      "trend_7d": [
+        602,
+        704,
+        816,
+        650,
+        594,
+        813,
+        694
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 1027,
+      "reorder_level": 100,
+      "trend_7d": [
+        991,
+        1146,
+        953,
+        992,
+        1139,
+        1031,
+        1027
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 719,
+      "reorder_level": 100,
+      "trend_7d": [
+        656,
+        676,
+        680,
+        631,
+        697,
+        727,
+        719
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 491,
+      "reorder_level": 100,
+      "trend_7d": [
+        562,
+        519,
+        447,
+        537,
+        435,
+        439,
+        491
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 944,
+      "reorder_level": 100,
+      "trend_7d": [
+        1026,
+        1010,
+        840,
+        887,
+        1058,
+        997,
+        944
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 470,
+      "reorder_level": 100,
+      "trend_7d": [
+        421,
+        534,
+        447,
+        438,
+        535,
+        444,
+        470
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 719,
+      "reorder_level": 100,
+      "trend_7d": [
+        741,
+        733,
+        743,
+        751,
+        764,
+        740,
+        719
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 1130,
+      "reorder_level": 100,
+      "trend_7d": [
+        964,
+        1140,
+        1000,
+        1293,
+        1180,
+        1045,
+        1130
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 979,
+      "reorder_level": 100,
+      "trend_7d": [
+        905,
+        1088,
+        931,
+        849,
+        851,
+        1055,
+        979
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 339,
+      "reorder_level": 100,
+      "trend_7d": [
+        361,
+        323,
+        386,
+        369,
+        292,
+        394,
+        339
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 602,
+      "reorder_level": 150,
+      "trend_7d": [
+        612,
+        511,
+        579,
+        601,
+        705,
+        652,
+        602
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 874,
+      "reorder_level": 100,
+      "trend_7d": [
+        960,
+        820,
+        826,
+        921,
+        890,
+        779,
+        874
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 1122,
+      "reorder_level": 100,
+      "trend_7d": [
+        1077,
+        1167,
+        972,
+        973,
+        1212,
+        1093,
+        1122
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 861,
+      "reorder_level": 100,
+      "trend_7d": [
+        934,
+        837,
+        798,
+        822,
+        930,
+        908,
+        861
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 611,
+      "reorder_level": 100,
+      "trend_7d": [
+        611,
+        536,
+        690,
+        650,
+        704,
+        631,
+        611
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 363,
+      "reorder_level": 100,
+      "trend_7d": [
+        424,
+        386,
+        409,
+        384,
+        385,
+        360,
+        363
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 466,
+      "reorder_level": 100,
+      "trend_7d": [
+        451,
+        439,
+        454,
+        418,
+        417,
+        485,
+        466
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 373,
+      "reorder_level": 100,
+      "trend_7d": [
+        344,
+        319,
+        436,
+        347,
+        372,
+        324,
+        373
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 938,
+      "reorder_level": 100,
+      "trend_7d": [
+        975,
+        945,
+        949,
+        1097,
+        900,
+        929,
+        938
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 1298,
+      "reorder_level": 150,
+      "trend_7d": [
+        1530,
+        1530,
+        1110,
+        1166,
+        1212,
+        1488,
+        1298
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 1056,
+      "reorder_level": 100,
+      "trend_7d": [
+        1092,
+        1025,
+        1126,
+        915,
+        934,
+        968,
+        1056
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 338,
+      "reorder_level": 100,
+      "trend_7d": [
+        336,
+        368,
+        303,
+        366,
+        335,
+        295,
+        338
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 806,
+      "reorder_level": 150,
+      "trend_7d": [
+        819,
+        763,
+        690,
+        685,
+        769,
+        934,
+        806
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 1451,
+      "reorder_level": 150,
+      "trend_7d": [
+        1532,
+        1619,
+        1506,
+        1465,
+        1400,
+        1470,
+        1451
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 90,
+      "reorder_level": 150,
+      "trend_7d": [
+        106,
+        85,
+        98,
+        89,
+        84,
+        104,
+        90
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 1142,
+      "reorder_level": 100,
+      "trend_7d": [
+        1045,
+        1227,
+        1109,
+        1079,
+        1212,
+        1210,
+        1142
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 134,
+      "reorder_level": 150,
+      "trend_7d": [
+        123,
+        151,
+        156,
+        114,
+        120,
+        132,
+        134
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 89,
+      "reorder_level": 100,
+      "trend_7d": [
+        83,
+        81,
+        97,
+        102,
+        95,
+        95,
+        89
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 602,
+      "reorder_level": 100,
+      "trend_7d": [
+        561,
+        593,
+        698,
+        687,
+        598,
+        583,
+        602
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 976,
+      "reorder_level": 100,
+      "trend_7d": [
+        844,
+        1088,
+        850,
+        891,
+        1143,
+        953,
+        976
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 1160,
+      "reorder_level": 100,
+      "trend_7d": [
+        1137,
+        1214,
+        1211,
+        1103,
+        1239,
+        1098,
+        1160
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 954,
+      "reorder_level": 100,
+      "trend_7d": [
+        856,
+        860,
+        921,
+        969,
+        975,
+        945,
+        954
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 472,
+      "reorder_level": 100,
+      "trend_7d": [
+        522,
+        539,
+        404,
+        552,
+        482,
+        540,
+        472
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 1003,
+      "reorder_level": 100,
+      "trend_7d": [
+        1032,
+        882,
+        867,
+        866,
+        1067,
+        893,
+        1003
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 683,
+      "reorder_level": 100,
+      "trend_7d": [
+        593,
+        638,
+        770,
+        630,
+        764,
+        791,
+        683
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 100,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 568,
+      "reorder_level": 100,
+      "trend_7d": [
+        510,
+        531,
+        552,
+        552,
+        559,
+        622,
+        568
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 63,
+      "reorder_level": 100,
+      "trend_7d": [
+        71,
+        59,
+        62,
+        60,
+        69,
+        69,
+        63
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 876,
+      "reorder_level": 100,
+      "trend_7d": [
+        764,
+        779,
+        807,
+        790,
+        814,
+        1029,
+        876
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 882,
+      "reorder_level": 100,
+      "trend_7d": [
+        759,
+        980,
+        1003,
+        1031,
+        919,
+        760,
+        882
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 64,
+      "reorder_level": 150,
+      "trend_7d": [
+        58,
+        56,
+        69,
+        72,
+        59,
+        64,
+        64
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 35,
+      "reorder_level": 150,
+      "trend_7d": [
+        39,
+        39,
+        32,
+        34,
+        35,
+        36,
+        35
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 1259,
+      "reorder_level": 150,
+      "trend_7d": [
+        1314,
+        1337,
+        1211,
+        1282,
+        1238,
+        1219,
+        1259
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 1018,
+      "reorder_level": 150,
+      "trend_7d": [
+        1131,
+        940,
+        1184,
+        1165,
+        874,
+        1061,
+        1018
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 255,
+      "reorder_level": 60,
+      "trend_7d": [
+        275,
+        259,
+        280,
+        280,
+        255,
+        255,
+        255
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 429,
+      "reorder_level": 80,
+      "trend_7d": [
+        411,
+        420,
+        456,
+        490,
+        395,
+        369,
+        429
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 259,
+      "reorder_level": 60,
+      "trend_7d": [
+        244,
+        281,
+        295,
+        280,
+        287,
+        281,
+        259
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 347,
+      "reorder_level": 60,
+      "trend_7d": [
+        406,
+        395,
+        300,
+        355,
+        308,
+        304,
+        347
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 145,
+      "reorder_level": 60,
+      "trend_7d": [
+        158,
+        168,
+        130,
+        134,
+        137,
+        127,
+        145
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 54,
+      "reorder_level": 80,
+      "trend_7d": [
+        59,
+        46,
+        52,
+        57,
+        61,
+        56,
+        54
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 247,
+      "reorder_level": 60,
+      "trend_7d": [
+        211,
+        254,
+        254,
+        267,
+        282,
+        247,
+        247
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 341,
+      "reorder_level": 60,
+      "trend_7d": [
+        378,
+        327,
+        380,
+        385,
+        358,
+        399,
+        341
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 416,
+      "reorder_level": 60,
+      "trend_7d": [
+        355,
+        401,
+        400,
+        455,
+        477,
+        381,
+        416
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 159,
+      "reorder_level": 60,
+      "trend_7d": [
+        185,
+        164,
+        149,
+        138,
+        170,
+        158,
+        159
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 474,
+      "reorder_level": 60,
+      "trend_7d": [
+        466,
+        442,
+        534,
+        510,
+        406,
+        522,
+        474
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 441,
+      "reorder_level": 60,
+      "trend_7d": [
+        410,
+        486,
+        472,
+        455,
+        462,
+        501,
+        441
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 197,
+      "reorder_level": 60,
+      "trend_7d": [
+        171,
+        207,
+        169,
+        198,
+        203,
+        187,
+        197
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 0,
+      "reorder_level": 60,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 168,
+      "reorder_level": 60,
+      "trend_7d": [
+        152,
+        162,
+        191,
+        164,
+        170,
+        148,
+        168
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 505,
+      "reorder_level": 80,
+      "trend_7d": [
+        446,
+        499,
+        461,
+        581,
+        486,
+        517,
+        505
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 474,
+      "reorder_level": 60,
+      "trend_7d": [
+        411,
+        461,
+        458,
+        443,
+        529,
+        416,
+        474
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 339,
+      "reorder_level": 60,
+      "trend_7d": [
+        332,
+        356,
+        297,
+        318,
+        349,
+        339,
+        339
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 15,
+      "reorder_level": 60,
+      "trend_7d": [
+        15,
+        12,
+        14,
+        16,
+        16,
+        14,
+        15
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 260,
+      "reorder_level": 60,
+      "trend_7d": [
+        265,
+        297,
+        235,
+        304,
+        242,
+        235,
+        260
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 446,
+      "reorder_level": 60,
+      "trend_7d": [
+        525,
+        461,
+        496,
+        523,
+        433,
+        468,
+        446
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 153,
+      "reorder_level": 60,
+      "trend_7d": [
+        152,
+        162,
+        166,
+        177,
+        153,
+        167,
+        153
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 180,
+      "reorder_level": 60,
+      "trend_7d": [
+        162,
+        199,
+        153,
+        203,
+        201,
+        168,
+        180
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 22,
+      "reorder_level": 60,
+      "trend_7d": [
+        19,
+        23,
+        21,
+        21,
+        22,
+        22,
+        22
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 188,
+      "reorder_level": 80,
+      "trend_7d": [
+        202,
+        161,
+        167,
+        189,
+        208,
+        218,
+        188
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 268,
+      "reorder_level": 60,
+      "trend_7d": [
+        298,
+        228,
+        246,
+        278,
+        282,
+        230,
+        268
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 312,
+      "reorder_level": 60,
+      "trend_7d": [
+        326,
+        303,
+        292,
+        350,
+        323,
+        316,
+        312
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 253,
+      "reorder_level": 80,
+      "trend_7d": [
+        259,
+        220,
+        287,
+        235,
+        269,
+        236,
+        253
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 523,
+      "reorder_level": 80,
+      "trend_7d": [
+        569,
+        563,
+        560,
+        518,
+        541,
+        544,
+        523
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 207,
+      "reorder_level": 80,
+      "trend_7d": [
+        235,
+        214,
+        235,
+        230,
+        190,
+        189,
+        207
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 0,
+      "reorder_level": 60,
+      "trend_7d": [
+        4,
         4,
         5,
         4,
@@ -17738,319 +25294,687 @@
       "status": "OUT_OF_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-028",
-      "qty_packs": 154,
-      "reorder_level": 40,
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 0,
+      "reorder_level": 80,
       "trend_7d": [
-        176,
-        155,
-        175,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 243,
+      "reorder_level": 60,
+      "trend_7d": [
+        227,
+        285,
+        270,
+        233,
+        233,
+        212,
+        243
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 159,
+      "reorder_level": 60,
+      "trend_7d": [
         136,
-        161,
-        147,
-        154
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-029",
-      "qty_packs": 148,
-      "reorder_level": 40,
-      "trend_7d": [
-        152,
-        172,
-        143,
-        153,
-        142,
-        137,
-        148
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 162,
-      "reorder_level": 40,
-      "trend_7d": [
-        170,
-        145,
-        184,
-        170,
+        182,
         140,
-        176,
-        162
+        177,
+        170,
+        169,
+        159
       ],
       "status": "IN_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 21,
-      "reorder_level": 30,
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 250,
+      "reorder_level": 60,
       "trend_7d": [
-        23,
-        21,
-        19,
-        23,
-        19,
-        23,
-        21
+        284,
+        215,
+        240,
+        263,
+        226,
+        266,
+        250
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 229,
+      "reorder_level": 60,
+      "trend_7d": [
+        260,
+        214,
+        212,
+        238,
+        246,
+        237,
+        229
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 134,
+      "reorder_level": 60,
+      "trend_7d": [
+        143,
+        115,
+        153,
+        146,
+        130,
+        123,
+        134
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 252,
+      "reorder_level": 60,
+      "trend_7d": [
+        251,
+        219,
+        218,
+        214,
+        250,
+        286,
+        252
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 359,
+      "reorder_level": 60,
+      "trend_7d": [
+        401,
+        416,
+        351,
+        419,
+        353,
+        379,
+        359
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 442,
+      "reorder_level": 60,
+      "trend_7d": [
+        431,
+        463,
+        422,
+        408,
+        411,
+        440,
+        442
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 258,
+      "reorder_level": 60,
+      "trend_7d": [
+        225,
+        286,
+        256,
+        225,
+        299,
+        299,
+        258
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 172,
+      "reorder_level": 60,
+      "trend_7d": [
+        180,
+        188,
+        148,
+        168,
+        199,
+        179,
+        172
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 231,
+      "reorder_level": 60,
+      "trend_7d": [
+        217,
+        203,
+        211,
+        241,
+        203,
+        231,
+        231
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 414,
+      "reorder_level": 60,
+      "trend_7d": [
+        354,
+        373,
+        406,
+        416,
+        367,
+        467,
+        414
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 329,
+      "reorder_level": 60,
+      "trend_7d": [
+        385,
+        313,
+        320,
+        381,
+        344,
+        324,
+        329
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 306,
+      "reorder_level": 60,
+      "trend_7d": [
+        334,
+        331,
+        351,
+        295,
+        274,
+        267,
+        306
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 38,
+      "reorder_level": 80,
+      "trend_7d": [
+        32,
+        44,
+        33,
+        38,
+        36,
+        40,
+        38
       ],
       "status": "LOW_STOCK"
     },
     {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 160,
-      "reorder_level": 40,
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 569,
+      "reorder_level": 80,
       "trend_7d": [
-        168,
-        172,
-        176,
-        187,
-        174,
-        138,
-        160
+        529,
+        538,
+        512,
+        538,
+        508,
+        541,
+        569
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 230,
+      "reorder_level": 80,
+      "trend_7d": [
+        246,
+        238,
+        218,
+        211,
+        237,
+        210,
+        230
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-MC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 632,
+      "reorder_level": 80,
+      "trend_7d": [
+        592,
+        624,
+        539,
+        735,
+        587,
+        634,
+        632
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 74,
-      "reorder_level": 30,
-      "trend_7d": [
-        68,
-        67,
-        83,
-        74,
-        68,
-        74,
-        74
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 48,
-      "reorder_level": 30,
-      "trend_7d": [
-        54,
-        50,
-        47,
-        45,
-        50,
-        45,
-        48
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 84,
-      "reorder_level": 30,
-      "trend_7d": [
-        86,
-        73,
-        79,
-        89,
-        86,
-        86,
-        84
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 41,
-      "reorder_level": 30,
-      "trend_7d": [
-        37,
-        47,
-        48,
-        43,
-        45,
-        39,
-        41
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 127,
-      "reorder_level": 30,
-      "trend_7d": [
-        148,
-        146,
-        112,
-        146,
-        149,
-        128,
-        127
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 57,
-      "reorder_level": 30,
-      "trend_7d": [
-        56,
-        62,
-        56,
-        53,
-        57,
-        57,
-        57
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-039",
+      "edl_code": "EDL-001",
       "qty_packs": 100,
       "reorder_level": 30,
       "trend_7d": [
-        86,
-        115,
-        88,
-        87,
-        116,
-        109,
+        95,
+        117,
+        114,
+        106,
+        85,
+        104,
         100
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 115,
-      "reorder_level": 30,
+      "edl_code": "EDL-002",
+      "qty_packs": 111,
+      "reorder_level": 40,
       "trend_7d": [
-        107,
-        101,
         98,
+        124,
+        116,
+        126,
         111,
-        125,
-        132,
-        115
+        95,
+        111
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 72,
+      "edl_code": "EDL-003",
+      "qty_packs": 8,
       "reorder_level": 30,
       "trend_7d": [
-        81,
-        76,
-        84,
-        80,
-        73,
-        63,
-        72
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 6,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        5,
-        6,
-        5,
-        6,
-        5,
-        6
+        8,
+        9,
+        7,
+        8,
+        7,
+        9,
+        8
       ],
       "status": "LOW_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 103,
+      "edl_code": "EDL-004",
+      "qty_packs": 140,
       "reorder_level": 30,
       "trend_7d": [
-        110,
-        93,
-        108,
+        124,
+        157,
+        140,
+        156,
+        163,
+        130,
+        140
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 135,
+      "reorder_level": 30,
+      "trend_7d": [
+        155,
+        147,
+        122,
+        139,
+        156,
+        133,
+        135
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 54,
+      "reorder_level": 40,
+      "trend_7d": [
+        51,
+        56,
+        57,
+        47,
+        60,
+        51,
+        54
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 67,
+      "reorder_level": 30,
+      "trend_7d": [
+        57,
+        64,
+        72,
+        74,
+        61,
+        74,
+        67
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 65,
+      "reorder_level": 30,
+      "trend_7d": [
+        68,
+        60,
+        72,
+        56,
+        56,
+        75,
+        65
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 104,
+      "reorder_level": 30,
+      "trend_7d": [
+        91,
+        90,
+        117,
+        97,
         88,
+        112,
+        104
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 20,
+      "reorder_level": 30,
+      "trend_7d": [
+        22,
+        20,
+        20,
+        18,
+        22,
+        22,
+        20
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 112,
+      "reorder_level": 30,
+      "trend_7d": [
         106,
-        120,
-        103
+        101,
+        128,
+        95,
+        130,
+        109,
+        112
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 109,
-      "reorder_level": 30,
-      "trend_7d": [
-        98,
-        116,
-        123,
-        126,
-        126,
-        100,
-        109
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 0,
-      "reorder_level": 30,
-      "trend_7d": [
-        5,
-        4,
-        4,
-        4,
-        5,
-        5,
-        0
-      ],
-      "status": "OUT_OF_STOCK"
-    },
-    {
-      "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-046",
+      "edl_code": "EDL-012",
       "qty_packs": 139,
       "reorder_level": 30,
       "trend_7d": [
-        140,
-        120,
-        161,
-        156,
-        163,
-        123,
+        141,
+        119,
+        154,
+        155,
+        160,
+        134,
         139
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-047",
-      "qty_packs": 0,
+      "edl_code": "EDL-013",
+      "qty_packs": 45,
+      "reorder_level": 30,
+      "trend_7d": [
+        39,
+        47,
+        52,
+        42,
+        43,
+        47,
+        45
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 53,
+      "reorder_level": 30,
+      "trend_7d": [
+        57,
+        53,
+        59,
+        51,
+        57,
+        53,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 55,
+      "reorder_level": 30,
+      "trend_7d": [
+        60,
+        48,
+        63,
+        63,
+        53,
+        51,
+        55
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 75,
       "reorder_level": 40,
+      "trend_7d": [
+        77,
+        69,
+        86,
+        76,
+        80,
+        75,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 78,
+      "reorder_level": 30,
+      "trend_7d": [
+        69,
+        66,
+        91,
+        90,
+        80,
+        68,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 140,
+      "reorder_level": 30,
+      "trend_7d": [
+        146,
+        149,
+        139,
+        138,
+        156,
+        161,
+        140
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 95,
+      "reorder_level": 30,
+      "trend_7d": [
+        85,
+        97,
+        95,
+        85,
+        91,
+        88,
+        95
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 52,
+      "reorder_level": 30,
+      "trend_7d": [
+        57,
+        46,
+        53,
+        60,
+        56,
+        59,
+        52
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 119,
+      "reorder_level": 30,
+      "trend_7d": [
+        115,
+        121,
+        121,
+        105,
+        101,
+        127,
+        119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        83,
+        85,
+        106,
+        81,
+        89,
+        105,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 81,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        74,
+        89,
+        71,
+        78,
+        93,
+        81
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 0,
+      "reorder_level": 30,
       "trend_7d": [
         5,
         4,
-        4,
-        4,
+        5,
+        5,
         4,
         5,
         0
@@ -18059,1390 +25983,1774 @@
     },
     {
       "facility_id": "SRG-CHC-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 103,
+      "edl_code": "EDL-025",
+      "qty_packs": 108,
       "reorder_level": 40,
       "trend_7d": [
-        107,
-        109,
-        87,
+        94,
         120,
+        124,
         107,
+        118,
+        111,
+        108
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 111,
+      "reorder_level": 30,
+      "trend_7d": [
+        124,
+        119,
+        101,
+        124,
+        122,
+        129,
+        111
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 83,
+      "reorder_level": 30,
+      "trend_7d": [
+        89,
+        87,
+        80,
+        76,
+        85,
+        83,
+        83
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 155,
+      "reorder_level": 40,
+      "trend_7d": [
+        156,
+        169,
+        162,
+        173,
+        159,
+        139,
+        155
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 153,
+      "reorder_level": 40,
+      "trend_7d": [
+        131,
+        173,
+        137,
+        164,
+        178,
+        172,
+        153
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 131,
+      "reorder_level": 40,
+      "trend_7d": [
+        135,
+        140,
+        117,
+        152,
+        117,
+        138,
+        131
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 66,
+      "reorder_level": 30,
+      "trend_7d": [
+        76,
+        73,
+        60,
+        61,
+        62,
+        58,
+        66
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 183,
+      "reorder_level": 40,
+      "trend_7d": [
+        201,
+        213,
+        167,
+        215,
+        169,
+        185,
+        183
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 91,
+      "reorder_level": 30,
+      "trend_7d": [
+        79,
+        85,
+        92,
+        90,
+        87,
+        83,
+        91
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 150,
+      "reorder_level": 30,
+      "trend_7d": [
+        146,
+        140,
+        140,
+        144,
+        166,
+        155,
+        150
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 97,
+      "reorder_level": 30,
+      "trend_7d": [
+        102,
+        92,
+        96,
+        85,
+        108,
+        86,
+        97
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 50,
+      "reorder_level": 30,
+      "trend_7d": [
+        44,
+        56,
+        56,
+        55,
+        42,
+        52,
+        50
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 64,
+      "reorder_level": 30,
+      "trend_7d": [
+        68,
+        62,
+        59,
+        59,
+        60,
+        73,
+        64
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 136,
+      "reorder_level": 30,
+      "trend_7d": [
+        153,
+        151,
+        153,
+        143,
+        125,
+        144,
+        136
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 128,
+      "reorder_level": 30,
+      "trend_7d": [
+        138,
+        135,
+        142,
+        114,
+        124,
+        136,
+        128
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 92,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        93,
+        92,
+        96,
+        103,
+        87,
+        92
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        68,
+        76,
+        81,
+        85,
+        83,
+        86,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 127,
+      "reorder_level": 30,
+      "trend_7d": [
+        137,
+        112,
+        108,
+        137,
+        132,
         109,
-        103
+        127
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 80,
+      "reorder_level": 40,
+      "trend_7d": [
+        92,
+        84,
+        90,
+        80,
+        91,
+        70,
+        80
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "SRG-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 129,
+      "reorder_level": 40,
+      "trend_7d": [
+        132,
+        148,
+        121,
+        110,
+        122,
+        138,
+        129
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
       "edl_code": "EDL-049",
-      "qty_packs": 152,
+      "qty_packs": 177,
       "reorder_level": 40,
       "trend_7d": [
-        137,
-        137,
-        143,
-        150,
-        137,
-        169,
-        152
+        199,
+        189,
+        204,
+        183,
+        194,
+        156,
+        177
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "SRG-CHC-01",
       "edl_code": "EDL-050",
-      "qty_packs": 97,
+      "qty_packs": 164,
       "reorder_level": 40,
       "trend_7d": [
-        93,
-        112,
-        93,
-        92,
-        102,
-        87,
-        97
+        147,
+        142,
+        189,
+        153,
+        140,
+        153,
+        164
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-001",
-      "qty_packs": 514,
+      "qty_packs": 988,
       "reorder_level": 100,
       "trend_7d": [
-        449,
-        597,
-        569,
-        556,
-        553,
-        591,
-        514
+        962,
+        946,
+        855,
+        1083,
+        877,
+        1012,
+        988
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-002",
-      "qty_packs": 641,
+      "qty_packs": 1599,
       "reorder_level": 150,
       "trend_7d": [
-        566,
-        730,
-        741,
-        595,
-        693,
-        659,
-        641
+        1452,
+        1461,
+        1394,
+        1415,
+        1879,
+        1652,
+        1599
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-003",
-      "qty_packs": 506,
+      "qty_packs": 582,
       "reorder_level": 100,
       "trend_7d": [
-        533,
-        433,
-        547,
-        461,
-        577,
-        432,
-        506
+        644,
+        565,
+        508,
+        536,
+        556,
+        553,
+        582
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-004",
-      "qty_packs": 963,
+      "qty_packs": 1079,
       "reorder_level": 100,
       "trend_7d": [
-        1079,
-        859,
-        900,
-        937,
-        978,
-        1072,
-        963
+        1260,
+        956,
+        1161,
+        1269,
+        974,
+        1052,
+        1079
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-005",
-      "qty_packs": 914,
+      "qty_packs": 834,
       "reorder_level": 100,
       "trend_7d": [
-        916,
-        868,
-        955,
-        1070,
-        1043,
-        879,
-        914
+        830,
+        780,
+        962,
+        749,
+        885,
+        867,
+        834
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-006",
-      "qty_packs": 940,
+      "qty_packs": 916,
       "reorder_level": 150,
       "trend_7d": [
-        904,
-        1058,
-        1090,
-        826,
-        893,
-        817,
-        940
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-007",
-      "qty_packs": 858,
-      "reorder_level": 100,
-      "trend_7d": [
-        942,
-        734,
-        842,
-        773,
-        915,
-        965,
-        858
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-008",
-      "qty_packs": 29,
-      "reorder_level": 100,
-      "trend_7d": [
-        27,
-        27,
-        30,
-        25,
-        26,
-        26,
-        29
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 959,
-      "reorder_level": 100,
-      "trend_7d": [
-        968,
-        1130,
-        840,
-        994,
-        855,
-        1017,
-        959
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 916,
-      "reorder_level": 100,
-      "trend_7d": [
-        913,
-        935,
-        968,
-        1067,
-        1030,
-        857,
+        835,
+        1042,
+        990,
+        976,
+        791,
+        846,
         916
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-011",
-      "qty_packs": 721,
+      "edl_code": "EDL-007",
+      "qty_packs": 350,
       "reorder_level": 100,
       "trend_7d": [
-        645,
-        773,
-        817,
-        830,
-        787,
-        821,
-        721
+        313,
+        329,
+        362,
+        320,
+        352,
+        402,
+        350
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-012",
-      "qty_packs": 959,
+      "edl_code": "EDL-008",
+      "qty_packs": 949,
       "reorder_level": 100,
       "trend_7d": [
-        926,
-        1103,
-        1124,
-        1024,
-        907,
-        908,
-        959
+        881,
+        950,
+        841,
+        859,
+        858,
+        918,
+        949
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 929,
+      "reorder_level": 100,
+      "trend_7d": [
+        989,
+        1044,
+        934,
+        965,
+        1057,
+        825,
+        929
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 953,
+      "reorder_level": 100,
+      "trend_7d": [
+        844,
+        854,
+        1072,
+        1062,
+        962,
+        873,
+        953
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 51,
+      "reorder_level": 100,
+      "trend_7d": [
+        52,
+        51,
+        47,
+        58,
+        51,
+        45,
+        51
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 864,
+      "reorder_level": 100,
+      "trend_7d": [
+        1004,
+        745,
+        998,
+        906,
+        895,
+        938,
+        864
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-013",
-      "qty_packs": 861,
+      "qty_packs": 311,
       "reorder_level": 100,
       "trend_7d": [
-        794,
-        733,
-        957,
-        948,
-        911,
-        748,
-        861
+        358,
+        321,
+        327,
+        344,
+        317,
+        296,
+        311
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-014",
-      "qty_packs": 1167,
+      "qty_packs": 909,
       "reorder_level": 100,
       "trend_7d": [
-        1266,
-        1177,
-        1156,
-        1334,
-        1335,
-        1233,
-        1167
+        995,
+        944,
+        1008,
+        809,
+        912,
+        1047,
+        909
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-015",
-      "qty_packs": 73,
+      "qty_packs": 557,
       "reorder_level": 100,
       "trend_7d": [
-        74,
-        63,
-        66,
-        72,
-        77,
-        73,
-        73
+        610,
+        619,
+        647,
+        601,
+        564,
+        550,
+        557
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-016",
-      "qty_packs": 534,
+      "qty_packs": 1431,
       "reorder_level": 150,
       "trend_7d": [
-        553,
-        607,
-        508,
-        586,
-        570,
-        463,
-        534
+        1379,
+        1532,
+        1267,
+        1448,
+        1632,
+        1591,
+        1431
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-017",
-      "qty_packs": 576,
+      "qty_packs": 578,
       "reorder_level": 100,
       "trend_7d": [
-        613,
-        521,
-        607,
-        525,
-        542,
-        609,
-        576
+        502,
+        593,
+        524,
+        516,
+        529,
+        523,
+        578
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-018",
-      "qty_packs": 823,
-      "reorder_level": 100,
-      "trend_7d": [
-        834,
-        869,
-        844,
-        919,
-        898,
-        800,
-        823
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-019",
-      "qty_packs": 974,
-      "reorder_level": 100,
-      "trend_7d": [
-        1129,
-        1096,
-        1020,
-        952,
-        1129,
-        852,
-        974
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-020",
-      "qty_packs": 921,
-      "reorder_level": 100,
-      "trend_7d": [
-        1072,
-        944,
-        960,
-        910,
-        788,
-        1038,
-        921
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-021",
-      "qty_packs": 41,
-      "reorder_level": 100,
-      "trend_7d": [
-        35,
-        46,
-        40,
-        43,
-        44,
-        36,
-        41
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-022",
-      "qty_packs": 42,
-      "reorder_level": 100,
-      "trend_7d": [
-        38,
-        39,
-        40,
-        39,
-        42,
-        44,
-        42
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 54,
-      "reorder_level": 100,
-      "trend_7d": [
-        61,
-        51,
-        62,
-        63,
-        46,
-        54,
-        54
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-024",
       "qty_packs": 484,
       "reorder_level": 100,
       "trend_7d": [
-        447,
-        561,
         456,
-        553,
-        495,
-        443,
+        455,
+        488,
+        475,
+        538,
+        500,
         484
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 982,
+      "reorder_level": 100,
+      "trend_7d": [
+        1037,
+        1076,
+        1068,
+        850,
+        1009,
+        861,
+        982
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 844,
+      "reorder_level": 100,
+      "trend_7d": [
+        951,
+        971,
+        953,
+        945,
+        737,
+        741,
+        844
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 1117,
+      "reorder_level": 100,
+      "trend_7d": [
+        1284,
+        1073,
+        1129,
+        967,
+        1064,
+        1292,
+        1117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 881,
+      "reorder_level": 100,
+      "trend_7d": [
+        850,
+        898,
+        803,
+        961,
+        997,
+        869,
+        881
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 27,
+      "reorder_level": 100,
+      "trend_7d": [
+        27,
+        23,
+        24,
+        30,
+        30,
+        27,
+        27
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 964,
+      "reorder_level": 100,
+      "trend_7d": [
+        1001,
+        991,
+        1107,
+        839,
+        1110,
+        870,
+        964
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
       "edl_code": "EDL-025",
-      "qty_packs": 846,
+      "qty_packs": 1682,
       "reorder_level": 150,
       "trend_7d": [
-        759,
-        747,
-        980,
-        965,
-        834,
-        885,
-        846
+        1871,
+        1768,
+        1449,
+        1502,
+        1885,
+        1926,
+        1682
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-026",
-      "qty_packs": 315,
+      "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        303,
-        328,
-        288,
-        320,
-        274,
-        286,
-        315
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-027",
-      "qty_packs": 906,
+      "qty_packs": 753,
       "reorder_level": 100,
       "trend_7d": [
-        1041,
-        861,
-        999,
-        926,
-        844,
+        753,
+        769,
+        870,
+        708,
+        692,
         846,
-        906
+        753
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-028",
-      "qty_packs": 950,
+      "qty_packs": 1029,
       "reorder_level": 150,
       "trend_7d": [
-        1115,
-        1031,
-        912,
-        892,
-        1077,
-        993,
-        950
+        1058,
+        1061,
+        1209,
+        1089,
+        1064,
+        1073,
+        1029
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
       "edl_code": "EDL-029",
-      "qty_packs": 106,
-      "reorder_level": 150,
-      "trend_7d": [
-        94,
-        112,
-        106,
-        92,
-        91,
-        100,
-        106
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-030",
-      "qty_packs": 471,
-      "reorder_level": 150,
-      "trend_7d": [
-        506,
-        496,
-        441,
-        545,
-        460,
-        542,
-        471
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-031",
-      "qty_packs": 345,
-      "reorder_level": 100,
-      "trend_7d": [
-        294,
-        376,
-        318,
-        305,
-        379,
-        359,
-        345
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-032",
-      "qty_packs": 542,
-      "reorder_level": 150,
-      "trend_7d": [
-        565,
-        635,
-        621,
-        633,
-        549,
-        595,
-        542
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-033",
-      "qty_packs": 955,
-      "reorder_level": 100,
-      "trend_7d": [
-        981,
-        1093,
-        832,
-        1078,
-        941,
-        1014,
-        955
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-034",
-      "qty_packs": 628,
-      "reorder_level": 100,
-      "trend_7d": [
-        699,
-        652,
-        660,
-        556,
-        716,
-        734,
-        628
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 503,
-      "reorder_level": 100,
-      "trend_7d": [
-        447,
-        496,
-        513,
-        506,
-        452,
-        476,
-        503
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-036",
-      "qty_packs": 694,
-      "reorder_level": 100,
-      "trend_7d": [
-        676,
-        715,
-        798,
-        602,
-        717,
-        669,
-        694
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-037",
-      "qty_packs": 1070,
-      "reorder_level": 100,
-      "trend_7d": [
-        1099,
-        1178,
-        1177,
-        1176,
-        915,
-        1041,
-        1070
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-038",
-      "qty_packs": 767,
-      "reorder_level": 100,
-      "trend_7d": [
-        765,
-        770,
-        677,
-        729,
-        868,
-        677,
-        767
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-039",
-      "qty_packs": 1133,
-      "reorder_level": 100,
-      "trend_7d": [
-        1192,
-        1118,
-        1222,
-        1135,
-        1237,
-        1290,
-        1133
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-040",
-      "qty_packs": 956,
-      "reorder_level": 100,
-      "trend_7d": [
-        840,
-        1021,
-        892,
-        992,
-        820,
-        880,
-        956
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-041",
-      "qty_packs": 702,
-      "reorder_level": 100,
-      "trend_7d": [
-        603,
-        726,
-        814,
-        750,
-        627,
-        771,
-        702
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-042",
-      "qty_packs": 575,
-      "reorder_level": 100,
-      "trend_7d": [
-        607,
-        642,
-        540,
-        573,
-        609,
-        627,
-        575
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-043",
-      "qty_packs": 1090,
-      "reorder_level": 100,
-      "trend_7d": [
-        962,
-        968,
-        1162,
-        976,
-        1169,
-        1133,
-        1090
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-044",
-      "qty_packs": 1138,
-      "reorder_level": 100,
-      "trend_7d": [
-        976,
-        1146,
-        1066,
-        1067,
-        1289,
-        1084,
-        1138
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-045",
-      "qty_packs": 1043,
-      "reorder_level": 100,
-      "trend_7d": [
-        1099,
-        1199,
-        989,
-        1126,
-        1165,
-        1053,
-        1043
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-046",
-      "qty_packs": 983,
-      "reorder_level": 100,
-      "trend_7d": [
-        890,
-        849,
-        1099,
-        858,
-        989,
-        1154,
-        983
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-047",
       "qty_packs": 1799,
       "reorder_level": 150,
       "trend_7d": [
-        1825,
-        1537,
-        1740,
-        1751,
-        2071,
-        1533,
+        1814,
+        1694,
+        1686,
+        1611,
+        1690,
+        1973,
         1799
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-048",
-      "qty_packs": 1314,
+      "edl_code": "EDL-030",
+      "qty_packs": 1052,
       "reorder_level": 150,
       "trend_7d": [
-        1392,
-        1181,
-        1318,
-        1251,
-        1228,
-        1451,
-        1314
+        1136,
+        1057,
+        1045,
+        1092,
+        1083,
+        978,
+        1052
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-049",
-      "qty_packs": 1791,
+      "edl_code": "EDL-031",
+      "qty_packs": 83,
+      "reorder_level": 100,
+      "trend_7d": [
+        83,
+        97,
+        79,
+        86,
+        86,
+        77,
+        83
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 862,
       "reorder_level": 150,
       "trend_7d": [
-        1862,
-        1597,
-        1682,
-        1853,
-        1526,
-        1727,
-        1791
+        740,
+        866,
+        885,
+        779,
+        753,
+        852,
+        862
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-DDW-01",
-      "edl_code": "EDL-050",
+      "edl_code": "EDL-033",
       "qty_packs": 0,
-      "reorder_level": 150,
+      "reorder_level": 100,
       "trend_7d": [
         4,
-        5,
-        5,
         4,
         5,
-        4,
+        5,
+        5,
+        5,
         0
       ],
       "status": "OUT_OF_STOCK"
     },
     {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 414,
+      "reorder_level": 100,
+      "trend_7d": [
+        395,
+        415,
+        361,
+        417,
+        449,
+        469,
+        414
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 1163,
+      "reorder_level": 100,
+      "trend_7d": [
+        1165,
+        1073,
+        1263,
+        1273,
+        1298,
+        1195,
+        1163
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 891,
+      "reorder_level": 100,
+      "trend_7d": [
+        990,
+        919,
+        890,
+        993,
+        921,
+        800,
+        891
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 350,
+      "reorder_level": 100,
+      "trend_7d": [
+        339,
+        404,
+        379,
+        381,
+        360,
+        331,
+        350
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 489,
+      "reorder_level": 100,
+      "trend_7d": [
+        416,
+        460,
+        515,
+        499,
+        513,
+        446,
+        489
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 791,
+      "reorder_level": 100,
+      "trend_7d": [
+        868,
+        924,
+        914,
+        712,
+        720,
+        690,
+        791
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 573,
+      "reorder_level": 100,
+      "trend_7d": [
+        638,
+        537,
+        522,
+        639,
+        664,
+        599,
+        573
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 843,
+      "reorder_level": 100,
+      "trend_7d": [
+        788,
+        883,
+        839,
+        778,
+        930,
+        903,
+        843
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 1178,
+      "reorder_level": 100,
+      "trend_7d": [
+        1218,
+        1036,
+        1305,
+        1275,
+        1169,
+        1265,
+        1178
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 778,
+      "reorder_level": 100,
+      "trend_7d": [
+        753,
+        776,
+        702,
+        675,
+        868,
+        755,
+        778
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 328,
+      "reorder_level": 100,
+      "trend_7d": [
+        383,
+        287,
+        297,
+        363,
+        306,
+        339,
+        328
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 981,
+      "reorder_level": 100,
+      "trend_7d": [
+        839,
+        1058,
+        900,
+        893,
+        1064,
+        1014,
+        981
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 1156,
+      "reorder_level": 100,
+      "trend_7d": [
+        1247,
+        1175,
+        1287,
+        1127,
+        1120,
+        1266,
+        1156
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 1700,
+      "reorder_level": 150,
+      "trend_7d": [
+        1571,
+        1497,
+        1640,
+        1909,
+        1853,
+        1776,
+        1700
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 0,
+      "reorder_level": 150,
+      "trend_7d": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 125,
+      "reorder_level": 150,
+      "trend_7d": [
+        138,
+        121,
+        121,
+        132,
+        129,
+        110,
+        125
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-DDW-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 1745,
+      "reorder_level": 150,
+      "trend_7d": [
+        1802,
+        1993,
+        1581,
+        1772,
+        1900,
+        1581,
+        1745
+      ],
+      "status": "IN_STOCK"
+    },
+    {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-001",
-      "qty_packs": 329,
+      "qty_packs": 409,
       "reorder_level": 60,
       "trend_7d": [
-        347,
-        306,
-        309,
-        300,
-        280,
-        375,
-        329
+        394,
+        433,
+        421,
+        403,
+        377,
+        450,
+        409
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-002",
-      "qty_packs": 325,
+      "qty_packs": 554,
       "reorder_level": 80,
       "trend_7d": [
-        304,
-        341,
-        314,
-        348,
-        281,
-        308,
-        325
+        635,
+        516,
+        637,
+        600,
+        641,
+        584,
+        554
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-003",
-      "qty_packs": 140,
+      "qty_packs": 283,
       "reorder_level": 60,
       "trend_7d": [
-        119,
-        127,
-        121,
-        157,
-        144,
-        155,
-        140
+        296,
+        300,
+        274,
+        297,
+        300,
+        322,
+        283
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-004",
-      "qty_packs": 23,
+      "qty_packs": 236,
       "reorder_level": 60,
       "trend_7d": [
-        26,
-        25,
-        23,
-        26,
-        23,
-        24,
-        23
+        241,
+        207,
+        223,
+        265,
+        219,
+        269,
+        236
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-005",
-      "qty_packs": 372,
+      "qty_packs": 466,
       "reorder_level": 60,
       "trend_7d": [
-        437,
-        355,
-        353,
-        408,
-        345,
-        409,
-        372
+        494,
+        545,
+        411,
+        459,
+        439,
+        527,
+        466
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-006",
-      "qty_packs": 539,
+      "qty_packs": 0,
       "reorder_level": 80,
       "trend_7d": [
-        545,
-        532,
-        549,
-        470,
-        466,
-        554,
-        539
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-007",
-      "qty_packs": 160,
+      "qty_packs": 356,
       "reorder_level": 60,
       "trend_7d": [
-        139,
-        149,
-        188,
-        138,
-        176,
-        154,
-        160
+        351,
+        381,
+        414,
+        362,
+        312,
+        328,
+        356
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-008",
-      "qty_packs": 146,
-      "reorder_level": 60,
-      "trend_7d": [
-        126,
-        153,
-        146,
-        143,
-        168,
-        137,
-        146
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-MC-01",
-      "edl_code": "EDL-009",
-      "qty_packs": 39,
+      "qty_packs": 42,
       "reorder_level": 60,
       "trend_7d": [
         42,
-        45,
-        35,
+        37,
         42,
-        33,
-        44,
-        39
+        41,
+        49,
+        40,
+        42
       ],
       "status": "LOW_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
-      "edl_code": "EDL-010",
-      "qty_packs": 339,
+      "edl_code": "EDL-009",
+      "qty_packs": 151,
       "reorder_level": 60,
       "trend_7d": [
-        386,
-        320,
-        304,
-        361,
-        329,
-        321,
-        339
+        145,
+        130,
+        156,
+        178,
+        158,
+        156,
+        151
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-MC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 142,
+      "reorder_level": 60,
+      "trend_7d": [
+        134,
+        137,
+        148,
+        137,
+        141,
+        133,
+        142
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-011",
-      "qty_packs": 182,
+      "qty_packs": 307,
       "reorder_level": 60,
       "trend_7d": [
-        185,
-        178,
-        195,
-        199,
-        177,
-        207,
-        182
+        291,
+        331,
+        316,
+        279,
+        308,
+        296,
+        307
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-012",
-      "qty_packs": 377,
+      "qty_packs": 129,
       "reorder_level": 60,
       "trend_7d": [
-        407,
-        380,
-        372,
-        394,
-        332,
-        411,
-        377
+        112,
+        140,
+        139,
+        118,
+        144,
+        121,
+        129
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-013",
-      "qty_packs": 134,
+      "qty_packs": 416,
       "reorder_level": 60,
       "trend_7d": [
-        129,
-        157,
-        135,
-        134,
-        150,
-        129,
-        134
+        433,
+        446,
+        384,
+        360,
+        365,
+        426,
+        416
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-014",
-      "qty_packs": 403,
+      "qty_packs": 375,
       "reorder_level": 60,
       "trend_7d": [
-        408,
-        366,
-        375,
-        394,
-        387,
-        351,
-        403
+        367,
+        401,
+        369,
+        325,
+        441,
+        426,
+        375
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-015",
-      "qty_packs": 0,
+      "qty_packs": 452,
       "reorder_level": 60,
       "trend_7d": [
-        5,
-        5,
-        4,
-        4,
-        4,
-        5,
-        0
+        530,
+        482,
+        416,
+        507,
+        522,
+        450,
+        452
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-016",
-      "qty_packs": 54,
+      "qty_packs": 433,
       "reorder_level": 80,
       "trend_7d": [
-        60,
-        62,
-        53,
-        60,
-        48,
-        59,
-        54
+        490,
+        453,
+        400,
+        413,
+        397,
+        444,
+        433
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-017",
-      "qty_packs": 315,
+      "qty_packs": 193,
       "reorder_level": 60,
       "trend_7d": [
-        357,
-        351,
-        318,
-        366,
-        346,
-        344,
-        315
+        212,
+        213,
+        185,
+        220,
+        195,
+        215,
+        193
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-018",
-      "qty_packs": 426,
+      "qty_packs": 268,
       "reorder_level": 60,
       "trend_7d": [
-        500,
-        440,
-        369,
-        363,
-        467,
-        363,
-        426
+        255,
+        234,
+        240,
+        233,
+        267,
+        305,
+        268
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-019",
-      "qty_packs": 259,
+      "qty_packs": 188,
       "reorder_level": 60,
       "trend_7d": [
-        228,
-        230,
-        262,
-        224,
-        261,
-        240,
-        259
+        188,
+        163,
+        205,
+        181,
+        188,
+        167,
+        188
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-020",
-      "qty_packs": 456,
+      "qty_packs": 410,
       "reorder_level": 60,
       "trend_7d": [
-        418,
-        514,
-        407,
-        499,
-        423,
-        398,
-        456
+        449,
+        379,
+        375,
+        369,
+        370,
+        458,
+        410
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-021",
-      "qty_packs": 437,
+      "qty_packs": 272,
       "reorder_level": 60,
       "trend_7d": [
-        397,
-        390,
-        378,
-        471,
-        485,
-        501,
-        437
+        238,
+        265,
+        279,
+        275,
+        285,
+        262,
+        272
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-022",
-      "qty_packs": 177,
+      "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
-        189,
-        184,
-        203,
-        177,
-        196,
-        187,
-        177
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-MC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 415,
+      "reorder_level": 60,
+      "trend_7d": [
+        409,
+        384,
+        397,
+        443,
+        367,
+        371,
+        415
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
-      "edl_code": "EDL-023",
-      "qty_packs": 47,
-      "reorder_level": 60,
-      "trend_7d": [
-        48,
-        49,
-        50,
-        53,
-        45,
-        44,
-        47
-      ],
-      "status": "LOW_STOCK"
-    },
-    {
-      "facility_id": "BST-MC-01",
       "edl_code": "EDL-024",
-      "qty_packs": 204,
+      "qty_packs": 147,
       "reorder_level": 60,
       "trend_7d": [
-        180,
-        194,
-        220,
-        219,
-        205,
-        214,
-        204
+        155,
+        136,
+        133,
+        140,
+        154,
+        161,
+        147
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-025",
-      "qty_packs": 59,
+      "qty_packs": 465,
       "reorder_level": 80,
       "trend_7d": [
-        54,
-        60,
-        61,
-        55,
-        55,
-        63,
-        59
+        537,
+        520,
+        529,
+        439,
+        415,
+        463,
+        465
       ],
-      "status": "LOW_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-026",
-      "qty_packs": 457,
+      "qty_packs": 188,
       "reorder_level": 60,
       "trend_7d": [
-        452,
-        416,
-        491,
-        404,
-        497,
-        502,
-        457
+        161,
+        185,
+        214,
+        163,
+        198,
+        199,
+        188
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-027",
-      "qty_packs": 187,
+      "qty_packs": 458,
       "reorder_level": 60,
       "trend_7d": [
-        174,
-        204,
-        215,
-        196,
-        168,
-        215,
-        187
+        508,
+        415,
+        447,
+        479,
+        422,
+        531,
+        458
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-028",
-      "qty_packs": 255,
+      "qty_packs": 216,
       "reorder_level": 80,
       "trend_7d": [
-        256,
-        287,
-        272,
-        248,
-        267,
-        225,
-        255
+        219,
+        251,
+        215,
+        227,
+        253,
+        187,
+        216
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-029",
-      "qty_packs": 323,
+      "qty_packs": 447,
       "reorder_level": 80,
       "trend_7d": [
-        315,
-        338,
-        329,
-        323,
-        296,
-        375,
-        323
+        414,
+        519,
+        437,
+        381,
+        486,
+        400,
+        447
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-030",
-      "qty_packs": 0,
+      "qty_packs": 303,
       "reorder_level": 80,
       "trend_7d": [
-        5,
-        5,
-        5,
-        5,
-        5,
-        4,
-        0
+        313,
+        319,
+        258,
+        356,
+        344,
+        333,
+        303
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-031",
-      "qty_packs": 412,
+      "qty_packs": 287,
       "reorder_level": 60,
       "trend_7d": [
-        411,
-        473,
-        416,
-        401,
-        454,
-        364,
-        412
+        256,
+        304,
+        330,
+        244,
+        245,
+        335,
+        287
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-032",
-      "qty_packs": 239,
+      "qty_packs": 607,
       "reorder_level": 80,
       "trend_7d": [
-        279,
-        276,
-        233,
-        264,
-        205,
-        220,
-        239
+        623,
+        606,
+        541,
+        652,
+        552,
+        658,
+        607
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-033",
-      "qty_packs": 154,
+      "qty_packs": 159,
       "reorder_level": 60,
       "trend_7d": [
-        132,
-        140,
-        147,
-        161,
-        171,
-        142,
-        154
+        159,
+        170,
+        163,
+        150,
+        177,
+        169,
+        159
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-034",
+      "qty_packs": 335,
+      "reorder_level": 60,
+      "trend_7d": [
+        306,
+        299,
+        319,
+        352,
+        365,
+        366,
+        335
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-MC-01",
+      "edl_code": "EDL-035",
       "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
         4,
         4,
         5,
-        4,
+        5,
         4,
         4,
         0
@@ -19451,257 +27759,1041 @@
     },
     {
       "facility_id": "BST-MC-01",
-      "edl_code": "EDL-035",
-      "qty_packs": 311,
-      "reorder_level": 60,
-      "trend_7d": [
-        362,
-        319,
-        281,
-        295,
-        335,
-        360,
-        311
-      ],
-      "status": "IN_STOCK"
-    },
-    {
-      "facility_id": "BST-MC-01",
       "edl_code": "EDL-036",
-      "qty_packs": 429,
+      "qty_packs": 28,
       "reorder_level": 60,
       "trend_7d": [
-        467,
-        374,
-        422,
-        395,
-        433,
-        481,
-        429
+        31,
+        27,
+        29,
+        29,
+        25,
+        29,
+        28
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-037",
-      "qty_packs": 262,
+      "qty_packs": 162,
       "reorder_level": 60,
       "trend_7d": [
-        254,
-        249,
-        239,
-        267,
-        231,
-        273,
-        262
+        138,
+        190,
+        160,
+        179,
+        186,
+        175,
+        162
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-038",
-      "qty_packs": 219,
+      "qty_packs": 478,
       "reorder_level": 60,
       "trend_7d": [
-        197,
-        210,
-        219,
-        194,
-        242,
-        197,
-        219
+        512,
+        438,
+        468,
+        455,
+        450,
+        435,
+        478
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-039",
-      "qty_packs": 290,
+      "qty_packs": 51,
       "reorder_level": 60,
       "trend_7d": [
-        286,
-        287,
-        311,
-        273,
-        331,
-        314,
-        290
+        49,
+        44,
+        46,
+        56,
+        59,
+        45,
+        51
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-040",
-      "qty_packs": 419,
+      "qty_packs": 277,
       "reorder_level": 60,
       "trend_7d": [
-        395,
-        469,
-        477,
-        429,
-        436,
-        414,
-        419
+        298,
+        290,
+        290,
+        320,
+        256,
+        286,
+        277
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-041",
-      "qty_packs": 444,
+      "qty_packs": 142,
       "reorder_level": 60,
       "trend_7d": [
-        399,
-        488,
-        426,
-        458,
-        523,
-        399,
-        444
+        137,
+        123,
+        150,
+        149,
+        158,
+        127,
+        142
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-042",
-      "qty_packs": 145,
+      "qty_packs": 447,
       "reorder_level": 60,
       "trend_7d": [
-        132,
-        131,
-        164,
-        139,
-        148,
-        142,
-        145
+        517,
+        424,
+        393,
+        411,
+        404,
+        515,
+        447
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-043",
-      "qty_packs": 435,
+      "qty_packs": 254,
       "reorder_level": 60,
       "trend_7d": [
-        402,
-        480,
-        403,
-        428,
-        452,
-        374,
-        435
+        248,
+        255,
+        277,
+        234,
+        279,
+        281,
+        254
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-044",
-      "qty_packs": 260,
+      "qty_packs": 45,
       "reorder_level": 60,
       "trend_7d": [
-        260,
-        305,
-        293,
-        228,
-        296,
-        273,
-        260
+        39,
+        51,
+        41,
+        46,
+        51,
+        43,
+        45
       ],
-      "status": "IN_STOCK"
+      "status": "LOW_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-045",
-      "qty_packs": 315,
+      "qty_packs": 0,
       "reorder_level": 60,
       "trend_7d": [
-        371,
-        321,
-        280,
-        275,
-        305,
-        311,
-        315
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        0
       ],
-      "status": "IN_STOCK"
+      "status": "OUT_OF_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-046",
-      "qty_packs": 163,
+      "qty_packs": 253,
       "reorder_level": 60,
       "trend_7d": [
-        172,
-        147,
-        177,
-        150,
-        185,
-        143,
-        163
+        280,
+        294,
+        256,
+        225,
+        257,
+        273,
+        253
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-047",
-      "qty_packs": 552,
+      "qty_packs": 628,
       "reorder_level": 80,
       "trend_7d": [
-        609,
-        590,
-        482,
-        529,
-        622,
-        537,
-        552
+        597,
+        740,
+        559,
+        707,
+        683,
+        605,
+        628
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-048",
-      "qty_packs": 567,
+      "qty_packs": 160,
       "reorder_level": 80,
       "trend_7d": [
-        593,
-        518,
-        504,
-        597,
-        604,
-        631,
-        567
+        139,
+        154,
+        150,
+        144,
+        160,
+        144,
+        160
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-049",
-      "qty_packs": 257,
+      "qty_packs": 201,
       "reorder_level": 80,
       "trend_7d": [
-        293,
-        294,
-        242,
-        268,
-        257,
-        285,
-        257
+        220,
+        235,
+        185,
+        234,
+        235,
+        204,
+        201
       ],
       "status": "IN_STOCK"
     },
     {
       "facility_id": "BST-MC-01",
       "edl_code": "EDL-050",
-      "qty_packs": 240,
+      "qty_packs": 354,
       "reorder_level": 80,
       "trend_7d": [
-        252,
-        279,
-        226,
-        219,
-        276,
-        266,
-        240
+        406,
+        327,
+        312,
+        381,
+        350,
+        414,
+        354
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-001",
+      "qty_packs": 117,
+      "reorder_level": 30,
+      "trend_7d": [
+        103,
+        121,
+        136,
+        122,
+        102,
+        125,
+        117
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-002",
+      "qty_packs": 56,
+      "reorder_level": 40,
+      "trend_7d": [
+        61,
+        50,
+        57,
+        62,
+        61,
+        50,
+        56
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-003",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        75,
+        86,
+        87,
+        82,
+        84,
+        83,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-004",
+      "qty_packs": 126,
+      "reorder_level": 30,
+      "trend_7d": [
+        138,
+        144,
+        122,
+        121,
+        117,
+        140,
+        126
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-005",
+      "qty_packs": 108,
+      "reorder_level": 30,
+      "trend_7d": [
+        119,
+        112,
+        117,
+        107,
+        105,
+        98,
+        108
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-006",
+      "qty_packs": 27,
+      "reorder_level": 40,
+      "trend_7d": [
+        30,
+        25,
+        30,
+        27,
+        31,
+        24,
+        27
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-007",
+      "qty_packs": 75,
+      "reorder_level": 30,
+      "trend_7d": [
+        78,
+        80,
+        65,
+        69,
+        68,
+        79,
+        75
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-008",
+      "qty_packs": 6,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        6,
+        5,
+        7,
+        6,
+        6,
+        6
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-009",
+      "qty_packs": 53,
+      "reorder_level": 30,
+      "trend_7d": [
+        57,
+        57,
+        53,
+        60,
+        54,
+        60,
+        53
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-010",
+      "qty_packs": 110,
+      "reorder_level": 30,
+      "trend_7d": [
+        124,
+        101,
+        98,
+        119,
+        111,
+        109,
+        110
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-011",
+      "qty_packs": 149,
+      "reorder_level": 30,
+      "trend_7d": [
+        158,
+        151,
+        175,
+        146,
+        132,
+        174,
+        149
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-012",
+      "qty_packs": 82,
+      "reorder_level": 30,
+      "trend_7d": [
+        75,
+        80,
+        82,
+        94,
+        79,
+        76,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-013",
+      "qty_packs": 62,
+      "reorder_level": 30,
+      "trend_7d": [
+        56,
+        70,
+        53,
+        55,
+        53,
+        55,
+        62
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-014",
+      "qty_packs": 101,
+      "reorder_level": 30,
+      "trend_7d": [
+        96,
+        102,
+        112,
+        99,
+        112,
+        97,
+        101
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-015",
+      "qty_packs": 63,
+      "reorder_level": 30,
+      "trend_7d": [
+        71,
+        69,
+        71,
+        73,
+        66,
+        68,
+        63
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-016",
+      "qty_packs": 119,
+      "reorder_level": 40,
+      "trend_7d": [
+        117,
+        115,
+        102,
+        129,
+        115,
+        103,
+        119
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-017",
+      "qty_packs": 12,
+      "reorder_level": 30,
+      "trend_7d": [
+        13,
+        12,
+        14,
+        11,
+        10,
+        13,
+        12
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-018",
+      "qty_packs": 68,
+      "reorder_level": 30,
+      "trend_7d": [
+        71,
+        66,
+        76,
+        77,
+        71,
+        78,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-019",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-020",
+      "qty_packs": 76,
+      "reorder_level": 30,
+      "trend_7d": [
+        81,
+        70,
+        70,
+        86,
+        70,
+        80,
+        76
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-021",
+      "qty_packs": 132,
+      "reorder_level": 30,
+      "trend_7d": [
+        149,
+        146,
+        121,
+        112,
+        133,
+        130,
+        132
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-022",
+      "qty_packs": 137,
+      "reorder_level": 30,
+      "trend_7d": [
+        124,
+        139,
+        158,
+        125,
+        153,
+        159,
+        137
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-023",
+      "qty_packs": 63,
+      "reorder_level": 30,
+      "trend_7d": [
+        61,
+        61,
+        66,
+        54,
+        71,
+        57,
+        63
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-024",
+      "qty_packs": 113,
+      "reorder_level": 30,
+      "trend_7d": [
+        97,
+        100,
+        129,
+        119,
+        131,
+        111,
+        113
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-025",
+      "qty_packs": 116,
+      "reorder_level": 40,
+      "trend_7d": [
+        127,
+        134,
+        99,
+        119,
+        135,
+        121,
+        116
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-026",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-027",
+      "qty_packs": 125,
+      "reorder_level": 30,
+      "trend_7d": [
+        146,
+        144,
+        138,
+        145,
+        131,
+        130,
+        125
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-028",
+      "qty_packs": 114,
+      "reorder_level": 40,
+      "trend_7d": [
+        133,
+        106,
+        114,
+        108,
+        99,
+        117,
+        114
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-029",
+      "qty_packs": 82,
+      "reorder_level": 40,
+      "trend_7d": [
+        77,
+        73,
+        88,
+        73,
+        88,
+        95,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-030",
+      "qty_packs": 68,
+      "reorder_level": 40,
+      "trend_7d": [
+        76,
+        64,
+        62,
+        77,
+        67,
+        77,
+        68
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-031",
+      "qty_packs": 136,
+      "reorder_level": 30,
+      "trend_7d": [
+        140,
+        124,
+        122,
+        151,
+        135,
+        150,
+        136
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-032",
+      "qty_packs": 57,
+      "reorder_level": 40,
+      "trend_7d": [
+        52,
+        66,
+        59,
+        62,
+        59,
+        51,
+        57
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-033",
+      "qty_packs": 18,
+      "reorder_level": 30,
+      "trend_7d": [
+        16,
+        18,
+        21,
+        19,
+        19,
+        19,
+        18
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-034",
+      "qty_packs": 46,
+      "reorder_level": 30,
+      "trend_7d": [
+        43,
+        53,
+        49,
+        46,
+        48,
+        44,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-035",
+      "qty_packs": 78,
+      "reorder_level": 30,
+      "trend_7d": [
+        83,
+        86,
+        69,
+        71,
+        79,
+        86,
+        78
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-036",
+      "qty_packs": 46,
+      "reorder_level": 30,
+      "trend_7d": [
+        40,
+        52,
+        43,
+        53,
+        45,
+        46,
+        46
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-037",
+      "qty_packs": 5,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-038",
+      "qty_packs": 0,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-039",
+      "qty_packs": 17,
+      "reorder_level": 30,
+      "trend_7d": [
+        15,
+        15,
+        18,
+        16,
+        15,
+        19,
+        17
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-040",
+      "qty_packs": 134,
+      "reorder_level": 30,
+      "trend_7d": [
+        134,
+        143,
+        126,
+        127,
+        140,
+        142,
+        134
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-041",
+      "qty_packs": 5,
+      "reorder_level": 30,
+      "trend_7d": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5
+      ],
+      "status": "LOW_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-042",
+      "qty_packs": 149,
+      "reorder_level": 30,
+      "trend_7d": [
+        148,
+        128,
+        163,
+        150,
+        172,
+        161,
+        149
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-043",
+      "qty_packs": 134,
+      "reorder_level": 30,
+      "trend_7d": [
+        133,
+        129,
+        144,
+        153,
+        120,
+        149,
+        134
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-044",
+      "qty_packs": 79,
+      "reorder_level": 30,
+      "trend_7d": [
+        67,
+        72,
+        86,
+        82,
+        76,
+        86,
+        79
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-045",
+      "qty_packs": 82,
+      "reorder_level": 30,
+      "trend_7d": [
+        92,
+        83,
+        74,
+        84,
+        85,
+        76,
+        82
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-046",
+      "qty_packs": 48,
+      "reorder_level": 30,
+      "trend_7d": [
+        50,
+        49,
+        46,
+        50,
+        50,
+        54,
+        48
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-047",
+      "qty_packs": 111,
+      "reorder_level": 40,
+      "trend_7d": [
+        101,
+        110,
+        105,
+        108,
+        96,
+        96,
+        111
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-048",
+      "qty_packs": 102,
+      "reorder_level": 40,
+      "trend_7d": [
+        106,
+        89,
+        99,
+        89,
+        106,
+        103,
+        102
+      ],
+      "status": "IN_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-049",
+      "qty_packs": 0,
+      "reorder_level": 40,
+      "trend_7d": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        0
+      ],
+      "status": "OUT_OF_STOCK"
+    },
+    {
+      "facility_id": "BST-CHC-01",
+      "edl_code": "EDL-050",
+      "qty_packs": 150,
+      "reorder_level": 40,
+      "trend_7d": [
+        166,
+        129,
+        131,
+        128,
+        164,
+        176,
+        150
       ],
       "status": "IN_STOCK"
     }
