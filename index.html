@@ -20,7 +20,7 @@
       <header class="os-titlebar">
         <div class="titlebar-brand">
           <!-- Inline SVG Pixel-Art Medical Cross Emblem -->
-          <svg class="pixel-emblem" width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <svg class="pixel-emblem" width="22" height="22" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
             <rect x="1" y="1" width="14" height="14" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
             <rect x="6" y="3" width="4" height="10" fill="#CC0000"/>
             <rect x="3" y="6" width="10" height="4" fill="#CC0000"/>
@@ -63,7 +63,7 @@
         </div>
 
         <div class="control-actions">
-          <button type="button" class="os-btn" id="basketBtn">
+          <button type="button" class="os-btn os-btn-primary" id="basketBtn">
             <span data-i18n="btn_slip">[+ SLIP</span> (<span id="basketCount">0</span>)]
           </button>
           <button type="button" class="os-btn" id="watchlistBtn">
@@ -123,17 +123,40 @@
               <div class="filter-field filter-search">
                 <label for="stockSearchInput" class="control-label" data-i18n="label_search">SEARCH:</label>
                 <div class="search-input-wrap">
-                  <input type="search" id="stockSearchInput" class="os-input" placeholder="Paracetamol, पैरासिटामोल, Salt, or EDL-001... (Press /)" autocomplete="off">
+                  <input type="search" id="stockSearchInput" class="os-input" placeholder="Paracetamol, Vitamin B-Complex, Salt, or EDL-001... (Press /)" autocomplete="off">
                   <button type="button" class="os-btn os-btn-sm" id="clearSearchBtn" title="Clear search">✕</button>
                 </div>
               </div>
             </div>
 
-            <div class="status-pills" id="statusFilterPills" role="group" aria-label="Filter by Stock Status">
-              <button type="button" class="pill-btn active" data-status="ALL">ALL (<span id="countAll">0</span>)</button>
-              <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">IN STOCK (<span id="countInStock">0</span>)</button>
-              <button type="button" class="pill-btn pill-low" data-status="LOW_STOCK">LOW STOCK (<span id="countLowStock">0</span>)</button>
-              <button type="button" class="pill-btn pill-out" data-status="OUT_OF_STOCK">OUT OF STOCK (<span id="countOutStock">0</span>)</button>
+            <!-- 1-Tap Quick Search Chips -->
+            <div class="quick-chips-row" aria-label="Quick medicine searches">
+              <span class="quick-chips-label" data-i18n="label_quick_search">QUICK:</span>
+              <button type="button" class="quick-chip" data-quick-search="Paracetamol">Paracetamol</button>
+              <button type="button" class="quick-chip" data-quick-search="Vitamin B-Complex">Vitamin B-Complex</button>
+              <button type="button" class="quick-chip" data-quick-search="Azithromycin">Azithromycin</button>
+              <button type="button" class="quick-chip" data-quick-search="ORS">ORS</button>
+              <button type="button" class="quick-chip" data-quick-search="Metformin">Metformin</button>
+              <button type="button" class="quick-chip" data-quick-search="Amlodipine">Amlodipine</button>
+              <button type="button" class="quick-chip" data-quick-search="Pantoprazole">Pantoprazole</button>
+              <button type="button" class="quick-chip" data-quick-search="Iron">Iron + Folic Acid</button>
+            </div>
+
+            <div class="filter-pills-split">
+              <div class="status-pills" id="statusFilterPills" role="group" aria-label="Filter by Stock Status">
+                <button type="button" class="pill-btn active" data-status="ALL">ALL (<span id="countAll">0</span>)</button>
+                <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">IN STOCK (<span id="countInStock">0</span>)</button>
+                <button type="button" class="pill-btn pill-low" data-status="LOW_STOCK">LOW STOCK (<span id="countLowStock">0</span>)</button>
+                <button type="button" class="pill-btn pill-out" data-status="OUT_OF_STOCK">OUT OF STOCK (<span id="countOutStock">0</span>)</button>
+              </div>
+
+              <div class="status-pills" id="typeFilterPills" role="group" aria-label="Filter by Facility Type">
+                <button type="button" class="pill-btn active" data-fac-type="ALL">ALL CENTERS</button>
+                <button type="button" class="pill-btn" data-fac-type="DIST_HOSPITAL">HOSPITAL</button>
+                <button type="button" class="pill-btn" data-fac-type="CHC">CHC</button>
+                <button type="button" class="pill-btn" data-fac-type="PHC">PHC</button>
+                <button type="button" class="pill-btn" data-fac-type="WAREHOUSE">WAREHOUSE</button>
+              </div>
             </div>
           </div>
 
@@ -163,6 +186,7 @@
 
           <div id="stockEmptyState" class="empty-state" hidden>
             <p data-i18n="empty_stock">No matching medicine inventory records found for the current filters.</p>
+            <button type="button" class="os-btn os-btn-primary os-btn-sm" id="resetFiltersBtn">Reset All Filters</button>
           </div>
         </section>
 
@@ -172,7 +196,7 @@
             <div class="filter-row">
               <div class="filter-field filter-search">
                 <label for="edlSearchInput" class="control-label" data-i18n="label_edl_search">SEARCH EDL:</label>
-                <input type="search" id="edlSearchInput" class="os-input" placeholder="Search generic name, Hindi name, active salt, or usage..." autocomplete="off">
+                <input type="search" id="edlSearchInput" class="os-input" placeholder="Search generic name, Vitamin B-Complex, Hindi name, active salt..." autocomplete="off">
               </div>
             </div>
             <div class="status-pills" id="edlCategoryPills" role="group" aria-label="Filter EDL by Therapeutic Category"></div>
@@ -245,7 +269,7 @@
                   </select>
                 </div>
                 <div class="calc-output" id="calcResult" aria-live="polite">
-                  4,500 Tablets (45 Packs)
+                  4,500 Tablets / Capsules (45 Packs)
                 </div>
               </div>
             </article>
@@ -268,6 +292,9 @@
     </main>
   </div>
 
+  <!-- Toast Notification -->
+  <div class="os-toast" id="toastBanner" role="status" aria-live="polite" hidden></div>
+
   <!-- MODAL 1: PRESCRIPTION BASKET ("CHECK FULL OPD SLIP") -->
   <div class="os-modal-backdrop" id="basketModal" role="dialog" aria-modal="true" aria-labelledby="basketModalTitle" hidden>
     <div class="os-modal-window">
@@ -278,6 +305,7 @@
       <div class="os-modal-body" id="basketModalBody"></div>
       <footer class="os-modal-footer">
         <button type="button" class="os-btn" id="clearBasketBtn">CLEAR SLIP</button>
+        <button type="button" class="os-btn" id="copyBasketBtn">📋 COPY SUMMARY</button>
         <button type="button" class="os-btn os-btn-primary" id="printModalSlipBtn">🖨 PRINT OPD SLIP</button>
         <button type="button" class="os-btn modal-close-btn" data-close-modal="basketModal">CLOSE</button>
       </footer>

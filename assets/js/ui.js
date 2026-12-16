@@ -9,6 +9,7 @@
       label_district: "DISTRICT:",
       label_facility: "FACILITY:",
       label_search: "SEARCH:",
+      label_quick_search: "QUICK:",
       label_edl_search: "SEARCH EDL:",
       btn_slip: "[+ SLIP",
       btn_saved: "[★ SAVED",
@@ -42,6 +43,7 @@
       label_district: "जिला:",
       label_facility: "अस्पताल / केंद्र:",
       label_search: "खोजें:",
+      label_quick_search: "त्वरित:",
       label_edl_search: "दवा खोजें:",
       btn_slip: "[+ पर्ची",
       btn_saved: "[★ सहेजे गए",
@@ -79,6 +81,8 @@
     PHC: "PHC"
   };
 
+  var toastTimer = null;
+
   function escapeHtml(str) {
     if (str === null || str === undefined) return "";
     return String(str)
@@ -96,6 +100,45 @@
 
   function formatNumber(n) {
     return Number(n || 0).toLocaleString("en-IN");
+  }
+
+  function showToast(msg) {
+    var toast = document.getElementById("toastBanner");
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.hidden = true;
+    }, 2400);
+  }
+
+  function copyText(text, successMsg) {
+    if (global.navigator && global.navigator.clipboard && global.navigator.clipboard.writeText) {
+      global.navigator.clipboard.writeText(text).then(function () {
+        showToast(successMsg || "Copied to clipboard");
+      }).catch(function () {
+        fallbackCopy(text, successMsg);
+      });
+    } else {
+      fallbackCopy(text, successMsg);
+    }
+  }
+
+  function fallbackCopy(text, successMsg) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast(successMsg || "Copied to clipboard");
+    } catch (e) {
+      showToast("Copy not supported on this browser");
+    }
   }
 
   function applyTranslations(lang) {
@@ -122,7 +165,7 @@
       return;
     }
 
-    var duration = 320;
+    var duration = 300;
     var startTime = performance.now();
     function step(now) {
       var progress = Math.min((now - startTime) / duration, 1);
@@ -281,33 +324,37 @@
       var drugName = lang === "hi" ? r.drug.name_hi : r.drug.name_en;
       var facName = lang === "hi" ? r.facility.name_hi : r.facility.name_en;
       var typeLabel = TYPE_LABELS[r.facility.type] || r.facility.type;
+      var typeClass = "type-badge type-" + r.facility.type;
       var statusText = t(lang, "status_" + r.status);
       var stockText = formatNumber(r.total_units) + " " + r.drug.unit_label + " (" + formatNumber(r.qty_packs) + " Packs)";
       var inBasket = Boolean(basketSet[r.edl_code]);
       var watchKey = r.facility_id + "::" + r.edl_code;
       var inWatch = Boolean(watchSet[watchKey]);
-      var delay = Math.min(idx * 12, 240);
+      var sharePayload = drugName + " (" + r.edl_code + ") — " + statusText + " (" + stockText + ") @ " + facName;
+      var delay = Math.min(idx * 10, 200);
 
       trHtml += '<tr style="animation-delay:' + delay + 'ms">' +
         '<td><strong>' + escapeHtml(drugName) + '</strong><br><small class="card-subtitle">' + escapeHtml(r.edl_code) + " · " + escapeHtml(r.drug.dosage_form) + "</small></td>" +
         '<td><span class="salt-tag">' + escapeHtml(r.drug.salt) + "</span></td>" +
-        "<td>" + escapeHtml(facName) + '<span class="type-badge">' + escapeHtml(typeLabel) + '</span><br><small class="card-subtitle">' + escapeHtml(r.facility.block) + "</small></td>" +
+        "<td>" + escapeHtml(facName) + '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + '</span><br><small class="card-subtitle">' + escapeHtml(r.facility.block) + "</small></td>" +
         '<td class="num-col"><strong>' + escapeHtml(stockText) + "</strong></td>" +
         "<td>" + renderSparkBars(r.trend_7d) + "</td>" +
         '<td><span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span></td>" +
         '<td><div class="row-actions">' +
           '<button type="button" class="os-btn os-btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '" title="Pin to OPD Slip">' + (inBasket ? "✓ Slip" : "+ Slip") + "</button>" +
           '<button type="button" class="os-btn os-btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '" title="Save to Watchlist">' + (inWatch ? "★" : "☆") + "</button>" +
+          '<button type="button" class="os-btn os-btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '" title="Copy stock info">📋</button>' +
         "</div></td>" +
       "</tr>";
 
       cardHtml += '<article class="stock-mobile-card" style="animation-delay:' + delay + 'ms">' +
         '<div class="card-header"><div><strong>' + escapeHtml(drugName) + '</strong><div class="card-subtitle">' + escapeHtml(r.edl_code) + " · " + escapeHtml(r.drug.salt) + '</div></div><span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span></div>" +
-        '<div>' + escapeHtml(facName) + '<span class="type-badge">' + escapeHtml(typeLabel) + "</span></div>" +
+        '<div>' + escapeHtml(facName) + '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span></div>" +
         '<div class="card-header"><span><strong>' + escapeHtml(stockText) + "</strong></span>" + renderSparkBars(r.trend_7d) + "</div>" +
         '<div class="row-actions">' +
           '<button type="button" class="os-btn os-btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ In Slip" : "+ Slip") + "</button>" +
           '<button type="button" class="os-btn os-btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '">' + (inWatch ? "★ Saved" : "☆ Save") + "</button>" +
+          '<button type="button" class="os-btn os-btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '">📋 Copy</button>' +
         "</div>" +
       "</article>";
     });
@@ -373,10 +420,11 @@
       var fac = st.facility;
       var name = lang === "hi" ? fac.name_hi : fac.name_en;
       var typeLabel = TYPE_LABELS[fac.type] || fac.type;
+      var typeClass = "type-badge type-" + fac.type;
       return '<article class="facility-card">' +
         '<div class="card-header">' +
           '<div><h3 class="card-title">' + escapeHtml(name) + '</h3><div class="card-subtitle">Block: ' + escapeHtml(fac.block) + " · " + escapeHtml(fac.distance_km_from_hq) + " km from HQ</div></div>" +
-          '<span class="type-badge">' + escapeHtml(typeLabel) + "</span>" +
+          '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span>" +
         "</div>" +
         '<div class="card-subtitle"><strong>OPD Hours:</strong> ' + escapeHtml(fac.opd_hours) + "</div>" +
         '<div class="health-gauge">HEALTH: ' + escapeHtml(renderHealthGauge(st.healthPct)) + "</div>" +
@@ -410,12 +458,27 @@
         return lang === "hi" ? m.name_hi : m.name_en;
       }).join(", ");
       return '<div class="rank-card' + (isFull ? " rank-card-perfect" : "") + '">' +
-        '<div><strong>' + r.availableCount + "/" + r.totalRequested + " Medicines Available</strong> at " + escapeHtml(facName) + ' <span class="type-badge">' + escapeHtml(TYPE_LABELS[r.facility.type] || r.facility.type) + "</span></div>" +
+        '<div><strong>' + r.availableCount + "/" + r.totalRequested + " Medicines Available</strong> at " + escapeHtml(facName) + ' <span class="type-badge type-' + escapeHtml(r.facility.type) + '">' + escapeHtml(TYPE_LABELS[r.facility.type] || r.facility.type) + "</span></div>" +
         (missingNames ? '<div class="card-subtitle">Missing: ' + escapeHtml(missingNames) + "</div>" : '<div class="card-subtitle" style="color:var(--status-ok-fg)">✓ All pinned medicines available at this facility</div>') +
       "</div>";
     }).join("");
 
     body.innerHTML = pinnedHtml + "<h4>Hospital &amp; CHC Ranking</h4>" + rankHtml;
+  }
+
+  function buildBasketShareText(districtId, basketCodes, lang) {
+    if (!basketCodes || basketCodes.length === 0) return "";
+    var ranked = CGMSC.Data.rankFacilitiesForBasket(districtId, basketCodes);
+    var top = ranked[0];
+    var lines = ["CGMSC Citizen Terminal — OPD Slip Check (" + basketCodes.length + " medicines)"];
+    basketCodes.forEach(function (c) {
+      var d = CGMSC.Data.getEdlByCode(c);
+      lines.push("• " + (d ? (lang === "hi" ? d.name_hi : d.name_en) : c));
+    });
+    if (top) {
+      lines.push("Best Match: " + top.facility.name_en + " (" + top.availableCount + "/" + top.totalRequested + " available)");
+    }
+    return lines.join("\n");
   }
 
   function renderWatchlistModal(watchlistKeys, lang) {
@@ -503,11 +566,14 @@
     a.click();
     document.body.removeChild(a);
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    showToast("Exported " + rows.length + " rows to CSV");
   }
 
   CGMSC.UI = {
     escapeHtml: escapeHtml,
     t: t,
+    showToast: showToast,
+    copyText: copyText,
     applyTranslations: applyTranslations,
     populateDistrictSelect: populateDistrictSelect,
     populateFacilitySelect: populateFacilitySelect,
@@ -519,6 +585,7 @@
     renderEdlDirectory: renderEdlDirectory,
     renderFacilitiesDirectory: renderFacilitiesDirectory,
     renderBasketModal: renderBasketModal,
+    buildBasketShareText: buildBasketShareText,
     renderWatchlistModal: renderWatchlistModal,
     renderPrintSlip: renderPrintSlip,
     exportCsv: exportCsv

@@ -6,6 +6,7 @@
   var state = {
     district: "korba",
     facility: "ALL",
+    facilityTypeFilter: "ALL",
     search: "",
     statusFilter: "ALL",
     sortBy: "name",
@@ -67,6 +68,14 @@
     if (wEl) wEl.textContent = String(state.watchlist.length);
   }
 
+  function syncQuickChipHighlight() {
+    var q = state.search.trim().toLowerCase();
+    document.querySelectorAll(".quick-chip").forEach(function (chip) {
+      var val = (chip.getAttribute("data-quick-search") || "").toLowerCase();
+      chip.classList.toggle("active", q !== "" && q === val);
+    });
+  }
+
   function getBaseRows() {
     return CGMSC.Data.getInventoryEnriched(state.district, state.facility);
   }
@@ -76,6 +85,9 @@
     var q = state.search.trim().toLowerCase();
 
     var searched = rows.filter(function (r) {
+      if (state.facilityTypeFilter !== "ALL" && r.facility.type !== state.facilityTypeFilter) {
+        return false;
+      }
       if (!q) return true;
       var hay = [
         r.edl_code,
@@ -134,10 +146,10 @@
   }
 
   function refreshTab1() {
+    syncQuickChipHighlight();
     var rows = getFilteredAndSortedRows();
     CGMSC.UI.renderStockResults(rows, state);
 
-    // Rescue banner when an OUT_OF_STOCK item is visible under a specific search or facility filter
     var outMatches = rows.filter(function (r) { return r.status === "OUT_OF_STOCK"; });
     var shouldShowRescue = outMatches.length > 0 && (state.search.trim().length > 0 || state.facility !== "ALL");
     if (shouldShowRescue) {
@@ -216,9 +228,11 @@
       }
       state.basket.push(code);
       CGMSC.Audio.chime();
+      CGMSC.UI.showToast("Added " + code + " to OPD Slip (" + state.basket.length + "/6)");
     } else {
       state.basket.splice(idx, 1);
       CGMSC.Audio.click();
+      CGMSC.UI.showToast("Removed " + code + " from OPD Slip");
     }
     CGMSC.Data.safeSetJson(CGMSC.Data.STORAGE_KEYS.basket, state.basket);
     updateCounters();
@@ -235,9 +249,11 @@
     if (idx === -1) {
       state.watchlist.push(watchKey);
       CGMSC.Audio.chime();
+      CGMSC.UI.showToast("Saved to Watchlist");
     } else {
       state.watchlist.splice(idx, 1);
       CGMSC.Audio.click();
+      CGMSC.UI.showToast("Removed from Watchlist");
     }
     CGMSC.Data.safeSetJson(CGMSC.Data.STORAGE_KEYS.watchlist, state.watchlist);
     updateCounters();
@@ -246,6 +262,24 @@
     if (watchModal && !watchModal.hidden) {
       CGMSC.UI.renderWatchlistModal(state.watchlist, state.lang);
     }
+  }
+
+  function resetAllTab1Filters() {
+    state.facility = "ALL";
+    state.facilityTypeFilter = "ALL";
+    state.statusFilter = "ALL";
+    state.search = "";
+    var searchInput = document.getElementById("stockSearchInput");
+    if (searchInput) searchInput.value = "";
+    var facSelect = document.getElementById("facilityFilterSelect");
+    if (facSelect) facSelect.value = "ALL";
+    document.querySelectorAll("#statusFilterPills .pill-btn").forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-status") === "ALL");
+    });
+    document.querySelectorAll("#typeFilterPills .pill-btn").forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-fac-type") === "ALL");
+    });
+    refreshTab1();
   }
 
   function updateCalculator() {
@@ -286,7 +320,7 @@
     if (distSelect) {
       distSelect.addEventListener("change", function (e) {
         state.district = e.target.value || "ALL";
-        state.facility = "ALL"; // Critical: reset facility filter so stale IDs never cause empty screens
+        state.facility = "ALL";
         CGMSC.Data.safeSetStorage(CGMSC.Data.STORAGE_KEYS.district, state.district);
         CGMSC.Audio.click();
         refreshAllViews();
@@ -310,7 +344,7 @@
         searchTimer = setTimeout(function () {
           state.search = val;
           refreshTab1();
-        }, 140);
+        }, 120);
       });
     }
 
@@ -321,6 +355,14 @@
         state.search = "";
         CGMSC.Audio.click();
         refreshTab1();
+      });
+    }
+
+    var resetBtn = document.getElementById("resetFiltersBtn");
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        CGMSC.Audio.click();
+        resetAllTab1Filters();
       });
     }
 
@@ -337,6 +379,35 @@
         refreshTab1();
       });
     }
+
+    var typePills = document.getElementById("typeFilterPills");
+    if (typePills) {
+      typePills.addEventListener("click", function (e) {
+        var btn = e.target.closest(".pill-btn");
+        if (!btn) return;
+        state.facilityTypeFilter = btn.getAttribute("data-fac-type") || "ALL";
+        typePills.querySelectorAll(".pill-btn").forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        CGMSC.Audio.click();
+        refreshTab1();
+      });
+    }
+
+    document.querySelectorAll(".quick-chip").forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        var term = chip.getAttribute("data-quick-search") || "";
+        if (state.search.trim().toLowerCase() === term.toLowerCase()) {
+          state.search = "";
+          if (searchInput) searchInput.value = "";
+        } else {
+          state.search = term;
+          if (searchInput) searchInput.value = term;
+        }
+        CGMSC.Audio.click();
+        refreshTab1();
+      });
+    });
 
     document.querySelectorAll(".os-table th.sortable").forEach(function (th) {
       th.addEventListener("click", function () {
@@ -377,7 +448,6 @@
       });
     }
 
-    // Delegated action clicks (Slip, Watchlist, Jump to Stock, Jump to Facility)
     document.addEventListener("click", function (e) {
       var actionBtn = e.target.closest("[data-action]");
       if (actionBtn) {
@@ -386,6 +456,9 @@
           toggleBasket(actionBtn.getAttribute("data-code"));
         } else if (act === "toggle-watch") {
           toggleWatchlist(actionBtn.getAttribute("data-watch"));
+        } else if (act === "copy-row") {
+          CGMSC.Audio.click();
+          CGMSC.UI.copyText(actionBtn.getAttribute("data-copy") || "", "Stock details copied for WhatsApp/SMS");
         } else if (act === "jump-drug") {
           var code = actionBtn.getAttribute("data-code") || "";
           state.search = code;
@@ -411,7 +484,6 @@
       }
     });
 
-    // Top bar & Control bar buttons
     var langBtn = document.getElementById("langToggleBtn");
     if (langBtn) {
       langBtn.addEventListener("click", function () {
@@ -472,6 +544,19 @@
       });
     }
 
+    var copyBasketBtn = document.getElementById("copyBasketBtn");
+    if (copyBasketBtn) {
+      copyBasketBtn.addEventListener("click", function () {
+        var txt = CGMSC.UI.buildBasketShareText(state.district, state.basket, state.lang);
+        if (!txt) {
+          CGMSC.UI.showToast("Add medicines to your OPD Slip first");
+          return;
+        }
+        CGMSC.Audio.chime();
+        CGMSC.UI.copyText(txt, "OPD Slip summary copied!");
+      });
+    }
+
     var clearWatchBtn = document.getElementById("clearWatchlistBtn");
     if (clearWatchBtn) {
       clearWatchBtn.addEventListener("click", function () {
@@ -507,7 +592,6 @@
     if (calcPack) calcPack.addEventListener("input", updateCalculator);
     if (calcForm) calcForm.addEventListener("change", updateCalculator);
 
-    // Keyboard shortcuts: / or Ctrl+K to focus search, 1-4 for tabs, Esc to close modals
     document.addEventListener("keydown", function (e) {
       var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
       var isTyping = tag === "input" || tag === "textarea" || tag === "select";

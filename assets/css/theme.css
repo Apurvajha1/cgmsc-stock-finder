@@ -1123,3 +1123,124 @@ html[data-scanlines="on"] .crt-scanline-overlay {
     text-align: left;
   }
 }
+
+/* Quick Search Chips & Split Pill Rows */
+.quick-chips-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.quick-chips-row::-webkit-scrollbar {
+  display: none;
+}
+
+.quick-chips-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.quick-chip {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-dark);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.1s ease, color 0.1s ease;
+}
+
+.quick-chip:hover {
+  background-color: var(--bg-window);
+}
+
+.quick-chip.active {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.filter-pills-split {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Color-Coded Facility Type Badges */
+.type-badge.type-WAREHOUSE {
+  background-color: #3730A3;
+  color: #FFFFFF;
+}
+
+.type-badge.type-DIST_HOSPITAL {
+  background-color: #0F766E;
+  color: #FFFFFF;
+}
+
+.type-badge.type-CHC {
+  background-color: #B45309;
+  color: #FFFFFF;
+}
+
+.type-badge.type-PHC {
+  background-color: #4B5563;
+  color: #FFFFFF;
+}
+
+[data-theme="crt"] .type-badge {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+/* Retro Toast Notification */
+.os-toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2000;
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: 2px solid var(--border-light);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  max-width: 320px;
+  animation: modalPopIn 0.15s ease-out;
+}
+
+.os-toast[hidden] {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .quick-chip {
+    min-height: 36px;
+    padding: 6px 12px;
+  }
+
+  .stock-mobile-card .row-actions {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .os-toast {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+    text-align: center;
+  }
+}
