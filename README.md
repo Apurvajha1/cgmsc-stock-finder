@@ -27,7 +27,7 @@ Public hospital medicine stock portals are often heavy, desktop-only, or hard to
 | **My Medicine List (`+ My List`)** | Add 2–6 medicines to check which nearby hospital has all of them in stock at once, copy a WhatsApp-ready summary, or print/export CSV |
 | **3 Clean Visual Themes** | **Light**, **Dark**, and **High Contrast** for outdoor sunlight |
 | **Bilingual (`EN \| हिं`)** | Full interface, medicine names, usages, and facility names in English and Hindi |
-| **Daily Automated Sync** | GitHub Actions runs `scripts/update_data.py` daily at **6:00 AM IST** with atomic JSON updates |
+| **Daily Automated Sync** | GitHub Actions runs `scripts/update_data.py` twice daily at **10:30 AM & 4:30 PM IST** with atomic JSON updates |
 
 ## Keyboard Shortcuts
 
@@ -56,7 +56,7 @@ cgmsc-stock-finder/
 ├── scripts/
 │   └── update_data.py                # Fault-tolerant DPDMIS WebForms scraper
 └── .github/
-    └── workflows/daily_sync.yml      # Daily 6:00 AM IST GitHub Actions cron
+    └── workflows/daily_sync.yml      # Twice-daily (10:30 AM & 4:30 PM IST) GitHub Actions cron
 ```
 
 ## Local Testing & Deployment
