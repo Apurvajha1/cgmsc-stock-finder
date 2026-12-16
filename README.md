@@ -1,72 +1,63 @@
-# CGMSC Citizen Terminal v3.0
+# CGMSC Medicine Finder
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0A246A?style=for-the-badge&logo=github)](https://apurvajha1.github.io/cgmsc-stock-finder/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0F766E?style=for-the-badge&logo=github)](https://apurvajha1.github.io/cgmsc-stock-finder/)
 [![Offline First](https://img.shields.io/badge/Mode-Offline_First-166534?style=for-the-badge)](https://apurvajha1.github.io/cgmsc-stock-finder/)
 [![Chhattisgarh](https://img.shields.io/badge/Region-Chhattisgarh_7_Districts-D97706?style=for-the-badge)](https://apurvajha1.github.io/cgmsc-stock-finder/)
 [![Zero Build](https://img.shields.io/badge/Stack-HTML5_CSS3_Vanilla_JS-374151?style=for-the-badge)](https://apurvajha1.github.io/cgmsc-stock-finder/)
 
-> **Open-Source Civic-Tech Utility** for checking **Essential Drug List (EDL)** medicine availability across Chhattisgarh government hospitals, Medical Colleges, CHCs, PHCs, and District Drug Warehouses.
+> **Open-Source Civic Health Portal** for checking **Essential Drug List (EDL)** medicine availability across Chhattisgarh government hospitals, Medical Colleges, CHCs, PHCs, and District Drug Warehouses.
 >
 > **Live Web App:** **https://apurvajha1.github.io/cgmsc-stock-finder/**
 
----
-
 ## Why This Exists
 
-Public hospital medicine stock portals are often heavy, desktop-only, or hard to read on low-bandwidth mobile connections. **CGMSC Citizen Terminal v3.0** turns CGMSCL & DPDMIS open stock snapshots into an ultra-fast, bilingual (**English / हिन्दी**), mobile-first retro terminal that works even offline over `file://`.
+Public hospital medicine stock portals are often heavy, desktop-only, or hard to read on mobile connections. **CGMSC Medicine Finder** turns CGMSCL & DPDMIS open stock snapshots into a clean, fast, bilingual (**English / हिन्दी**), mobile-first web app that works even offline over `file://`.
 
 > **Disclaimer:** This is an **unofficial** citizen utility built for public accessibility using open data concepts from CGMSCL & DPDMIS. It is **not** an official Chhattisgarh Government portal. Always verify critical medicine availability directly at your nearest hospital dispensary counter.
-
----
 
 ## Key Features
 
 | Feature | What It Does |
 | :--- | :--- |
 | **50 Core CGMSC EDL Drugs** | Tracks Fever/Pain, Antibiotics, Respiratory, Diabetes, Hypertension, Maternal/Pediatric, GI, Vitamins (including **Vitamin B-Complex**), & Emergency IVs |
-| **24 Named Govt Facilities** | Covers **7 Districts** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Surguja, Bastar) across Warehouses, Medical Colleges, CHCs, and PHCs |
-| **1-Tap Quick Search Chips** | Instant mobile chips for common OPD searches (`Paracetamol`, `Vitamin B-Complex`, `Azithromycin`, `ORS`, `Metformin`, `Amlodipine`) |
+| **36 Named Govt Health Centers** | Covers **7 Districts** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Surguja, Bastar) across District Hospitals, Medical Colleges, CHCs, PHCs, and Warehouses |
+| **Clear Dual Timestamps** | Shows both **Facility Updated** (when each hospital/center updated its stock) and **Data Published** (when the website snapshot was published) |
+| **1-Tap Quick Search & Pagination** | Popular medicine chips (`Paracetamol`, `Vitamin B-Complex`, `Azithromycin`, `ORS`, `Metformin`, `Amlodipine`) plus 8-card pagination with **Show More** |
 | **Out-of-Stock & Same-Salt Rescue** | Automatically highlights nearest in-district hospitals with stock + in-stock **same-salt therapeutic equivalents** |
-| **Prescription Basket (`[+ SLIP]`)** | Pin 2–6 medicines to rank hospitals by fulfillment count, copy a WhatsApp-ready summary, or print a clean **OPD Availability Slip** |
-| **3 Retro Visual Themes** | **95 Classic**, **Dark CRT Phosphor** (with toggleable scanlines), and **High-Contrast Daylight Paper** for outdoor sunlight |
+| **My Medicine List (`+ My List`)** | Add 2–6 medicines to check which nearby hospital has all of them in stock at once, copy a WhatsApp-ready summary, or print/export CSV |
+| **3 Clean Visual Themes** | **Light**, **Dark**, and **High Contrast** for outdoor sunlight |
 | **Bilingual (`EN \| हिं`)** | Full interface, medicine names, usages, and facility names in English and Hindi |
 | **Daily Automated Sync** | GitHub Actions runs `scripts/update_data.py` daily at **6:00 AM IST** with atomic JSON updates |
-
----
 
 ## Keyboard Shortcuts
 
 | Shortcut | Action |
 | :--- | :--- |
 | `/` or `Ctrl + K` | Focus medicine search bar |
-| `1` – `4` | Switch between the 4 terminal tabs |
+| `1` – `4` | Switch between the 4 main tabs |
 | `Esc` | Close any open modal dialog |
-
----
 
 ## Repository Structure
 
 ```text
 cgmsc-stock-finder/
-├── index.html                        # Semantic HTML5 OS desktop shell
+├── index.html                        # Clean civic health portal HTML5 shell
 ├── README.md                         # Project documentation
 ├── assets/
-│   ├── css/theme.css                 # 3-theme CSS variables, mobile cards & print layout
+│   ├── css/theme.css                 # Light, Dark & High Contrast theme styles + print layout
 │   └── js/
 │       ├── data.js                   # Embedded FALLBACK_DATA + offline/online data engine
-│       ├── audio.js                  # Zero-dependency Web Audio API retro SFX
-│       ├── ui.js                     # XSS-safe DOM renderer, EN/HI i18n, CSV & Print Slip
-│       └── app.js                    # State controller, cascading filters & shortcuts
+│       ├── audio.js                  # Optional Web Audio API UI feedback
+│       ├── ui.js                     # XSS-safe DOM renderer, EN/HI i18n, CSV & Print List
+│       └── app.js                    # State controller, filters, pagination & shortcuts
 ├── data/
-│   ├── cgmsc_data.json               # 7 districts, 24 facilities, 50 EDL drugs
-│   └── sync_log.json                 # Last sync telemetry
+│   ├── cgmsc_data.json               # 7 districts, 36 health centers, 50 EDL drugs (1,731 records)
+│   └── sync_log.json                 # Last sync & publish telemetry
 ├── scripts/
 │   └── update_data.py                # Fault-tolerant DPDMIS WebForms scraper
 └── .github/
     └── workflows/daily_sync.yml      # Daily 6:00 AM IST GitHub Actions cron
 ```
-
----
 
 ## Local Testing & Deployment
 
