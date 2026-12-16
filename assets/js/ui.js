@@ -5,74 +5,70 @@
 
   var I18N = {
     en: {
-      app_title: "CGMSC Citizen Health Portal",
-      label_district: "District",
-      label_facility: "Facility",
-      label_search: "Search Medicine, Salt, or Code",
-      label_quick_search: "Quick:",
-      label_edl_search: "Search EDL Catalog",
-      btn_slip: "OPD Slip",
+      app_title: "CGMSC Medicine Finder",
+      brand_subtitle: "Check free medicines at Chhattisgarh govt hospitals",
+      label_district: "Your District",
+      label_facility: "Hospital / Center",
+      label_search: "What medicine are you looking for?",
+      label_quick_search: "Popular:",
+      label_edl_search: "Search Free Medicine List",
+      btn_slip: "My OPD Slip",
       btn_saved: "★ Saved",
       btn_print: "Print Slip",
       btn_csv: "Export CSV",
-      kpi_medicines: "EDL Medicines Tracked",
-      kpi_facilities: "Facilities Covered",
-      kpi_availability: "In-Stock Availability",
-      kpi_stockouts: "Critical Stock-Outs",
-      tab_1: "Medicine & Stock Finder",
-      tab_2: "EDL Drug Directory",
-      tab_3: "Hospitals & Stock Health",
-      tab_4: "Citizen Guide & Helplines",
-      empty_stock: "No matching medicine inventory records found for the current filters.",
+      tab_1: "Find Medicine",
+      tab_2: "All 50 Free Drugs",
+      tab_3: "Hospitals",
+      tab_4: "Helplines & Help",
+      empty_stock: "No medicines found for your current search or filters.",
       guide_helplines_title: "Chhattisgarh Public Health Helplines",
-      guide_helplines_desc: "Toll-free 24x7 emergency and citizen grievance numbers across all Chhattisgarh districts:",
-      guide_counter_title: "Verifying Free EDL Medicines at Hospital Counters",
-      guide_calc_title: "DPDMIS Pack-to-Unit Calculator",
-      guide_calc_desc: "DPDMIS warehouses report stock in packs/boxes. Tablets & Capsules multiply by 100 units/pack; Syrups, Drops, Injections & IV fluids count 1:1.",
+      guide_helplines_desc: "Tap any number below to call free 24x7:",
+      guide_counter_title: "How to Get Free Medicines at Govt Hospitals",
+      guide_calc_title: "Pack-to-Tablet Calculator",
+      guide_calc_desc: "Government warehouses count tablets & capsules in packs of 100, while syrups, drops, and injections count 1 per bottle/vial.",
       disclaimer_text: "Unofficial Citizen Utility — Built for public accessibility using open data from CGMSCL & DPDMIS. Not an official government portal. Always verify critical medicine availability directly at your nearest government hospital or health center.",
       all_districts: "All Districts (Chhattisgarh)",
-      all_facilities: "All Facilities in District",
-      status_IN_STOCK: "In Stock",
+      all_facilities: "All Hospitals in District",
+      status_IN_STOCK: "Available",
       status_LOW_STOCK: "Low Stock",
       status_OUT_OF_STOCK: "Out of Stock",
-      check_stock_btn: "Check Hospital Stock →",
-      view_inv_btn: "View Facility Inventory →",
-      stock_updated_prefix: "Stock Updated: "
+      check_stock_btn: "Check in Hospitals →",
+      view_inv_btn: "See Medicines →",
+      published_prefix: "Data Published: ",
+      facility_updated_prefix: "Facility Updated: "
     },
     hi: {
-      app_title: "सीजीएमएससी नागरिक स्वास्थ्य पोर्टल",
-      label_district: "जिला",
-      label_facility: "अस्पताल / केंद्र",
-      label_search: "दवा, सॉल्ट या कोड खोजें",
-      label_quick_search: "त्वरित:",
-      label_edl_search: "दवा सूची खोजें",
-      btn_slip: "OPD पर्ची",
+      app_title: "सीजीएमएससी दवा खोजक",
+      brand_subtitle: "छत्तीसगढ़ के सरकारी अस्पतालों में मुफ्त दवाएं जांचें",
+      label_district: "आपका जिला",
+      label_facility: "अस्पताल / स्वास्थ्य केंद्र",
+      label_search: "आपको कौन-सी दवा चाहिए?",
+      label_quick_search: "प्रमुख:",
+      label_edl_search: "मुफ्त दवा सूची खोजें",
+      btn_slip: "मेरी OPD पर्ची",
       btn_saved: "★ सहेजे गए",
       btn_print: "पर्ची प्रिंट",
       btn_csv: "CSV डाउनलोड",
-      kpi_medicines: "कुल EDL दवाएं",
-      kpi_facilities: "शामिल स्वास्थ्य केंद्र",
-      kpi_availability: "उपलब्धता प्रतिशत",
-      kpi_stockouts: "स्टॉक-आउट अलर्ट",
-      tab_1: "दवा और स्टॉक खोजें",
-      tab_2: "आवश्यक दवा सूची (EDL)",
-      tab_3: "अस्पताल व स्टॉक स्वास्थ्य",
-      tab_4: "नागरिक गाइड व हेल्पलाइन",
-      empty_stock: "वर्तमान फ़िल्टर के लिए कोई दवा स्टॉक रिकॉर्ड नहीं मिला।",
+      tab_1: "दवा खोजें",
+      tab_2: "सभी 50 मुफ्त दवाएं",
+      tab_3: "अस्पताल",
+      tab_4: "हेल्पलाइन और मदद",
+      empty_stock: "वर्तमान खोज या फ़िल्टर के लिए कोई दवा नहीं मिली।",
       guide_helplines_title: "छत्तीसगढ़ जन स्वास्थ्य हेल्पलाइन नंबर",
-      guide_helplines_desc: "छत्तीसगढ़ के सभी जिलों में 24x7 टोल-फ्री आपातकालीन और शिकायत नंबर:",
-      guide_counter_title: "अस्पताल काउंटर पर मुफ्त EDL दवा कैसे प्राप्त करें",
-      guide_calc_title: "DPDMIS पैक-से-यूनिट कैलकुलेटर",
-      guide_calc_desc: "DPDMIS में स्टॉक पैक में दर्ज होता है। टैबलेट/कैप्सूल × 100 और सिरप/ड्रॉप/इंजेक्शन × 1 के हिसाब से गिने जाते हैं।",
+      guide_helplines_desc: "24x7 मुफ्त कॉल करने के लिए किसी भी नंबर पर टैप करें:",
+      guide_counter_title: "सरकारी अस्पताल में मुफ्त दवा कैसे प्राप्त करें",
+      guide_calc_title: "पैक-से-टैबलेट कैलकुलेटर",
+      guide_calc_desc: "सरकारी भंडार में टैबलेट/कैप्सूल 100 के पैक में गिने जाते हैं, जबकि सिरप, ड्रॉप और इंजेक्शन 1 बोतल/शीशी के हिसाब से गिने जाते हैं।",
       disclaimer_text: "अनौपचारिक नागरिक उपयोगिता — CGMSCL और DPDMIS के खुले डेटा से जन-सुविधा हेतु निर्मित। यह आधिकारिक सरकारी पोर्टल नहीं है। कृपया नजदीकी सरकारी अस्पताल में स्टॉक की पुष्टि अवश्य करें।",
       all_districts: "सभी जिले (छत्तीसगढ़)",
-      all_facilities: "जिले के सभी स्वास्थ्य केंद्र",
+      all_facilities: "जिले के सभी अस्पताल",
       status_IN_STOCK: "उपलब्ध",
       status_LOW_STOCK: "कम स्टॉक",
       status_OUT_OF_STOCK: "स्टॉक समाप्त",
-      check_stock_btn: "अस्पताल स्टॉक देखें →",
-      view_inv_btn: "केंद्र का स्टॉक देखें →",
-      stock_updated_prefix: "स्टॉक अपडेट: "
+      check_stock_btn: "अस्पतालों में देखें →",
+      view_inv_btn: "दवाएं देखें →",
+      published_prefix: "डेटा प्रकाशित: ",
+      facility_updated_prefix: "अस्पताल अपडेट: "
     }
   };
 
@@ -121,6 +117,12 @@
     } catch (e) {
       return String(isoStr);
     }
+  }
+
+  function getPublishedTimestampRaw() {
+    var syncInfo = CGMSC.Data.getSyncInfo();
+    var meta = CGMSC.Data.getMeta();
+    return (syncInfo && (syncInfo.last_success || syncInfo.last_attempt)) || meta.published_at || meta.last_updated;
   }
 
   function showToast(msg) {
@@ -172,50 +174,6 @@
     if (titleEl) titleEl.textContent = t(lang, "app_title");
   }
 
-  function animateValue(el, target, suffix) {
-    if (!el) return;
-    var endVal = Number(target) || 0;
-    var suf = suffix || "";
-    var startVal = parseInt(el.getAttribute("data-val") || "0", 10);
-    if (isNaN(startVal)) startVal = 0;
-    el.setAttribute("data-val", String(endVal));
-
-    var prefersReduced = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced || startVal === endVal) {
-      el.textContent = formatNumber(endVal) + suf;
-      return;
-    }
-
-    var duration = 280;
-    var startTime = performance.now();
-    function step(now) {
-      var progress = Math.min((now - startTime) / duration, 1);
-      var current = Math.round(startVal + (endVal - startVal) * progress);
-      el.textContent = formatNumber(current) + suf;
-      if (progress < 1) {
-        requestAnimationFrame(step);
-      }
-    }
-    requestAnimationFrame(step);
-  }
-
-  function renderSparkBars(trend) {
-    var arr = Array.isArray(trend) && trend.length > 0 ? trend : [0, 0, 0, 0, 0, 0, 0];
-    var maxVal = Math.max.apply(null, arr.concat([1]));
-    var barsHtml = arr.map(function (v) {
-      var h = Math.max(12, Math.round((v / maxVal) * 100));
-      return '<span class="spark-bar" style="height:' + h + '%" title="' + escapeHtml(v) + ' packs"></span>';
-    }).join("");
-    return '<span class="spark-bars" aria-label="7-day stock trend">' + barsHtml + "</span>";
-  }
-
-  function renderHealthGauge(pct) {
-    var clamped = Math.max(0, Math.min(100, Number(pct) || 0));
-    var filled = Math.round(clamped / 10);
-    var empty = 10 - filled;
-    return "[" + "█".repeat(filled) + "░".repeat(empty) + "] " + clamped + "%";
-  }
-
   function populateDistrictSelect(selectEl, districts, selectedId, lang) {
     if (!selectEl) return;
     var html = '<option value="ALL">' + escapeHtml(t(lang, "all_districts")) + "</option>";
@@ -231,7 +189,7 @@
     if (!selectEl) return;
     var html = '<option value="ALL">' + escapeHtml(t(lang, "all_facilities")) + "</option>";
     facilities.forEach(function (f) {
-      var label = (lang === "hi" ? f.name_hi : f.name_en) + " [" + (TYPE_LABELS[f.type] || f.type) + "]";
+      var label = (lang === "hi" ? f.name_hi : f.name_en) + " (" + (TYPE_LABELS[f.type] || f.type) + ")";
       var sel = f.id === selectedFacilityId ? " selected" : "";
       html += '<option value="' + escapeHtml(f.id) + '"' + sel + ">" + escapeHtml(label) + "</option>";
     });
@@ -246,38 +204,15 @@
       badge.classList.toggle("live", Boolean(isLive));
     }
     if (textEl) {
-      textEl.textContent = isLive ? "Live DPDMIS Sync" : "Cached Snapshot";
+      textEl.textContent = isLive ? "Live Sync" : "Snapshot";
     }
-    if (tsEl && syncInfo) {
-      var rawTs = syncInfo.last_success || syncInfo.last_attempt || (CGMSC.Data.getMeta().last_updated);
-      tsEl.textContent = t(lang || "en", "stock_updated_prefix") + formatIstTimestamp(rawTs);
+    if (tsEl) {
+      tsEl.textContent = t(lang || "en", "published_prefix") + formatIstTimestamp(getPublishedTimestampRaw());
     }
   }
 
-  function renderTicker(rows, lang) {
-    var ticker = document.getElementById("newsTicker");
-    if (!ticker) return;
-    var outItems = rows.filter(function (r) { return r.status === "OUT_OF_STOCK"; }).slice(0, 5);
-    var parts = [
-      lang === "hi"
-        ? "CGMSCL: सभी सरकारी अस्पतालों में EDL जेनेरिक दवाएं 100% निःशुल्क उपलब्ध"
-        : "All Essential Drug List (EDL) generic medicines are 100% free at Govt OPDs"
-    ];
-    outItems.forEach(function (r) {
-      var dName = lang === "hi" ? r.drug.name_hi : r.drug.name_en;
-      var fName = lang === "hi" ? r.facility.name_hi : r.facility.name_en;
-      parts.push("Alert: " + dName + " Out of Stock at " + fName);
-    });
-    parts.push("Helpline: 104 Arogya Seva · 108 Sanjeevani");
-    ticker.innerHTML = "<span>" + escapeHtml(parts.join("  •  ")) + "</span>";
-  }
-
-  function renderKpis(kpis) {
-    animateValue(document.getElementById("kpiMedicines"), kpis.medicinesTracked, "");
-    animateValue(document.getElementById("kpiFacilities"), kpis.facilitiesCovered, "");
-    animateValue(document.getElementById("kpiAvailability"), kpis.availabilityPct, "%");
-    animateValue(document.getElementById("kpiStockouts"), kpis.stockOuts, "");
-  }
+  function renderTicker() {}
+  function renderKpis() {}
 
   function renderRescueBanner(rescueList, lang) {
     var banner = document.getElementById("rescueBanner");
@@ -292,7 +227,7 @@
       var drugName = lang === "hi" ? res.drug.name_hi : res.drug.name_en;
       var altHtml = "";
       if (res.alternatives.length > 0) {
-        altHtml += "<div><strong>" + (lang === "hi" ? "जिले में नजदीकी उपलब्ध केंद्र:" : "Nearest In-District Facilities with Stock:") + "</strong><ul>";
+        altHtml += "<div><strong>" + (lang === "hi" ? "नजदीकी उपलब्ध अस्पताल:" : "Available Nearby in This District:") + "</strong><ul>";
         res.alternatives.forEach(function (a) {
           var fn = lang === "hi" ? a.facility.name_hi : a.facility.name_en;
           altHtml += "<li>" + escapeHtml(fn) + " — <strong>" + formatNumber(a.total_units) + " " + escapeHtml(a.drug.unit_label) + "</strong> (" + escapeHtml(a.facility.distance_km_from_hq) + " km from HQ)</li>";
@@ -301,7 +236,7 @@
       }
       var saltHtml = "";
       if (res.sameSalt.length > 0) {
-        saltHtml += "<div><strong>" + (lang === "hi" ? "समान सॉल्ट विकल्प उपलब्ध (" + escapeHtml(res.drug.salt) + "):" : "Same-Salt Therapeutic Equivalents In Stock (" + escapeHtml(res.drug.salt) + "):") + "</strong><ul>";
+        saltHtml += "<div><strong>" + (lang === "hi" ? "इसी सॉल्ट की दूसरी उपलब्ध दवा (" + escapeHtml(res.drug.salt) + "):" : "Same-Salt Alternative In Stock (" + escapeHtml(res.drug.salt) + "):") + "</strong><ul>";
         res.sameSalt.forEach(function (s) {
           var dn = lang === "hi" ? s.drug.name_hi : s.drug.name_en;
           var fn = lang === "hi" ? s.facility.name_hi : s.facility.name_en;
@@ -309,7 +244,7 @@
         });
         saltHtml += "</ul></div>";
       }
-      return '<div class="rescue-item"><h3>⚠ ' + escapeHtml(drugName) + " — Out of Stock Alternatives</h3>" + altHtml + saltHtml + "</div>";
+      return '<div class="rescue-item"><h3>⚠ ' + escapeHtml(drugName) + " — Out of Stock Nearby</h3>" + altHtml + saltHtml + "</div>";
     }).join("");
 
     banner.innerHTML = blocks;
@@ -317,75 +252,75 @@
   }
 
   function renderStockResults(rows, state) {
-    var tbody = document.getElementById("stockTableBody");
     var cardsContainer = document.getElementById("stockCardsContainer");
+    var summaryBar = document.getElementById("resultsSummaryBar");
     var emptyState = document.getElementById("stockEmptyState");
-    if (!tbody || !cardsContainer || !emptyState) return;
+    if (!cardsContainer || !emptyState) return;
 
     if (rows.length === 0) {
-      tbody.innerHTML = "";
       cardsContainer.innerHTML = "";
+      if (summaryBar) summaryBar.textContent = "";
       emptyState.hidden = false;
       return;
     }
 
     emptyState.hidden = true;
     var lang = state.lang;
-    var syncInfo = CGMSC.Data.getSyncInfo();
-    var updatedLabel = formatIstTimestamp((syncInfo && (syncInfo.last_success || syncInfo.last_attempt)) || CGMSC.Data.getMeta().last_updated);
+    var publishedLabel = formatIstTimestamp(getPublishedTimestampRaw());
+    var maxRender = 60;
+    var sliced = rows.slice(0, maxRender);
+
+    if (summaryBar) {
+      summaryBar.textContent = (lang === "hi" ? "दिखाए जा रहे परिणाम: " : "Showing ") + sliced.length + (rows.length > maxRender ? " of " + rows.length : "") + (lang === "hi" ? " दवा रिकॉर्ड" : " medicine results");
+    }
 
     var basketSet = {};
     state.basket.forEach(function (c) { basketSet[c] = true; });
     var watchSet = {};
     state.watchlist.forEach(function (w) { watchSet[w] = true; });
 
-    var maxRender = 150;
-    var sliced = rows.slice(0, maxRender);
-
-    var trHtml = "";
     var cardHtml = "";
 
     sliced.forEach(function (r, idx) {
       var drugName = lang === "hi" ? r.drug.name_hi : r.drug.name_en;
+      var usageText = lang === "hi" ? r.drug.usage_hi : r.drug.usage_en;
       var facName = lang === "hi" ? r.facility.name_hi : r.facility.name_en;
       var typeLabel = TYPE_LABELS[r.facility.type] || r.facility.type;
       var typeClass = "type-badge type-" + r.facility.type;
       var statusText = t(lang, "status_" + r.status);
-      var stockText = formatNumber(r.total_units) + " " + r.drug.unit_label + " (" + formatNumber(r.qty_packs) + " Packs)";
+      var stockText = r.status === "OUT_OF_STOCK"
+        ? (lang === "hi" ? "0 उपलब्ध" : "0 left")
+        : formatNumber(r.total_units) + " " + r.drug.unit_label;
+
+      var facUpdatedLabel = formatIstTimestamp(r.facility.last_updated_at || getPublishedTimestampRaw());
       var inBasket = Boolean(basketSet[r.edl_code]);
       var watchKey = r.facility_id + "::" + r.edl_code;
       var inWatch = Boolean(watchSet[watchKey]);
-      var sharePayload = drugName + " (" + r.edl_code + ") — " + statusText + " (" + stockText + ") @ " + facName + " [Updated: " + updatedLabel + "]";
-      var delay = Math.min(idx * 10, 200);
+      var sharePayload = drugName + " — " + statusText + " (" + stockText + ") at " + facName + "\nFacility Updated: " + facUpdatedLabel + "\nData Published: " + publishedLabel;
+      var delay = Math.min(idx * 10, 180);
 
-      trHtml += '<tr style="animation-delay:' + delay + 'ms">' +
-        '<td><strong>' + escapeHtml(drugName) + '</strong><br><small class="card-subtitle">' + escapeHtml(r.edl_code) + " · " + escapeHtml(r.drug.dosage_form) + "</small></td>" +
-        '<td><span class="salt-tag">' + escapeHtml(r.drug.salt) + "</span></td>" +
-        "<td>" + escapeHtml(facName) + '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + '</span><br><small class="card-subtitle">' + escapeHtml(r.facility.block) + " · Updated " + escapeHtml(updatedLabel) + "</small></td>" +
-        '<td class="num-col"><strong>' + escapeHtml(stockText) + "</strong></td>" +
-        "<td>" + renderSparkBars(r.trend_7d) + "</td>" +
-        '<td><span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span></td>" +
-        '<td><div class="row-actions">' +
-          '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '" title="Pin to OPD Slip">' + (inBasket ? "✓ Slip" : "+ Slip") + "</button>" +
-          '<button type="button" class="btn btn-secondary btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '" title="Save to Watchlist">' + (inWatch ? "★" : "☆") + "</button>" +
-          '<button type="button" class="btn btn-secondary btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '" title="Copy stock info">📋</button>' +
-        "</div></td>" +
-      "</tr>";
-
-      cardHtml += '<article class="stock-mobile-card" style="animation-delay:' + delay + 'ms">' +
-        '<div class="card-header"><div><strong>' + escapeHtml(drugName) + '</strong><div class="card-subtitle">' + escapeHtml(r.edl_code) + " · " + escapeHtml(r.drug.salt) + '</div></div><span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span></div>" +
-        '<div>' + escapeHtml(facName) + '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span></div>" +
-        '<div class="card-header"><span><strong>' + escapeHtml(stockText) + "</strong></span>" + renderSparkBars(r.trend_7d) + "</div>" +
-        '<div class="card-subtitle">Updated: ' + escapeHtml(updatedLabel) + "</div>" +
+      cardHtml += '<article class="medicine-card" style="animation-delay:' + delay + 'ms">' +
+        '<div class="card-header">' +
+          '<div><h3 class="card-title">' + escapeHtml(drugName) + '</h3><div class="card-subtitle">' + escapeHtml(r.drug.salt) + " · " + escapeHtml(r.edl_code) + "</div></div>" +
+          '<span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span>" +
+        "</div>" +
+        '<p class="card-usage">' + escapeHtml(usageText) + "</p>" +
+        '<div class="card-hospital-box">' +
+          '<div><strong>' + escapeHtml(facName) + '</strong><span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + '</span><div class="card-subtitle">' + escapeHtml(r.facility.opd_hours) + "</div></div>" +
+          '<div class="card-qty">' + escapeHtml(stockText) + "</div>" +
+        "</div>" +
+        '<div class="card-timestamps">' +
+          "<span><strong>" + escapeHtml(t(lang, "facility_updated_prefix")) + "</strong>" + escapeHtml(facUpdatedLabel) + "</span>" +
+          "<span><strong>" + escapeHtml(t(lang, "published_prefix")) + "</strong>" + escapeHtml(publishedLabel) + "</span>" +
+        "</div>" +
         '<div class="row-actions">' +
-          '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ In Slip" : "+ Slip") + "</button>" +
+          '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ In Slip" : "+ Add to Slip") + "</button>" +
           '<button type="button" class="btn btn-secondary btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '">' + (inWatch ? "★ Saved" : "☆ Save") + "</button>" +
-          '<button type="button" class="btn btn-secondary btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '">📋 Copy</button>' +
+          '<button type="button" class="btn btn-secondary btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '">📋 Share</button>' +
         "</div>" +
       "</article>";
     });
 
-    tbody.innerHTML = trHtml;
     cardsContainer.innerHTML = cardHtml;
   }
 
@@ -413,7 +348,7 @@
     });
 
     if (filtered.length === 0) {
-      gridEl.innerHTML = '<div class="empty-state">No EDL medicines match your filter.</div>';
+      gridEl.innerHTML = '<div class="empty-state">No medicines match your search.</div>';
       return;
     }
 
@@ -422,12 +357,12 @@
       var usage = lang === "hi" ? d.usage_hi : d.usage_en;
       return '<article class="edl-card">' +
         '<div class="card-header">' +
-          '<div><h3 class="card-title">' + escapeHtml(name) + '</h3><div class="card-subtitle">' + escapeHtml(d.code) + " · " + escapeHtml(d.dosage_form) + "</div></div>" +
+          '<div><h3 class="card-title">' + escapeHtml(name) + '</h3><div class="card-subtitle">' + escapeHtml(d.dosage_form) + " · " + escapeHtml(d.code) + "</div></div>" +
           '<span class="salt-tag">' + escapeHtml(d.category) + "</span>" +
         "</div>" +
-        '<div><strong>Salt:</strong> <span class="salt-tag">' + escapeHtml(d.salt) + "</span></div>" +
         "<p style='margin:0'>" + escapeHtml(usage) + "</p>" +
-        '<small class="card-subtitle"><strong>Note:</strong> ' + escapeHtml(d.caution_en) + "</small>" +
+        '<div class="card-subtitle"><strong>Generic Salt:</strong> ' + escapeHtml(d.salt) + "</div>" +
+        '<small class="card-subtitle"><strong>Advice:</strong> ' + escapeHtml(d.caution_en) + "</small>" +
         '<div><button type="button" class="btn btn-primary btn-sm" data-action="jump-drug" data-code="' + escapeHtml(d.code) + '">' + escapeHtml(t(lang, "check_stock_btn")) + "</button></div>" +
       "</article>";
     }).join("");
@@ -438,11 +373,10 @@
     var summaryEl = document.getElementById("facilityDirectorySummary");
     if (!gridEl) return;
 
-    var syncInfo = CGMSC.Data.getSyncInfo();
-    var updatedLabel = formatIstTimestamp((syncInfo && (syncInfo.last_success || syncInfo.last_attempt)) || CGMSC.Data.getMeta().last_updated);
+    var publishedLabel = formatIstTimestamp(getPublishedTimestampRaw());
 
     if (summaryEl) {
-      summaryEl.textContent = (lang === "hi" ? "कुल प्रदर्शित स्वास्थ्य केंद्र: " : "Showing tracked public health facilities: ") + statsList.length + " · Stock Updated: " + updatedLabel;
+      summaryEl.textContent = (lang === "hi" ? "अस्पताल और केंद्र: " : "Hospitals & Health Centers: ") + statsList.length + " · " + t(lang, "published_prefix") + publishedLabel;
     }
 
     gridEl.innerHTML = statsList.map(function (st) {
@@ -450,14 +384,20 @@
       var name = lang === "hi" ? fac.name_hi : fac.name_en;
       var typeLabel = TYPE_LABELS[fac.type] || fac.type;
       var typeClass = "type-badge type-" + fac.type;
+      var facUpdatedLabel = formatIstTimestamp(fac.last_updated_at || getPublishedTimestampRaw());
+
       return '<article class="facility-card">' +
         '<div class="card-header">' +
           '<div><h3 class="card-title">' + escapeHtml(name) + '</h3><div class="card-subtitle">Block: ' + escapeHtml(fac.block) + " · " + escapeHtml(fac.distance_km_from_hq) + " km from HQ</div></div>" +
           '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span>" +
         "</div>" +
         '<div class="card-subtitle"><strong>OPD Hours:</strong> ' + escapeHtml(fac.opd_hours) + "</div>" +
-        '<div class="health-gauge">Stock Health: ' + escapeHtml(renderHealthGauge(st.healthPct)) + "</div>" +
-        '<div class="card-subtitle">Tracked: <strong>' + st.totalTracked + "</strong> · In Stock: <strong>" + st.inStock + "</strong> · Low: <strong>" + st.lowStock + "</strong> · Out: <strong>" + st.outStock + "</strong></div>" +
+        '<div><div class="card-subtitle" style="margin-bottom:4px"><strong>' + st.healthPct + "%</strong> medicines in stock (" + (st.inStock + st.lowStock) + " of " + st.totalTracked + ')</div>' +
+        '<div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:' + st.healthPct + '%"></div></div></div>' +
+        '<div class="card-timestamps">' +
+          "<span><strong>" + escapeHtml(t(lang, "facility_updated_prefix")) + "</strong>" + escapeHtml(facUpdatedLabel) + "</span>" +
+          "<span><strong>" + escapeHtml(t(lang, "published_prefix")) + "</strong>" + escapeHtml(publishedLabel) + "</span>" +
+        "</div>" +
         '<div><button type="button" class="btn btn-primary btn-sm" data-action="jump-facility" data-facility="' + escapeHtml(fac.id) + '">' + escapeHtml(t(lang, "view_inv_btn")) + "</button></div>" +
       "</article>";
     }).join("");
@@ -467,11 +407,11 @@
     var body = document.getElementById("basketModalBody");
     if (!body) return;
     if (!basketCodes || basketCodes.length === 0) {
-      body.innerHTML = '<p>Your OPD Slip is empty. Click <strong>+ Slip</strong> on any medicine in Tab 1 to check multi-medicine availability at nearby hospitals.</p>';
+      body.innerHTML = '<p>Your OPD Slip is empty. Tap <strong>+ Add to Slip</strong> on any medicine to check which hospital has all your medicines in stock.</p>';
       return;
     }
 
-    var pinnedHtml = "<div style='margin-bottom:10px'><strong>Pinned Medicines (" + basketCodes.length + "):</strong><div style='display:flex;flex-wrap:wrap;gap:6px;margin-top:6px'>";
+    var pinnedHtml = "<div style='margin-bottom:10px'><strong>Your Medicines (" + basketCodes.length + "):</strong><div style='display:flex;flex-wrap:wrap;gap:6px;margin-top:6px'>";
     basketCodes.forEach(function (code) {
       var drug = CGMSC.Data.getEdlByCode(code);
       var label = drug ? (lang === "hi" ? drug.name_hi : drug.name_en) : code;
@@ -488,18 +428,18 @@
       }).join(", ");
       return '<div class="rank-card' + (isFull ? " rank-card-perfect" : "") + '">' +
         '<div><strong>' + r.availableCount + "/" + r.totalRequested + " Medicines Available</strong> at " + escapeHtml(facName) + ' <span class="type-badge type-' + escapeHtml(r.facility.type) + '">' + escapeHtml(TYPE_LABELS[r.facility.type] || r.facility.type) + "</span></div>" +
-        (missingNames ? '<div class="card-subtitle">Missing: ' + escapeHtml(missingNames) + "</div>" : '<div class="card-subtitle" style="color:var(--status-ok-fg)">✓ All pinned medicines available at this facility</div>') +
+        (missingNames ? '<div class="card-subtitle">Missing: ' + escapeHtml(missingNames) + "</div>" : '<div class="card-subtitle" style="color:var(--status-ok-fg)">✓ All your medicines are available here</div>') +
       "</div>";
     }).join("");
 
-    body.innerHTML = pinnedHtml + "<h4>Hospital &amp; CHC Ranking</h4>" + rankHtml;
+    body.innerHTML = pinnedHtml + "<h4>Best Hospitals Nearby</h4>" + rankHtml;
   }
 
   function buildBasketShareText(districtId, basketCodes, lang) {
     if (!basketCodes || basketCodes.length === 0) return "";
     var ranked = CGMSC.Data.rankFacilitiesForBasket(districtId, basketCodes);
     var top = ranked[0];
-    var lines = ["CGMSC Citizen Health Portal — OPD Slip Check (" + basketCodes.length + " medicines)"];
+    var lines = ["CGMSC Medicine Finder — OPD Slip (" + basketCodes.length + " medicines)"];
     basketCodes.forEach(function (c) {
       var d = CGMSC.Data.getEdlByCode(c);
       lines.push("• " + (d ? (lang === "hi" ? d.name_hi : d.name_en) : c));
@@ -507,6 +447,7 @@
     if (top) {
       lines.push("Best Match: " + top.facility.name_en + " (" + top.availableCount + "/" + top.totalRequested + " available)");
     }
+    lines.push("Data Published: " + formatIstTimestamp(getPublishedTimestampRaw()));
     return lines.join("\n");
   }
 
@@ -514,7 +455,7 @@
     var body = document.getElementById("watchlistModalBody");
     if (!body) return;
     if (!watchlistKeys || watchlistKeys.length === 0) {
-      body.innerHTML = "<p>No saved watchlist items yet. Click <strong>☆</strong> on any medicine row to bookmark it for quick daily checks.</p>";
+      body.innerHTML = "<p>No saved medicines yet. Tap <strong>☆ Save</strong> on any medicine card to bookmark it here.</p>";
       return;
     }
 
@@ -544,8 +485,7 @@
     if (!sec) return;
     var dist = districtId === "ALL" ? { name_en: "All Chhattisgarh Districts" } : CGMSC.Data.getDistrictById(districtId);
     var distLabel = dist ? dist.name_en : districtId;
-    var syncInfo = CGMSC.Data.getSyncInfo();
-    var stockUpdated = formatIstTimestamp((syncInfo && (syncInfo.last_success || syncInfo.last_attempt)) || CGMSC.Data.getMeta().last_updated);
+    var publishedLabel = formatIstTimestamp(getPublishedTimestampRaw());
 
     var rowsToPrint = [];
     if (basketCodes && basketCodes.length > 0) {
@@ -558,17 +498,18 @@
     }
 
     var trs = rowsToPrint.map(function (r) {
-      return "<tr><td>" + escapeHtml(r.edl_code) + "</td><td>" + escapeHtml(lang === "hi" ? r.drug.name_hi : r.drug.name_en) + "</td><td>" + escapeHtml(r.drug.salt) + "</td><td>" + escapeHtml(r.facility.name_en) + "</td><td>" + formatNumber(r.total_units) + " " + escapeHtml(r.drug.unit_label) + "</td><td>" + escapeHtml(r.status) + "</td></tr>";
+      var facUpd = formatIstTimestamp(r.facility.last_updated_at || getPublishedTimestampRaw());
+      return "<tr><td>" + escapeHtml(lang === "hi" ? r.drug.name_hi : r.drug.name_en) + "</td><td>" + escapeHtml(r.facility.name_en) + "</td><td>" + formatNumber(r.total_units) + " " + escapeHtml(r.drug.unit_label) + "</td><td>" + escapeHtml(t(lang, "status_" + r.status)) + "</td><td>" + escapeHtml(facUpd) + "</td></tr>";
     }).join("");
 
-    sec.innerHTML = "<h1>CGMSC Citizen Health Portal — OPD Medicine Availability Slip</h1>" +
-      "<p><strong>District:</strong> " + escapeHtml(distLabel) + " · <strong>Stock Updated:</strong> " + escapeHtml(stockUpdated) + " · <strong>Printed:</strong> " + escapeHtml(new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })) + " IST</p>" +
-      "<table><thead><tr><th>EDL</th><th>Medicine</th><th>Salt</th><th>Facility</th><th>Stock</th><th>Status</th></tr></thead><tbody>" + trs + "</tbody></table>" +
+    sec.innerHTML = "<h1>CGMSC Medicine Finder — OPD Availability Slip</h1>" +
+      "<p><strong>District:</strong> " + escapeHtml(distLabel) + " · <strong>Data Published:</strong> " + escapeHtml(publishedLabel) + " · <strong>Printed:</strong> " + escapeHtml(new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })) + " IST</p>" +
+      "<table><thead><tr><th>Medicine</th><th>Hospital / Center</th><th>Available Stock</th><th>Status</th><th>Facility Updated</th></tr></thead><tbody>" + trs + "</tbody></table>" +
       "<p><small>Unofficial Citizen Utility using open CGMSCL / DPDMIS data. Verify critical stock at hospital OPD counter.</small></p>";
   }
 
   function exportCsv(rows) {
-    var headers = ["EDL_Code", "Medicine_EN", "Medicine_HI", "Active_Salt", "Facility_ID", "Facility_Name", "Facility_Type", "District", "Qty_Packs", "Converted_Units", "Unit_Label", "Status"];
+    var headers = ["EDL_Code", "Medicine_EN", "Medicine_HI", "Active_Salt", "Facility_ID", "Facility_Name", "Facility_Type", "District", "Qty_Packs", "Converted_Units", "Unit_Label", "Status", "Facility_Updated_IST"];
     var csvLines = [headers.join(",")];
     rows.forEach(function (r) {
       var line = [
@@ -583,7 +524,8 @@
         r.qty_packs,
         r.total_units,
         r.drug.unit_label,
-        r.status
+        r.status,
+        formatIstTimestamp(r.facility.last_updated_at || getPublishedTimestampRaw())
       ].map(function (cell) {
         return '"' + String(cell === null || cell === undefined ? "" : cell).replace(/"/g, '""') + '"';
       });
@@ -593,7 +535,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement("a");
     a.href = url;
-    a.download = "cgmsc_stock_snapshot.csv";
+    a.download = "cgmsc_medicine_stock.csv";
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

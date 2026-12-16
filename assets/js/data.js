@@ -5,9 +5,10 @@
 
   var FALLBACK_DATA = {
   "meta": {
-    "app_name": "CGMSC Citizen Terminal v3.0",
+    "app_name": "CGMSC Medicine Finder",
     "source": "CGMSCL / DPDMIS Open Snapshot",
     "last_updated": "2026-12-16T06:00:00+05:30",
+    "published_at": "2026-12-16T14:15:00+05:30",
     "total_edl": 50,
     "total_facilities": 24,
     "total_records": 1171
@@ -58,7 +59,8 @@
       "type": "WAREHOUSE",
       "block": "Korba",
       "distance_km_from_hq": 2,
-      "opd_hours": "10:00–17:00 (24x7 Dispatch)"
+      "opd_hours": "10:00–17:00 (24x7 Dispatch)",
+      "last_updated_at": "2026-12-16T08:15:00+05:30"
     },
     {
       "id": "KOR-DH-01",
@@ -68,7 +70,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Korba",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00, 17:00–19:00"
+      "opd_hours": "09:00–14:00, 17:00–19:00",
+      "last_updated_at": "2026-12-16T11:20:00+05:30"
     },
     {
       "id": "KOR-CHC-01",
@@ -78,7 +81,8 @@
       "type": "CHC",
       "block": "Katghora",
       "distance_km_from_hq": 28,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:40:00+05:30"
     },
     {
       "id": "KOR-CHC-02",
@@ -88,7 +92,8 @@
       "type": "CHC",
       "block": "Pali",
       "distance_km_from_hq": 44,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:55:00+05:30"
     },
     {
       "id": "KOR-PHC-01",
@@ -98,7 +103,8 @@
       "type": "PHC",
       "block": "Katghora",
       "distance_km_from_hq": 18,
-      "opd_hours": "09:00–14:00"
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T10:15:00+05:30"
     },
     {
       "id": "KOR-PHC-02",
@@ -108,7 +114,8 @@
       "type": "PHC",
       "block": "Katghora",
       "distance_km_from_hq": 24,
-      "opd_hours": "09:00–14:00"
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T09:30:00+05:30"
     },
     {
       "id": "RPR-DDW-01",
@@ -118,7 +125,8 @@
       "type": "WAREHOUSE",
       "block": "Raipur",
       "distance_km_from_hq": 5,
-      "opd_hours": "10:00–17:00 (24x7 Dispatch)"
+      "opd_hours": "10:00–17:00 (24x7 Dispatch)",
+      "last_updated_at": "2026-12-16T08:00:00+05:30"
     },
     {
       "id": "RPR-MC-01",
@@ -128,7 +136,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Raipur",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T11:45:00+05:30"
     },
     {
       "id": "RPR-CHC-01",
@@ -138,7 +147,8 @@
       "type": "CHC",
       "block": "Abhanpur",
       "distance_km_from_hq": 28,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:05:00+05:30"
     },
     {
       "id": "RPR-PHC-01",
@@ -148,7 +158,8 @@
       "type": "PHC",
       "block": "Dharsiwa",
       "distance_km_from_hq": 15,
-      "opd_hours": "09:00–14:00"
+      "opd_hours": "09:00–14:00",
+      "last_updated_at": "2026-12-16T09:20:00+05:30"
     },
     {
       "id": "BSP-DDW-01",
@@ -158,7 +169,8 @@
       "type": "WAREHOUSE",
       "block": "Bilaspur",
       "distance_km_from_hq": 4,
-      "opd_hours": "10:00–17:00"
+      "opd_hours": "10:00–17:00",
+      "last_updated_at": "2026-12-16T08:30:00+05:30"
     },
     {
       "id": "BSP-MC-01",
@@ -168,7 +180,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Bilaspur",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T11:10:00+05:30"
     },
     {
       "id": "BSP-CHC-01",
@@ -178,7 +191,8 @@
       "type": "CHC",
       "block": "Takhatpur",
       "distance_km_from_hq": 29,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:25:00+05:30"
     },
     {
       "id": "DRG-DDW-01",
@@ -188,7 +202,8 @@
       "type": "WAREHOUSE",
       "block": "Durg",
       "distance_km_from_hq": 3,
-      "opd_hours": "10:00–17:00"
+      "opd_hours": "10:00–17:00",
+      "last_updated_at": "2026-12-16T08:45:00+05:30"
     },
     {
       "id": "DRG-DH-01",
@@ -198,7 +213,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Durg",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00, 17:00–19:00"
+      "opd_hours": "09:00–14:00, 17:00–19:00",
+      "last_updated_at": "2026-12-16T11:05:00+05:30"
     },
     {
       "id": "DRG-CHC-01",
@@ -208,7 +224,8 @@
       "type": "CHC",
       "block": "Patan",
       "distance_km_from_hq": 32,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:50:00+05:30"
     },
     {
       "id": "RJN-DDW-01",
@@ -218,7 +235,8 @@
       "type": "WAREHOUSE",
       "block": "Rajnandgaon",
       "distance_km_from_hq": 4,
-      "opd_hours": "10:00–17:00"
+      "opd_hours": "10:00–17:00",
+      "last_updated_at": "2026-12-16T08:20:00+05:30"
     },
     {
       "id": "RJN-MC-01",
@@ -228,7 +246,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Rajnandgaon",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T11:00:00+05:30"
     },
     {
       "id": "RJN-CHC-01",
@@ -238,7 +257,8 @@
       "type": "CHC",
       "block": "Dongargarh",
       "distance_km_from_hq": 36,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:10:00+05:30"
     },
     {
       "id": "SRG-DDW-01",
@@ -248,7 +268,8 @@
       "type": "WAREHOUSE",
       "block": "Ambikapur",
       "distance_km_from_hq": 3,
-      "opd_hours": "10:00–17:00"
+      "opd_hours": "10:00–17:00",
+      "last_updated_at": "2026-12-16T08:10:00+05:30"
     },
     {
       "id": "SRG-MC-01",
@@ -258,7 +279,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Ambikapur",
       "distance_km_from_hq": 0,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T10:55:00+05:30"
     },
     {
       "id": "SRG-CHC-01",
@@ -268,7 +290,8 @@
       "type": "CHC",
       "block": "Sitapur",
       "distance_km_from_hq": 56,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T09:40:00+05:30"
     },
     {
       "id": "BST-DDW-01",
@@ -278,7 +301,8 @@
       "type": "WAREHOUSE",
       "block": "Jagdalpur",
       "distance_km_from_hq": 4,
-      "opd_hours": "10:00–17:00"
+      "opd_hours": "10:00–17:00",
+      "last_updated_at": "2026-12-16T08:05:00+05:30"
     },
     {
       "id": "BST-MC-01",
@@ -288,7 +312,8 @@
       "type": "DIST_HOSPITAL",
       "block": "Jagdalpur",
       "distance_km_from_hq": 10,
-      "opd_hours": "09:00–14:00 (24x7 Emergency)"
+      "opd_hours": "09:00–14:00 (24x7 Emergency)",
+      "last_updated_at": "2026-12-16T11:15:00+05:30"
     }
   ],
   "edl": [

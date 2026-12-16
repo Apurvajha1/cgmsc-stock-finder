@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CGMSC Citizen Portal — Unofficial offline-first public health dashboard visualizing Essential Drug List (EDL) medicine stock across Chhattisgarh government hospitals.">
-  <title>CGMSC Citizen Portal — Chhattisgarh EDL &amp; Medicine Stock</title>
+  <meta name="description" content="CGMSC Medicine Finder — Simple, offline-first guide to check free Essential Drug List (EDL) medicine availability at Chhattisgarh government hospitals.">
+  <title>CGMSC Medicine Finder — Free Govt Hospital Medicines</title>
   <link rel="stylesheet" href="assets/css/theme.css">
   <script defer src="assets/js/data.js"></script>
   <script defer src="assets/js/audio.js"></script>
@@ -14,7 +14,7 @@
 <body>
   <div class="app-shell">
     <main class="app-container" id="mainWindow">
-      <!-- Top Header Bar -->
+      <!-- Clean Header -->
       <header class="app-header">
         <div class="header-brand">
           <div class="brand-logo" aria-hidden="true">
@@ -24,47 +24,42 @@
             </svg>
           </div>
           <div>
-            <h1 class="brand-title" id="appTitleText">CGMSC Citizen Health Portal</h1>
-            <p class="brand-subtitle">Chhattisgarh Essential Drug List (EDL) Availability</p>
+            <h1 class="brand-title" id="appTitleText">CGMSC Medicine Finder</h1>
+            <p class="brand-subtitle" data-i18n="brand_subtitle">Check free medicines at Chhattisgarh govt hospitals</p>
           </div>
         </div>
 
         <div class="header-controls">
-          <span class="clock-pill" id="istClock" aria-label="IST Clock">--:--:-- IST</span>
           <button type="button" class="btn btn-ghost btn-sm" id="langToggleBtn" title="Switch Language (English / हिन्दी)" aria-label="Toggle Language">EN | हिं</button>
           <select class="select select-sm" id="themeSelect" aria-label="Visual Theme Mode">
-            <option value="modern">Civic Light</option>
-            <option value="dark">Midnight Dark</option>
-            <option value="paper">Daylight High-Contrast</option>
+            <option value="modern">Light</option>
+            <option value="dark">Dark</option>
+            <option value="paper">High Contrast</option>
           </select>
           <button type="button" class="btn btn-ghost btn-sm" id="audioToggleBtn" aria-pressed="false" title="Toggle UI Sounds">Sound: Off</button>
         </div>
       </header>
 
-      <!-- Live Sync & Stock Update Timestamp Ribbon -->
-      <section class="status-ribbon" aria-label="Stock Update Status and Advisories">
+      <!-- Clear Publish & Sync Status Bar -->
+      <section class="status-ribbon" aria-label="Data Publish Time">
         <div class="sync-badge" id="syncStatusBadge">
           <span class="led-dot" id="syncLed" aria-hidden="true"></span>
-          <span id="syncStatusText">Cached Snapshot</span>
+          <span id="syncStatusText">Snapshot</span>
         </div>
-        <div class="sync-timestamp" id="lastSyncedLabel">Stock Updated: --</div>
-        <div class="ticker-wrap" tabindex="0" aria-label="Public Health Advisories">
-          <div class="ticker-track" id="newsTicker">
-            <span>All CGMSC Essential Drug List (EDL) generic medicines are 100% free at Govt OPDs · Helpline 104</span>
-          </div>
-        </div>
+        <div class="sync-timestamp" id="lastSyncedLabel">Data Published: --</div>
+        <span class="clock-text" id="istClock" aria-label="Current Time IST">--:-- IST</span>
       </section>
 
-      <!-- Persistent Control Bar -->
+      <!-- Simple District & Slip Bar -->
       <section class="control-bar" aria-label="District and OPD Slip Controls">
         <div class="control-group control-district">
-          <label for="globalDistrictSelect" class="control-label" data-i18n="label_district">District</label>
+          <label for="globalDistrictSelect" class="control-label" data-i18n="label_district">Your District</label>
           <select id="globalDistrictSelect" class="select"></select>
         </div>
 
         <div class="control-actions">
           <button type="button" class="btn btn-primary" id="basketBtn">
-            <span data-i18n="btn_slip">OPD Slip</span> (<span id="basketCount">0</span>)
+            <span data-i18n="btn_slip">My OPD Slip</span> (<span id="basketCount">0</span>)
           </button>
           <button type="button" class="btn btn-secondary" id="watchlistBtn">
             <span data-i18n="btn_saved">★ Saved</span> (<span id="watchlistCount">0</span>)
@@ -74,64 +69,44 @@
         </div>
       </section>
 
-      <!-- 4 Animated KPI Cards -->
-      <section class="kpi-grid" aria-label="District Key Metrics">
-        <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_medicines">EDL Medicines Tracked</div>
-          <div class="kpi-value" id="kpiMedicines">0</div>
-        </article>
-        <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_facilities">Facilities Covered</div>
-          <div class="kpi-value" id="kpiFacilities">0</div>
-        </article>
-        <article class="kpi-card">
-          <div class="kpi-label" data-i18n="kpi_availability">In-Stock Availability</div>
-          <div class="kpi-value" id="kpiAvailability">0%</div>
-        </article>
-        <article class="kpi-card kpi-alert">
-          <div class="kpi-label" data-i18n="kpi_stockouts">Critical Stock-Outs</div>
-          <div class="kpi-value" id="kpiStockouts">0</div>
-        </article>
-      </section>
-
-      <!-- 4 Navigation Tabs -->
-      <nav class="nav-tabs" role="tablist" aria-label="Portal Sections">
+      <!-- Simple 4 Tabs -->
+      <nav class="nav-tabs" role="tablist" aria-label="Main Sections">
         <button type="button" class="nav-tab active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-tab="1">
-          <span data-i18n="tab_1">Medicine &amp; Stock Finder</span>
+          <span data-i18n="tab_1">Find Medicine</span>
         </button>
         <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-tab="2">
-          <span data-i18n="tab_2">EDL Drug Directory</span>
+          <span data-i18n="tab_2">All 50 Free Drugs</span>
         </button>
         <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-tab="3">
-          <span data-i18n="tab_3">Hospitals &amp; Stock Health</span>
+          <span data-i18n="tab_3">Hospitals</span>
         </button>
         <button type="button" class="nav-tab" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-tab="4">
-          <span data-i18n="tab_4">Citizen Guide &amp; Helplines</span>
+          <span data-i18n="tab_4">Helplines &amp; Help</span>
         </button>
       </nav>
 
       <!-- Tab Panels Container -->
       <div class="tab-content-area">
-        <!-- TAB 1: MEDICINE & HOSPITAL STOCK FINDER -->
+        <!-- TAB 1: FIND MEDICINE -->
         <section id="panel-1" class="tab-panel active" role="tabpanel" aria-labelledby="tab-1">
           <div class="filter-toolbar">
             <div class="filter-row">
-              <div class="filter-field">
-                <label for="facilityFilterSelect" class="control-label" data-i18n="label_facility">Facility</label>
-                <select id="facilityFilterSelect" class="select"></select>
-              </div>
               <div class="filter-field filter-search">
-                <label for="stockSearchInput" class="control-label" data-i18n="label_search">Search Medicine, Salt, or Code</label>
+                <label for="stockSearchInput" class="control-label" data-i18n="label_search">What medicine are you looking for?</label>
                 <div class="search-input-wrap">
-                  <input type="search" id="stockSearchInput" class="input" placeholder="e.g. Paracetamol, Vitamin B-Complex, Salt, or EDL-001 (Press /)" autocomplete="off">
-                  <button type="button" class="btn btn-secondary btn-sm" id="clearSearchBtn" title="Clear search">✕</button>
+                  <input type="search" id="stockSearchInput" class="input input-lg" placeholder="Type medicine name (e.g. Paracetamol, Vitamin B-Complex, Fever, Sugar)..." autocomplete="off">
+                  <button type="button" class="btn btn-secondary" id="clearSearchBtn" title="Clear search">✕</button>
                 </div>
+              </div>
+              <div class="filter-field">
+                <label for="facilityFilterSelect" class="control-label" data-i18n="label_facility">Hospital / Center</label>
+                <select id="facilityFilterSelect" class="select"></select>
               </div>
             </div>
 
-            <!-- 1-Tap Quick Search Chips -->
-            <div class="quick-chips-row" aria-label="Quick medicine searches">
-              <span class="quick-chips-label" data-i18n="label_quick_search">Quick:</span>
+            <!-- 1-Tap Popular Medicines -->
+            <div class="quick-chips-row" aria-label="Popular medicines">
+              <span class="quick-chips-label" data-i18n="label_quick_search">Popular:</span>
               <button type="button" class="quick-chip" data-quick-search="Paracetamol">Paracetamol</button>
               <button type="button" class="quick-chip" data-quick-search="Vitamin B-Complex">Vitamin B-Complex</button>
               <button type="button" class="quick-chip" data-quick-search="Azithromycin">Azithromycin</button>
@@ -143,16 +118,16 @@
             </div>
 
             <div class="filter-pills-split">
-              <div class="status-pills" id="statusFilterPills" role="group" aria-label="Filter by Stock Status">
+              <div class="status-pills" id="statusFilterPills" role="group" aria-label="Filter by Availability">
                 <button type="button" class="pill-btn active" data-status="ALL">All (<span id="countAll">0</span>)</button>
-                <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">In Stock (<span id="countInStock">0</span>)</button>
+                <button type="button" class="pill-btn pill-ok" data-status="IN_STOCK">Available (<span id="countInStock">0</span>)</button>
                 <button type="button" class="pill-btn pill-low" data-status="LOW_STOCK">Low Stock (<span id="countLowStock">0</span>)</button>
                 <button type="button" class="pill-btn pill-out" data-status="OUT_OF_STOCK">Out of Stock (<span id="countOutStock">0</span>)</button>
               </div>
 
-              <div class="status-pills" id="typeFilterPills" role="group" aria-label="Filter by Facility Type">
+              <div class="status-pills" id="typeFilterPills" role="group" aria-label="Filter by Hospital Type">
                 <button type="button" class="pill-btn active" data-fac-type="ALL">All Centers</button>
-                <button type="button" class="pill-btn" data-fac-type="DIST_HOSPITAL">Hospital</button>
+                <button type="button" class="pill-btn" data-fac-type="DIST_HOSPITAL">Dist. Hospital</button>
                 <button type="button" class="pill-btn" data-fac-type="CHC">CHC</button>
                 <button type="button" class="pill-btn" data-fac-type="PHC">PHC</button>
                 <button type="button" class="pill-btn" data-fac-type="WAREHOUSE">Warehouse</button>
@@ -163,106 +138,89 @@
           <!-- Smart Out-of-Stock & Same-Salt Rescue Banner -->
           <div id="rescueBanner" class="rescue-banner" hidden aria-live="polite"></div>
 
-          <!-- Desktop Sortable Table -->
-          <div class="table-container desktop-only">
-            <table class="data-table" id="stockTable">
-              <thead>
-                <tr>
-                  <th class="sortable" data-sort="name" tabindex="0">Medicine / EDL <span class="sort-ind">⇅</span></th>
-                  <th class="sortable" data-sort="salt" tabindex="0">Active Salt <span class="sort-ind">⇅</span></th>
-                  <th class="sortable" data-sort="facility" tabindex="0">Facility &amp; Type <span class="sort-ind">⇅</span></th>
-                  <th class="sortable num-col" data-sort="qty" tabindex="0">Available Stock <span class="sort-ind">⇅</span></th>
-                  <th>7D Trend</th>
-                  <th class="sortable" data-sort="status" tabindex="0">Status <span class="sort-ind">⇅</span></th>
-                  <th>Actions</th>
-                </tr>
-              </thead>
-              <tbody id="stockTableBody"></tbody>
-            </table>
-          </div>
-
-          <!-- Mobile Card Layout -->
-          <div class="mobile-cards-container mobile-only" id="stockCardsContainer"></div>
+          <!-- Clean Medicine Availability Cards (Both Desktop & Mobile) -->
+          <div class="results-summary-bar" id="resultsSummaryBar"></div>
+          <div class="medicine-cards-grid" id="stockCardsContainer"></div>
 
           <div id="stockEmptyState" class="empty-state" hidden>
-            <p data-i18n="empty_stock">No matching medicine inventory records found for the current filters.</p>
-            <button type="button" class="btn btn-primary btn-sm" id="resetFiltersBtn">Reset All Filters</button>
+            <p data-i18n="empty_stock">No medicines found for your current search or filters.</p>
+            <button type="button" class="btn btn-primary btn-sm" id="resetFiltersBtn">Show All Medicines</button>
           </div>
         </section>
 
-        <!-- TAB 2: ESSENTIAL DRUG LIST (EDL) DIRECTORY -->
+        <!-- TAB 2: ALL 50 FREE DRUGS -->
         <section id="panel-2" class="tab-panel" role="tabpanel" aria-labelledby="tab-2" hidden>
           <div class="filter-toolbar">
             <div class="filter-row">
               <div class="filter-field filter-search">
-                <label for="edlSearchInput" class="control-label" data-i18n="label_edl_search">Search EDL Catalog</label>
-                <input type="search" id="edlSearchInput" class="input" placeholder="Search generic name, Vitamin B-Complex, Hindi name, active salt..." autocomplete="off">
+                <label for="edlSearchInput" class="control-label" data-i18n="label_edl_search">Search Free Medicine List</label>
+                <input type="search" id="edlSearchInput" class="input" placeholder="Search by name, Vitamin B-Complex, fever, sugar, BP..." autocomplete="off">
               </div>
             </div>
-            <div class="status-pills" id="edlCategoryPills" role="group" aria-label="Filter EDL by Therapeutic Category"></div>
+            <div class="status-pills" id="edlCategoryPills" role="group" aria-label="Filter by Health Category"></div>
           </div>
           <div class="edl-grid" id="edlGrid"></div>
         </section>
 
-        <!-- TAB 3: HOSPITALS, WAREHOUSES & STOCK HEALTH -->
+        <!-- TAB 3: HOSPITALS -->
         <section id="panel-3" class="tab-panel" role="tabpanel" aria-labelledby="tab-3" hidden>
           <div class="panel-intro-bar">
-            <span id="facilityDirectorySummary">Showing health facilities in selected district</span>
+            <span id="facilityDirectorySummary">Showing hospitals in your selected district</span>
           </div>
           <div class="facilities-grid" id="facilitiesGrid"></div>
         </section>
 
-        <!-- TAB 4: CITIZEN GUIDE & EMERGENCY HELPLINES -->
+        <!-- TAB 4: HELPLINES & HELP -->
         <section id="panel-4" class="tab-panel" role="tabpanel" aria-labelledby="tab-4" hidden>
           <div class="guide-grid">
             <article class="guide-card">
               <h2 class="guide-title" data-i18n="guide_helplines_title">Chhattisgarh Public Health Helplines</h2>
-              <p class="guide-desc" data-i18n="guide_helplines_desc">Toll-free 24x7 emergency and citizen grievance numbers across all Chhattisgarh districts:</p>
+              <p class="guide-desc" data-i18n="guide_helplines_desc">Tap any number below to call free 24x7:</p>
               <div class="helpline-list">
                 <a href="tel:104" class="helpline-item">
                   <span class="helpline-num">104</span>
                   <span class="helpline-meta">
                     <strong>Arogya Seva Helpline</strong>
-                    <small>Medical advice, free EDL medicine availability &amp; OPD grievance</small>
+                    <small>Doctor advice, free medicine info &amp; hospital complaints</small>
                   </span>
                 </a>
                 <a href="tel:108" class="helpline-item">
                   <span class="helpline-num">108</span>
                   <span class="helpline-meta">
                     <strong>Sanjeevani Express</strong>
-                    <small>Emergency ambulance &amp; trauma transport</small>
+                    <small>Emergency ambulance service</small>
                   </span>
                 </a>
                 <a href="tel:102" class="helpline-item">
                   <span class="helpline-num">102</span>
                   <span class="helpline-meta">
                     <strong>Mahtari Express</strong>
-                    <small>Maternal, pregnancy &amp; newborn transport service</small>
+                    <small>Pregnancy &amp; newborn transport</small>
                   </span>
                 </a>
               </div>
             </article>
 
             <article class="guide-card">
-              <h2 class="guide-title" data-i18n="guide_counter_title">Verifying Free EDL Medicines at Hospital Counters</h2>
+              <h2 class="guide-title" data-i18n="guide_counter_title">How to Get Free Medicines at Govt Hospitals</h2>
               <ol class="guide-steps">
-                <li>Carry your valid Government Hospital <strong>OPD Slip / Prescription</strong> issued by the duty medical officer.</li>
-                <li>Ask the dispensary counter for the <strong>CGMSC Essential Drug List (EDL)</strong> generic salt written on your slip—all EDL items are 100% free of cost.</li>
-                <li>If a specific strength is out of stock at a PHC/CHC, ask the pharmacist about <strong>Same-Salt Equivalents</strong> or check the nearest District Hospital in Tab 1.</li>
-                <li>Report persistent denial of available EDL medicines to <strong>104 Arogya Seva</strong> with your facility name and OPD slip number.</li>
+                <li>Get a valid <strong>OPD Slip / Prescription</strong> from the government hospital doctor.</li>
+                <li>Show your slip at the hospital's free medicine counter—all <strong>CGMSC Essential Drug List (EDL)</strong> medicines are 100% free.</li>
+                <li>If a tablet is out of stock at a smaller PHC/CHC, check nearby CHCs or your District Hospital in <strong>Find Medicine</strong>.</li>
+                <li>If an available medicine is denied, call <strong>104</strong> with the hospital name and your OPD slip number.</li>
               </ol>
             </article>
 
             <article class="guide-card guide-card-wide">
-              <h2 class="guide-title" data-i18n="guide_calc_title">DPDMIS Pack-to-Unit Calculator</h2>
-              <p class="guide-desc" data-i18n="guide_calc_desc">DPDMIS warehouses report stock in packs/boxes. Tablets &amp; Capsules multiply by 100 units/pack; Syrups, Drops, Injections &amp; IV fluids count 1:1.</p>
+              <h2 class="guide-title" data-i18n="guide_calc_title">Pack-to-Tablet Calculator</h2>
+              <p class="guide-desc" data-i18n="guide_calc_desc">Government warehouses count tablets &amp; capsules in packs of 100, while syrups, drops, and injections count 1 per bottle/vial.</p>
               <div class="calc-box">
                 <div class="calc-field">
-                  <label for="calcPackInput" class="control-label">Packs in DPDMIS</label>
+                  <label for="calcPackInput" class="control-label">Number of Packs</label>
                   <input type="number" id="calcPackInput" class="input" value="45" min="0" max="999999">
                 </div>
                 <div class="calc-field">
-                  <label for="calcFormSelect" class="control-label">Dosage Form</label>
+                  <label for="calcFormSelect" class="control-label">Medicine Type</label>
                   <select id="calcFormSelect" class="select">
                     <option value="100">Tablets / Capsules (× 100 per pack)</option>
                     <option value="1">Syrup / Drops / IV / Injection (× 1 per unit)</option>
@@ -286,7 +244,7 @@
           Unofficial Citizen Utility — Built for public accessibility using open data from CGMSCL &amp; DPDMIS. Not an official government portal. Always verify critical medicine availability directly at your nearest government hospital or health center.
         </div>
         <button type="button" class="btn btn-secondary btn-sm" id="aboutProjectBtn">
-          About Open-Source Project
+          About This Project
         </button>
       </footer>
     </main>
@@ -295,18 +253,18 @@
   <!-- Toast Notification -->
   <div class="app-toast" id="toastBanner" role="status" aria-live="polite" hidden></div>
 
-  <!-- MODAL 1: PRESCRIPTION BASKET ("CHECK FULL OPD SLIP") -->
+  <!-- MODAL 1: PRESCRIPTION BASKET ("MY OPD SLIP") -->
   <div class="modal-backdrop" id="basketModal" role="dialog" aria-modal="true" aria-labelledby="basketModalTitle" hidden>
     <div class="modal-card">
       <header class="modal-header">
-        <h2 class="modal-title" id="basketModalTitle">OPD Prescription Slip — Hospital Match</h2>
+        <h2 class="modal-title" id="basketModalTitle">My OPD Slip — Best Hospitals Nearby</h2>
         <button type="button" class="btn btn-ghost btn-sm modal-close-btn" data-close-modal="basketModal" aria-label="Close modal">✕</button>
       </header>
       <div class="modal-body" id="basketModalBody"></div>
       <footer class="modal-footer">
         <button type="button" class="btn btn-secondary" id="clearBasketBtn">Clear Slip</button>
         <button type="button" class="btn btn-secondary" id="copyBasketBtn">Copy Summary</button>
-        <button type="button" class="btn btn-primary" id="printModalSlipBtn">Print OPD Slip</button>
+        <button type="button" class="btn btn-primary" id="printModalSlipBtn">Print Slip</button>
         <button type="button" class="btn btn-secondary modal-close-btn" data-close-modal="basketModal">Close</button>
       </footer>
     </div>
@@ -316,12 +274,12 @@
   <div class="modal-backdrop" id="watchlistModal" role="dialog" aria-modal="true" aria-labelledby="watchlistModalTitle" hidden>
     <div class="modal-card">
       <header class="modal-header">
-        <h2 class="modal-title" id="watchlistModalTitle">★ Saved Watchlist</h2>
+        <h2 class="modal-title" id="watchlistModalTitle">★ Saved Medicines</h2>
         <button type="button" class="btn btn-ghost btn-sm modal-close-btn" data-close-modal="watchlistModal" aria-label="Close modal">✕</button>
       </header>
       <div class="modal-body" id="watchlistModalBody"></div>
       <footer class="modal-footer">
-        <button type="button" class="btn btn-secondary" id="clearWatchlistBtn">Clear Watchlist</button>
+        <button type="button" class="btn btn-secondary" id="clearWatchlistBtn">Clear Saved</button>
         <button type="button" class="btn btn-primary modal-close-btn" data-close-modal="watchlistModal">Close</button>
       </footer>
     </div>
@@ -331,23 +289,22 @@
   <div class="modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle" hidden>
     <div class="modal-card">
       <header class="modal-header">
-        <h2 class="modal-title" id="aboutModalTitle">About CGMSC Citizen Health Portal</h2>
+        <h2 class="modal-title" id="aboutModalTitle">About CGMSC Medicine Finder</h2>
         <button type="button" class="modal-close-btn btn btn-ghost btn-sm" data-close-modal="aboutModal" aria-label="Close modal">✕</button>
       </header>
       <div class="modal-body">
         <div class="about-box">
-          <p><strong>CGMSC Citizen Health Portal</strong> is an independent, open-source civic-tech project built to make Chhattisgarh public hospital Essential Drug List (EDL) stock fast and easy to check on mobile phones.</p>
-          <h4>How It Works</h4>
+          <p><strong>CGMSC Medicine Finder</strong> is an independent, open-source civic-tech project built to help citizens quickly check free Essential Drug List (EDL) medicines at Chhattisgarh government hospitals.</p>
+          <h4>Two Timestamps Explained</h4>
           <ul>
-            <li><strong>Offline-First Static Web App:</strong> Pure HTML5, CSS, and vanilla JS that works both on GitHub Pages and offline over <code>file://</code>.</li>
-            <li><strong>Automated Daily Sync:</strong> A Python scraper (<code>scripts/update_data.py</code>) runs via GitHub Actions at 6:00 AM IST daily, updating <code>data/cgmsc_data.json</code> atomically.</li>
-            <li><strong>Pack-to-Unit Normalization:</strong> DPDMIS tablet/capsule packs are normalized at <code>1 Pack = 100 Units</code>, while syrups, drops, injections, and IV fluids are counted <code>1:1</code>.</li>
+            <li><strong>Facility Updated:</strong> When that specific hospital, CHC, PHC, or warehouse last updated its stock count.</li>
+            <li><strong>Data Published:</strong> When this website last published/synced the snapshot.</li>
           </ul>
-          <p class="about-note">Inspect, fork, or contribute new PHCs/CHCs and districts on GitHub. Always verify critical medicine availability at the hospital dispensary counter.</p>
+          <p class="about-note">Always confirm critical medicine availability directly at the hospital dispensary counter.</p>
         </div>
       </div>
       <footer class="modal-footer">
-        <button type="button" class="btn btn-primary modal-close-btn" data-close-modal="aboutModal">Done</button>
+        <button type="button" class="btn btn-primary modal-close-btn" data-close-modal="aboutModal">Got It</button>
       </footer>
     </div>
   </div>
