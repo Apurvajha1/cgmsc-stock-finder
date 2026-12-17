@@ -43,7 +43,7 @@ DRUGWISE_REPORT_URL = "https://dpdmis.in/DPDMISStock/Reports/DrugWisewarehousesr
 
 MIN_VALID_ROWS = 20
 REQUEST_TIMEOUT = 30
-SCRAPER_VERSION = "4.0.0"
+SCRAPER_VERSION = "4.0.1"
 
 # Maps district_id in cgmsc_data.json -> warehouse option label substrings on dpdmis.in
 DISTRICT_WAREHOUSE_LABELS: Dict[str, List[str]] = {
@@ -139,24 +139,42 @@ def parse_number(raw: str) -> Optional[int]:
         return None
 
 
-def parse_stock_rows(html: str) -> List[Dict[str, Any]]:
+def parse_stock_rows(html: str, debug_label: str = "") -> List[Dict[str, Any]]:
     """Flexibly extract drug code, drug name, and stock quantity from DPDMIS tables."""
     soup = BeautifulSoup(html, "html.parser")
     rows_out: List[Dict[str, Any]] = []
+    printed_debug = False
 
     for table in soup.find_all("table"):
         header_map: Dict[str, int] = {}
-        for tr in table.find_all("tr"):
-            ths = [c.get_text(" ", strip=True).lower() for c in tr.find_all("th")]
-            if ths and any(w in " ".join(ths) for w in ("item", "drug", "stock", "code", "ready")):
-                for idx, h in enumerate(ths):
-                    if "code" in h and "code" not in header_map:
-                        header_map["code"] = idx
-                    elif any(k in h for k in ("drug", "item", "medicine", "name")) and "name" not in header_map:
-                        header_map["name"] = idx
-                    elif any(k in h for k in ("ready", "current stock", "available", "stock", "qty")) and "qty" not in header_map:
-                        header_map["qty"] = idx
-                continue
+        all_trs = table.find_all("tr")
+        for tr in all_trs:
+            cells_raw = tr.find_all(["th", "td"])
+            texts_low = [c.get_text(" ", strip=True).lower() for c in cells_raw]
+            joined_low = " ".join(texts_low)
+
+            # Detect ASP.NET GridView header rows (whether <th> or <td>)
+            if (
+                tr.find("th")
+                or (
+                    len(texts_low) >= 4
+                    and any(w in joined_low for w in ("item name", "drug name", "item code", "drug code"))
+                    and any(w in joined_low for w in ("stock", "qty", "ready", "available", "unit"))
+                )
+            ):
+                if any(w in joined_low for w in ("item", "drug", "stock", "code", "ready")):
+                    header_map = {}
+                    for idx, h in enumerate(texts_low):
+                        if "code" in h and "code" not in header_map:
+                            header_map["code"] = idx
+                        elif any(k in h for k in ("drug name", "item name", "medicine", "drug", "item")) and "name" not in header_map:
+                            header_map["name"] = idx
+                        elif any(k in h for k in ("ready", "current stock", "available stock", "stock", "qty")) and "qty" not in header_map:
+                            header_map["qty"] = idx
+                    if debug_label and not printed_debug:
+                        print(f"[SYNC] Header ({debug_label}): {texts_low} -> map={header_map}")
+                        printed_debug = True
+                    continue
 
             tds = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
             if len(tds) < 3:
@@ -174,7 +192,6 @@ def parse_stock_rows(html: str) -> List[Dict[str, Any]]:
                 if header_map["qty"] < len(tds):
                     qty = parse_number(tds[header_map["qty"]])
             else:
-                # Fallback heuristic: look for a code-like token + descriptive text + numeric cell
                 code_candidate = tds[0] if len(tds[0]) <= 20 else ""
                 text_candidates = [c for c in tds if len(c) > 5 and any(ch.isalpha() for ch in c)]
                 num_candidates = [parse_number(c) for c in reversed(tds) if parse_number(c) is not None]
@@ -185,7 +202,6 @@ def parse_stock_rows(html: str) -> List[Dict[str, Any]]:
 
             if not name or qty is None:
                 continue
-            # Ignore header-like or summary rows
             low_name = name.lower()
             if low_name in ("total", "grand total", "drug name", "item name") or "note:-" in low_name:
                 continue
@@ -194,9 +210,14 @@ def parse_stock_rows(html: str) -> List[Dict[str, Any]]:
                 {
                     "dpdmis_code": code.strip(),
                     "drug_name": name.strip(),
+                    "raw_text": " | ".join(tds),
                     "qty_packs": qty,
                 }
             )
+
+    if debug_label and rows_out:
+        for sample in rows_out[:5]:
+            print(f"[SYNC] Sample ({debug_label}): code={sample['dpdmis_code']!r} name={sample['drug_name'][:60]!r} qty={sample['qty_packs']} raw={sample.get('raw_text','')[:90]!r}")
 
     return rows_out
 
@@ -208,7 +229,7 @@ def normalize_text(text: str) -> str:
 def match_edl_item(row: Dict[str, Any], edl_list: List[Dict[str, Any]]) -> Optional[str]:
     """Match a live DPDMIS row to an EDL code in cgmsc_data.json."""
     row_code = (row.get("dpdmis_code") or "").strip().lower()
-    row_norm = normalize_text(row.get("drug_name") or "")
+    row_norm = normalize_text((row.get("drug_name") or "") + " " + (row.get("raw_text") or ""))
     row_tokens = set(row_norm.split())
 
     # 1. Exact code match (if ever aligned)
@@ -330,7 +351,7 @@ def fetch_warehouse_stocks(session: requests.Session) -> Tuple[Dict[str, List[Di
         try:
             post_resp = session.post(WAREHOUSE_REPORT_URL, data=payload, timeout=REQUEST_TIMEOUT)
             post_resp.raise_for_status()
-            rows = parse_stock_rows(post_resp.text)
+            rows = parse_stock_rows(post_resp.text, debug_label=district_id if district_id == "korba" else "")
             if rows:
                 by_district[district_id] = rows
                 notes.append(f"Warehouse '{matched_label}' ({district_id}): parsed {len(rows)} rows")
