@@ -1,8 +1,9 @@
 {
-  "last_attempt": "2026-12-17T12:09:23+05:30",
-  "last_success": "2026-12-16T14:25:00+05:30",
-  "source_status": "CACHED_SNAPSHOT",
-  "records_parsed": 1731,
-  "scraper_version": "4.0.0",
-  "last_error": "Parsed 13548 rows from dpdmis.in but matched 0 EDL catalog items."
+  "last_attempt": "2026-12-17T12:40:34+05:30",
+  "last_success": "2026-12-17T12:40:34+05:30",
+  "source_status": "LIVE_DPDMIS_SYNC",
+  "records_parsed": 13554,
+  "scraper_version": "4.0.1",
+  "last_error": null,
+  "matched_updates": 268
 }
