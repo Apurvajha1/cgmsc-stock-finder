@@ -1,8 +1,8 @@
 {
-  "last_attempt": "2026-12-18T22:04:53+05:30",
-  "last_success": "2026-12-18T22:04:53+05:30",
+  "last_attempt": "2026-12-19T15:55:43+05:30",
+  "last_success": "2026-12-19T15:55:43+05:30",
   "source_status": "LIVE_DPDMIS_SYNC",
-  "records_parsed": 13660,
+  "records_parsed": 13662,
   "scraper_version": "4.0.1",
   "last_error": null,
   "matched_updates": 269
