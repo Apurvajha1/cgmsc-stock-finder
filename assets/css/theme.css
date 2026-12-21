@@ -1417,3 +1417,90 @@ body {
 .badge-row .source-badge {
   margin-left: 0;
 }
+
+/* UI/UX Polish Pack */
+.filter-sort {
+  flex: 0 1 180px;
+}
+
+.medicine-card {
+  border-left: 4px solid var(--border-strong);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.medicine-card.card-status-IN_STOCK {
+  border-left-color: #16A34A;
+}
+
+.medicine-card.card-status-LOW_STOCK {
+  border-left-color: #D97706;
+}
+
+.medicine-card.card-status-OUT_OF_STOCK {
+  border-left-color: #DC2626;
+}
+
+.medicine-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-qty,
+.pill-btn,
+.clock-text,
+.nav-tab {
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 1px 0 var(--border-color);
+}
+
+.control-bar .btn {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 0;
+  }
+
+  .app-container {
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .app-header {
+    padding: 12px 14px;
+  }
+
+  .status-ribbon,
+  .control-bar,
+  .tab-content-area {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .control-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .filter-sort {
+    flex: 1 1 100%;
+  }
+
+  .medicine-card {
+    padding: 14px;
+  }
+
+  .medicine-card .row-actions {
+    gap: 6px;
+  }
+}

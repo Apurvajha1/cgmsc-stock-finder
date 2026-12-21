@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """
-CGMSC Medicine Finder — Polite DPDMIS / CGMSCL Data Sync Script
+CGMSC Medicine Finder — Live CGMSCHO_API2 JSON Sync Script
 
-Fetches public Essential Drug List (EDL) stock reports from CGMSCL's live
-public reporting portal (dpdmis.in):
-  1. Primary:  https://dpdmis.in/DPDMISStock/Reports/RptWarehouseStockCGMSCL.aspx
-  2. Fallback: https://dpdmis.in/DPDMISStock/Reports/DrugWisewarehousesrptCGMSCL.aspx
+Pulls real-time, unauthenticated JSON stock data directly from CGMSCL's
+official Aushadhi Darpan API (dpdmis.in/CGMSCHO_API2/api):
+  1. Catalog:   GET /HO/CGMSCItemStock?WHID=0&mcatid=1&userid=0&EDLNedl=0&mitemid=0&searchP=0&coll_cmho=0
+  2. Warehouse: GET /HO/WarehouseWiseStock?whid=0&mitemid=<itemid>
 
 Safety & observability guarantees:
-- Always updates data/sync_log.json with attempt time, status, and error details.
-- Dynamically detects ASP.NET WebForms hidden fields and dropdown control names.
-- Matches DPDMIS items to existing EDL catalog entries by code OR salt/name + form.
+- Always updates data/sync_log.json with attempt time, status, counts, and error details.
+- Matches our 50 EDL catalog items to live CGMSCL `itemid` values by active salt/name,
+  dosage form (`itemtypename`), and strength (`strengthH1`).
+- Updates all 7 District Drug Warehouses (`type == "WAREHOUSE"`) with exact live
+  `readyforissue` stock, `status`, `trend_7d`, and `last_updated_at` IST timestamp.
 - Atomically writes data/cgmsc_data.json AND refreshes embedded FALLBACK_DATA in
   assets/js/data.js so both online and offline (file://) modes stay synchronized.
-- Preserves existing cgmsc_data.json untouched if live fetch fails or yields < 20
-  valid rows, while logging clear diagnostics in GitHub Actions output.
+- Preserves existing cgmsc_data.json untouched if the API fails or matches 0 items.
 """
 
 from __future__ import annotations
@@ -24,11 +25,11 @@ import json
 import os
 import re
 import tempfile
+import time
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 import requests
-from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -38,15 +39,19 @@ DATA_JSON = DATA_DIR / "cgmsc_data.json"
 SYNC_LOG_JSON = DATA_DIR / "sync_log.json"
 DATA_JS = REPO_ROOT / "assets" / "js" / "data.js"
 
-WAREHOUSE_REPORT_URL = "https://dpdmis.in/DPDMISStock/Reports/RptWarehouseStockCGMSCL.aspx"
-DRUGWISE_REPORT_URL = "https://dpdmis.in/DPDMISStock/Reports/DrugWisewarehousesrptCGMSCL.aspx"
+API_BASE = "https://dpdmis.in/CGMSCHO_API2/api"
+ITEM_CATALOG_URL = (
+    f"{API_BASE}/HO/CGMSCItemStock"
+    "?WHID=0&mcatid=1&userid=0&EDLNedl=0&mitemid=0&searchP=0&coll_cmho=0"
+)
+WAREHOUSE_STOCK_URL = f"{API_BASE}/HO/WarehouseWiseStock"
 
-MIN_VALID_ROWS = 20
-REQUEST_TIMEOUT = 30
-SCRAPER_VERSION = "4.0.1"
+REQUEST_TIMEOUT = 25
+POLITE_DELAY_SEC = 0.08
+SCRAPER_VERSION = "5.0.0-json-api"
 
-# Maps district_id in cgmsc_data.json -> warehouse option label substrings on dpdmis.in
-DISTRICT_WAREHOUSE_LABELS: Dict[str, List[str]] = {
+# Maps district_id in cgmsc_data.json -> lowercase warehouse name substrings from CGMSCHO_API2
+DISTRICT_WAREHOUSE_ALIASES: Dict[str, List[str]] = {
     "korba": ["korba"],
     "raipur": ["raipur"],
     "bilaspur": ["bilaspur"],
@@ -56,7 +61,26 @@ DISTRICT_WAREHOUSE_LABELS: Dict[str, List[str]] = {
     "bastar": ["jagdalpur", "bastar"],
 }
 
-DOSAGE_KEYWORDS = ("tablet", "capsule", "syrup", "suspension", "drop", "injection", "inj", "iv", "sachet", "cream", "ointment", "inhaler", "solution")
+DOSAGE_KEYWORDS = (
+    "tablet",
+    "tab",
+    "capsule",
+    "cap",
+    "syrup",
+    "suspension",
+    "drop",
+    "injection",
+    "inj",
+    "iv",
+    "infusion",
+    "sachet",
+    "cream",
+    "ointment",
+    "inhaler",
+    "solution",
+    "powder",
+    "ors",
+)
 
 
 def ist_now_iso() -> str:
@@ -68,9 +92,9 @@ def build_session() -> requests.Session:
     session = requests.Session()
     retry = Retry(
         total=3,
-        backoff_factor=1.5,
+        backoff_factor=1.2,
         status_forcelist=(429, 500, 502, 503, 504),
-        allowed_methods=frozenset(["GET", "POST"]),
+        allowed_methods=frozenset(["GET"]),
     )
     adapter = HTTPAdapter(max_retries=retry)
     session.mount("https://", adapter)
@@ -81,196 +105,121 @@ def build_session() -> requests.Session:
                 "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                 "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
             ),
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept": "application/json, text/plain, */*",
             "Accept-Language": "en-IN,en;q=0.9,hi;q=0.8",
+            "Referer": "https://dpdmis.in/mdang/",
         }
     )
     return session
-
-
-def extract_form_inputs(soup: BeautifulSoup) -> Dict[str, str]:
-    payload: Dict[str, str] = {}
-    for inp in soup.find_all("input"):
-        name = inp.get("name")
-        if not name:
-            continue
-        itype = (inp.get("type") or "text").lower()
-        if itype in ("hidden", "text"):
-            payload[name] = str(inp.get("value") or "")
-    return payload
-
-
-def find_warehouse_select(soup: BeautifulSoup) -> Tuple[Optional[str], Dict[str, str]]:
-    """Locate the warehouse <select> element and map lowercase label -> option value."""
-    for sel in soup.find_all("select"):
-        name = sel.get("name")
-        if not name:
-            continue
-        options: Dict[str, str] = {}
-        for opt in sel.find_all("option"):
-            val = (opt.get("value") or "").strip()
-            txt = opt.get_text(strip=True)
-            if not txt or "select" in txt.lower():
-                continue
-            options[txt.lower()] = val or txt
-        # Match dropdown containing familiar Chhattisgarh warehouse names
-        if any(k in " ".join(options.keys()) for k in ("raipur", "korba", "bilaspur")):
-            return name, options
-    return None, {}
-
-
-def find_submit_button(soup: BeautifulSoup) -> Optional[Tuple[str, str]]:
-    for btn in soup.find_all(["input", "button"]):
-        btype = (btn.get("type") or "").lower()
-        name = btn.get("name")
-        val = (btn.get("value") or btn.get_text(strip=True) or "").lower()
-        if btype == "submit" and name and any(w in val for w in ("show", "submit", "go", "view", "search")):
-            return name, str(btn.get("value") or "Show")
-    return None
-
-
-def parse_number(raw: str) -> Optional[int]:
-    cleaned = re.sub(r"[^0-9.\-]", "", raw or "")
-    if not cleaned or cleaned in (".", "-", "-."):
-        return None
-    try:
-        return max(0, int(round(float(cleaned))))
-    except ValueError:
-        return None
-
-
-def parse_stock_rows(html: str, debug_label: str = "") -> List[Dict[str, Any]]:
-    """Flexibly extract drug code, drug name, and stock quantity from DPDMIS tables."""
-    soup = BeautifulSoup(html, "html.parser")
-    rows_out: List[Dict[str, Any]] = []
-    printed_debug = False
-
-    for table in soup.find_all("table"):
-        header_map: Dict[str, int] = {}
-        all_trs = table.find_all("tr")
-        for tr in all_trs:
-            cells_raw = tr.find_all(["th", "td"])
-            texts_low = [c.get_text(" ", strip=True).lower() for c in cells_raw]
-            joined_low = " ".join(texts_low)
-
-            # Detect ASP.NET GridView header rows (whether <th> or <td>)
-            if (
-                tr.find("th")
-                or (
-                    len(texts_low) >= 4
-                    and any(w in joined_low for w in ("item name", "drug name", "item code", "drug code"))
-                    and any(w in joined_low for w in ("stock", "qty", "ready", "available", "unit"))
-                )
-            ):
-                if any(w in joined_low for w in ("item", "drug", "stock", "code", "ready")):
-                    header_map = {}
-                    for idx, h in enumerate(texts_low):
-                        if "code" in h and "code" not in header_map:
-                            header_map["code"] = idx
-                        elif any(k in h for k in ("drug name", "item name", "medicine", "drug", "item")) and "name" not in header_map:
-                            header_map["name"] = idx
-                        elif any(k in h for k in ("ready", "current stock", "available stock", "stock", "qty")) and "qty" not in header_map:
-                            header_map["qty"] = idx
-                    if debug_label and not printed_debug:
-                        print(f"[SYNC] Header ({debug_label}): {texts_low} -> map={header_map}")
-                        printed_debug = True
-                    continue
-
-            tds = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-            if len(tds) < 3:
-                continue
-
-            code = ""
-            name = ""
-            qty: Optional[int] = None
-
-            if "name" in header_map and "qty" in header_map:
-                if "code" in header_map and header_map["code"] < len(tds):
-                    code = tds[header_map["code"]]
-                if header_map["name"] < len(tds):
-                    name = tds[header_map["name"]]
-                if header_map["qty"] < len(tds):
-                    qty = parse_number(tds[header_map["qty"]])
-            else:
-                code_candidate = tds[0] if len(tds[0]) <= 20 else ""
-                text_candidates = [c for c in tds if len(c) > 5 and any(ch.isalpha() for ch in c)]
-                num_candidates = [parse_number(c) for c in reversed(tds) if parse_number(c) is not None]
-                if text_candidates and num_candidates:
-                    code = code_candidate if re.match(r"^[A-Za-z0-9\-/]{2,18}$", code_candidate) else ""
-                    name = max(text_candidates, key=len)
-                    qty = num_candidates[0]
-
-            if not name or qty is None:
-                continue
-            low_name = name.lower()
-            if low_name in ("total", "grand total", "drug name", "item name") or "note:-" in low_name:
-                continue
-
-            rows_out.append(
-                {
-                    "dpdmis_code": code.strip(),
-                    "drug_name": name.strip(),
-                    "raw_text": " | ".join(tds),
-                    "qty_packs": qty,
-                }
-            )
-
-    if debug_label and rows_out:
-        for sample in rows_out[:5]:
-            print(f"[SYNC] Sample ({debug_label}): code={sample['dpdmis_code']!r} name={sample['drug_name'][:60]!r} qty={sample['qty_packs']} raw={sample.get('raw_text','')[:90]!r}")
-
-    return rows_out
 
 
 def normalize_text(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
 
 
-def match_edl_item(row: Dict[str, Any], edl_list: List[Dict[str, Any]]) -> Optional[str]:
-    """Match a live DPDMIS row to an EDL code in cgmsc_data.json."""
-    row_code = (row.get("dpdmis_code") or "").strip().lower()
-    row_norm = normalize_text((row.get("drug_name") or "") + " " + (row.get("raw_text") or ""))
-    row_tokens = set(row_norm.split())
+def extract_numbers(text: str) -> Set[str]:
+    return set(re.findall(r"\b\d{1,4}\b", (text or "").lower()))
 
-    # 1. Exact code match (if ever aligned)
-    for item in edl_list:
-        if row_code and item.get("code", "").lower() == row_code:
-            return item["code"]
 
-    # 2. Match by salt/primary ingredient + optional dosage form
-    best_code: Optional[str] = None
-    best_score = 0
+def parse_int(value: Any) -> int:
+    if value is None:
+        return 0
+    if isinstance(value, (int, float)):
+        return max(0, int(round(value)))
+    cleaned = re.sub(r"[^0-9.\-]", "", str(value))
+    if not cleaned or cleaned in (".", "-", "-."):
+        return 0
+    try:
+        return max(0, int(round(float(cleaned))))
+    except ValueError:
+        return 0
 
-    for item in edl_list:
-        salt_norm = normalize_text(item.get("salt") or "")
-        name_norm = normalize_text(item.get("name_en") or "")
-        form_norm = normalize_text(item.get("dosage_form") or "")
-        primary_word = (salt_norm.split() or [""])[0]
-        if len(primary_word) < 3:
-            continue
-        if primary_word not in row_tokens and primary_word not in row_norm:
-            continue
 
-        score = 2
-        # Bonus if full salt phrase appears
-        if salt_norm and salt_norm in row_norm:
+def score_catalog_match(edl_item: Dict[str, Any], api_item: Dict[str, Any]) -> int:
+    """Score how closely a live CGMSCHO_API2 item matches an EDL entry."""
+    salt_norm = normalize_text(edl_item.get("salt") or "")
+    name_norm = normalize_text(edl_item.get("name_en") or "")
+    form_norm = normalize_text(edl_item.get("dosage_form") or "")
+
+    api_name = normalize_text(api_item.get("itemname") or "")
+    api_strength = normalize_text(api_item.get("strengthH1") or "")
+    api_form = normalize_text(api_item.get("itemtypename") or "")
+    api_combined = f"{api_name} {api_strength} {api_form}"
+    api_tokens = set(api_combined.split())
+
+    salt_words = [w for w in salt_norm.split() if len(w) >= 3 and w not in ("and", "with", "sodium", "hydrochloride", "hcl", "phosphate", "sulphate", "sulfate")]
+    if not salt_words:
+        salt_words = [w for w in name_norm.split() if len(w) >= 3][:1]
+    if not salt_words:
+        return 0
+
+    primary = salt_words[0]
+    if primary not in api_tokens and primary not in api_name:
+        return 0
+
+    score = 3
+
+    # Full salt phrase or additional salt words (for combinations like Amoxicillin + Clavulanic)
+    matched_extra = sum(1 for w in salt_words[1:] if w in api_combined)
+    score += matched_extra * 3
+    if len(salt_words) > 1 and matched_extra == 0:
+        # Penalize single-ingredient match against combination EDL entry
+        score -= 2
+
+    # Strength matching (e.g. 500, 250, 125, 40)
+    edl_nums = extract_numbers(name_norm)
+    api_nums = extract_numbers(f"{api_name} {api_strength}")
+    if edl_nums and (edl_nums & api_nums):
+        score += 4
+    elif edl_nums and api_nums and not (edl_nums & api_nums):
+        score -= 1
+
+    # Dosage form agreement
+    for kw in DOSAGE_KEYWORDS:
+        if kw in form_norm and (kw in api_form or kw in api_name):
             score += 3
-        # Bonus if dosage form agrees (tablet vs syrup vs injection)
-        for kw in DOSAGE_KEYWORDS:
-            if kw in form_norm and kw in row_norm:
-                score += 2
-                break
-        # Bonus if strength digits match (e.g., 500, 250, 125)
-        strength_nums = set(re.findall(r"\b\d{2,4}\b", name_norm))
-        row_nums = set(re.findall(r"\b\d{2,4}\b", row_norm))
-        if strength_nums and (strength_nums & row_nums):
-            score += 2
+            break
 
-        if score > best_score:
-            best_score = score
-            best_code = item["code"]
+    # Prefer EDL items over Non-EDL when tied
+    if str(api_item.get("edltype") or "").strip().upper() == "EDL":
+        score += 1
 
-    return best_code if best_score >= 3 else None
+    # Slight preference for items with live stock available
+    if parse_int(api_item.get("readyforissue")) > 0:
+        score += 1
+
+    return score
+
+
+def map_edl_to_api_items(
+    edl_list: List[Dict[str, Any]], catalog: List[Dict[str, Any]]
+) -> Dict[str, Dict[str, Any]]:
+    """Return {edl_code: best_matching_api_item} for our EDL catalog."""
+    matched: Dict[str, Dict[str, Any]] = {}
+    for edl_item in edl_list:
+        code = edl_item.get("code")
+        if not code:
+            continue
+        best_item: Optional[Dict[str, Any]] = None
+        best_score = 0
+        for api_item in catalog:
+            if not api_item.get("itemid"):
+                continue
+            sc = score_catalog_match(edl_item, api_item)
+            if sc > best_score:
+                best_score = sc
+                best_item = api_item
+        if best_item is not None and best_score >= 6:
+            matched[code] = best_item
+    return matched
+
+
+def match_district_for_warehouse(warehousename: str) -> Optional[str]:
+    low = (warehousename or "").strip().lower()
+    for dist_id, aliases in DISTRICT_WAREHOUSE_ALIASES.items():
+        if any(alias in low for alias in aliases):
+            return dist_id
+    return None
 
 
 def atomic_write_text(target_path: Path, content: str) -> None:
@@ -310,66 +259,6 @@ def rebuild_data_js(dataset: Dict[str, Any]) -> bool:
     return True
 
 
-def fetch_warehouse_stocks(session: requests.Session) -> Tuple[Dict[str, List[Dict[str, Any]]], List[str]]:
-    """Fetch per-district warehouse stock from RptWarehouseStockCGMSCL.aspx."""
-    notes: List[str] = []
-    by_district: Dict[str, List[Dict[str, Any]]] = {}
-
-    resp = session.get(WAREHOUSE_REPORT_URL, timeout=REQUEST_TIMEOUT)
-    resp.raise_for_status()
-    notes.append(f"GET {WAREHOUSE_REPORT_URL} -> {resp.status_code} ({len(resp.text)} bytes)")
-
-    soup = BeautifulSoup(resp.text, "html.parser")
-    select_name, options = find_warehouse_select(soup)
-    if not select_name or not options:
-        notes.append("Warehouse <select> dropdown not found on RptWarehouseStockCGMSCL.aspx")
-        return by_district, notes
-
-    notes.append(f"Found dropdown '{select_name}' with {len(options)} warehouse options")
-    base_inputs = extract_form_inputs(soup)
-    submit_btn = find_submit_button(soup)
-
-    for district_id, aliases in DISTRICT_WAREHOUSE_LABELS.items():
-        matched_val = None
-        matched_label = None
-        for label, val in options.items():
-            if any(alias in label for alias in aliases):
-                matched_val = val
-                matched_label = label
-                break
-        if not matched_val:
-            notes.append(f"No warehouse option matched district '{district_id}'")
-            continue
-
-        payload = dict(base_inputs)
-        payload["__EVENTTARGET"] = select_name
-        payload["__EVENTARGUMENT"] = ""
-        payload[select_name] = matched_val
-        if submit_btn:
-            payload[submit_btn[0]] = submit_btn[1]
-
-        try:
-            post_resp = session.post(WAREHOUSE_REPORT_URL, data=payload, timeout=REQUEST_TIMEOUT)
-            post_resp.raise_for_status()
-            rows = parse_stock_rows(post_resp.text, debug_label=district_id if district_id == "korba" else "")
-            if rows:
-                by_district[district_id] = rows
-                notes.append(f"Warehouse '{matched_label}' ({district_id}): parsed {len(rows)} rows")
-            else:
-                notes.append(f"Warehouse '{matched_label}' ({district_id}): 0 rows parsed ({len(post_resp.text)} bytes)")
-        except Exception as exc:
-            notes.append(f"Warehouse '{matched_label}' ({district_id}) fetch error: {exc}")
-
-    return by_district, notes
-
-
-def fetch_drugwise_fallback(session: requests.Session) -> Tuple[List[Dict[str, Any]], str]:
-    resp = session.get(DRUGWISE_REPORT_URL, timeout=REQUEST_TIMEOUT)
-    resp.raise_for_status()
-    rows = parse_stock_rows(resp.text)
-    return rows, f"GET {DRUGWISE_REPORT_URL} -> {resp.status_code} ({len(resp.text)} bytes, {len(rows)} rows)"
-
-
 def load_existing_sync_log() -> Dict[str, Any]:
     if SYNC_LOG_JSON.exists():
         try:
@@ -394,119 +283,137 @@ def main() -> int:
     sync_log["scraper_version"] = SCRAPER_VERSION
     sync_log["last_error"] = None
 
-    session = build_session()
-    source_status = "CACHED_SNAPSHOT"
-    total_parsed = 0
-    matched_updates = 0
-    diagnostics: List[str] = []
+    if not DATA_JSON.exists():
+        msg = f"Missing dataset file: {DATA_JSON}"
+        print(f"[ERROR] {msg}")
+        sync_log["last_error"] = msg
+        atomic_write_json(SYNC_LOG_JSON, sync_log)
+        return 1
 
-    by_district: Dict[str, List[Dict[str, Any]]] = {}
-    fallback_rows: List[Dict[str, Any]] = []
+    existing_data: Dict[str, Any] = json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    edl_list = existing_data.get("edl", [])
+    fac_district = {f["id"]: f["district_id"] for f in existing_data.get("facilities", [])}
+
+    session = build_session()
+    catalog: List[Dict[str, Any]] = []
 
     try:
-        by_district, wh_notes = fetch_warehouse_stocks(session)
-        diagnostics.extend(wh_notes)
-        total_parsed = sum(len(v) for v in by_district.values())
+        print(f"[SYNC] Fetching catalog: {ITEM_CATALOG_URL}")
+        resp = session.get(ITEM_CATALOG_URL, timeout=REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        payload = resp.json()
+        if isinstance(payload, list):
+            catalog = payload
+        print(f"[SYNC] Catalog loaded: {len(catalog)} live items from CGMSCHO_API2")
     except Exception as exc:
-        err_msg = f"Primary warehouse fetch failed: {type(exc).__name__}: {exc}"
-        diagnostics.append(err_msg)
-        sync_log["last_error"] = err_msg
+        err = f"Catalog API failed: {type(exc).__name__}: {exc}"
+        print(f"[WARN] {err}")
+        sync_log["last_error"] = err
+        sync_log["source_status"] = "CACHED_SNAPSHOT"
+        atomic_write_json(SYNC_LOG_JSON, sync_log)
+        return 0
 
-    if total_parsed < MIN_VALID_ROWS:
+    matched_map = map_edl_to_api_items(edl_list, catalog)
+    print(f"[SYNC] Matched {len(matched_map)}/{len(edl_list)} EDL medicines to CGMSCL itemid values")
+    for edl_code, api_item in list(matched_map.items())[:8]:
+        print(
+            f"[SYNC]   {edl_code} -> itemid={api_item.get('itemid')} "
+            f"code={api_item.get('itemcode')} name={str(api_item.get('itemname'))[:45]!r}"
+        )
+
+    # Fetch per-warehouse live stock for each matched medicine
+    # dist_qty_map[district_id][edl_code] = {"qty": int, "pending": int, "issuedfy": int}
+    dist_qty_map: Dict[str, Dict[str, Dict[str, int]]] = {}
+    warehouse_rows_total = 0
+
+    for edl_code, api_item in matched_map.items():
+        itemid = api_item.get("itemid")
         try:
-            fallback_rows, fb_note = fetch_drugwise_fallback(session)
-            diagnostics.append(fb_note)
-            if len(fallback_rows) > total_parsed:
-                total_parsed = len(fallback_rows)
+            w_resp = session.get(
+                WAREHOUSE_STOCK_URL,
+                params={"whid": 0, "mitemid": itemid},
+                timeout=REQUEST_TIMEOUT,
+            )
+            w_resp.raise_for_status()
+            w_rows = w_resp.json()
+            if isinstance(w_rows, list):
+                warehouse_rows_total += len(w_rows)
+                for row in w_rows:
+                    dist_id = match_district_for_warehouse(row.get("warehousename") or "")
+                    if not dist_id:
+                        continue
+                    dist_qty_map.setdefault(dist_id, {})[edl_code] = {
+                        "qty": parse_int(row.get("readyforissue")),
+                        "pending": parse_int(row.get("pending")),
+                        "issuedfy": parse_int(row.get("issuedfy")),
+                    }
         except Exception as exc:
-            err_msg = f"Fallback drugwise fetch failed: {type(exc).__name__}: {exc}"
-            diagnostics.append(err_msg)
-            sync_log["last_error"] = err_msg
+            print(f"[WARN] WarehouseWiseStock failed for {edl_code} (itemid={itemid}): {exc}")
+        time.sleep(POLITE_DELAY_SEC)
 
-    for line in diagnostics:
-        print(f"[SYNC] {line}")
+    matched_updates = 0
+    updated_districts: Set[str] = set()
 
-    if DATA_JSON.exists() and (sum(len(v) for v in by_district.values()) >= MIN_VALID_ROWS or len(fallback_rows) >= MIN_VALID_ROWS):
-        existing_data: Dict[str, Any] = json.loads(DATA_JSON.read_text(encoding="utf-8"))
-        edl_list = existing_data.get("edl", [])
-        fac_district = {f["id"]: f["district_id"] for f in existing_data.get("facilities", [])}
-        updated_districts = set()
+    for item in existing_data.get("inventory", []):
+        fac_id = item.get("facility_id", "")
+        if "-DDW-" not in fac_id:
+            continue
+        dist_id = fac_district.get(fac_id)
+        edl_code = item.get("edl_code")
+        if not dist_id or dist_id not in dist_qty_map:
+            continue
+        live_entry = dist_qty_map[dist_id].get(edl_code)
+        if not live_entry:
+            continue
 
-        if by_district:
-            # Map district -> {edl_code: qty_packs}
-            dist_qty_map: Dict[str, Dict[str, int]] = {}
-            for dist_id, rows in by_district.items():
-                code_map: Dict[str, int] = {}
-                for row in rows:
-                    edl_code = match_edl_item(row, edl_list)
-                    if edl_code:
-                        code_map[edl_code] = row["qty_packs"]
-                if code_map:
-                    dist_qty_map[dist_id] = code_map
-
-            for item in existing_data.get("inventory", []):
-                dist_id = fac_district.get(item.get("facility_id", ""))
-                fac_id = item.get("facility_id", "")
-                if not dist_id or dist_id not in dist_qty_map:
-                    continue
-                # Update district drug warehouses directly with live warehouse stock
-                if "-DDW-" in fac_id and item.get("edl_code") in dist_qty_map[dist_id]:
-                    qty = dist_qty_map[dist_id][item["edl_code"]]
-                    reorder = item.get("reorder_level", 20)
-                    item["qty_packs"] = qty
-                    item["status"] = "OUT_OF_STOCK" if qty == 0 else ("LOW_STOCK" if qty <= reorder else "IN_STOCK")
-                    trend = list(item.get("trend_7d") or [])
-                    if len(trend) >= 7:
-                        trend = trend[1:] + [qty]
-                    else:
-                        trend.append(qty)
-                    item["trend_7d"] = trend
-                    matched_updates += 1
-                    updated_districts.add(dist_id)
-        elif fallback_rows:
-            global_map: Dict[str, int] = {}
-            for row in fallback_rows:
-                edl_code = match_edl_item(row, edl_list)
-                if edl_code:
-                    global_map[edl_code] = row["qty_packs"]
-            for item in existing_data.get("inventory", []):
-                fac_id = item.get("facility_id", "")
-                if "-DDW-" in fac_id and item.get("edl_code") in global_map:
-                    qty = global_map[item["edl_code"]]
-                    reorder = item.get("reorder_level", 20)
-                    item["qty_packs"] = qty
-                    item["status"] = "OUT_OF_STOCK" if qty == 0 else ("LOW_STOCK" if qty <= reorder else "IN_STOCK")
-                    matched_updates += 1
-                    updated_districts.add(fac_district.get(fac_id, ""))
-
-        if matched_updates > 0:
-            for fac in existing_data.get("facilities", []):
-                if fac.get("type") == "WAREHOUSE" and fac.get("district_id") in updated_districts:
-                    fac["last_updated_at"] = attempt_ts
-
-            existing_data["meta"]["last_updated"] = attempt_ts
-            existing_data["meta"]["published_at"] = attempt_ts
-            existing_data["meta"]["source"] = "CGMSCL / DPDMIS Live Sync (dpdmis.in)"
-            atomic_write_json(DATA_JSON, existing_data)
-            rebuild_data_js(existing_data)
-
-            source_status = "LIVE_DPDMIS_SYNC"
-            sync_log["last_success"] = attempt_ts
-            sync_log["records_parsed"] = total_parsed
-            sync_log["matched_updates"] = matched_updates
-            sync_log["last_error"] = None
-            print(f"[OK] Updated {matched_updates} live warehouse stock records across {len(updated_districts)} districts.")
+        qty = live_entry["qty"]
+        reorder = item.get("reorder_level", 20)
+        item["qty_packs"] = qty
+        item["status"] = "OUT_OF_STOCK" if qty == 0 else ("LOW_STOCK" if qty <= reorder else "IN_STOCK")
+        trend = list(item.get("trend_7d") or [])
+        if len(trend) >= 7:
+            trend = trend[1:] + [qty]
         else:
-            sync_log["last_error"] = f"Parsed {total_parsed} rows from dpdmis.in but matched 0 EDL catalog items."
-            print(f"[WARN] {sync_log['last_error']} Preserving existing cgmsc_data.json.")
-    else:
-        if not sync_log.get("last_error"):
-            sync_log["last_error"] = f"Parsed {total_parsed} rows (< {MIN_VALID_ROWS} threshold) from dpdmis.in."
-        print(f"[INFO] {sync_log['last_error']} Preserving existing cgmsc_data.json untouched.")
+            trend.append(qty)
+        item["trend_7d"] = trend
+        matched_updates += 1
+        updated_districts.add(dist_id)
 
-    sync_log["source_status"] = source_status
+    if matched_updates > 0:
+        for fac in existing_data.get("facilities", []):
+            if fac.get("type") == "WAREHOUSE" and fac.get("district_id") in updated_districts:
+                fac["last_updated_at"] = attempt_ts
+
+        existing_data["meta"]["last_updated"] = attempt_ts
+        existing_data["meta"]["published_at"] = attempt_ts
+        existing_data["meta"]["source"] = "CGMSCL / DPDMIS Live JSON API (dpdmis.in)"
+        atomic_write_json(DATA_JSON, existing_data)
+        rebuild_data_js(existing_data)
+
+        sync_log["last_success"] = attempt_ts
+        sync_log["source_status"] = "LIVE_DPDMIS_SYNC"
+        sync_log["records_parsed"] = warehouse_rows_total
+        sync_log["matched_edl"] = len(matched_map)
+        sync_log["matched_updates"] = matched_updates
+        sync_log["updated_districts"] = sorted(updated_districts)
+        sync_log["last_error"] = None
+        print(
+            f"[OK] LIVE SYNC SUCCESS: updated {matched_updates} warehouse stock records "
+            f"across {len(updated_districts)} districts ({sorted(updated_districts)})."
+        )
+    else:
+        sync_log["source_status"] = "CACHED_SNAPSHOT"
+        sync_log["records_parsed"] = warehouse_rows_total
+        sync_log["matched_edl"] = len(matched_map)
+        sync_log["matched_updates"] = 0
+        sync_log["last_error"] = (
+            f"Fetched {len(catalog)} catalog items and {warehouse_rows_total} warehouse rows, "
+            f"but updated 0 local warehouse records."
+        )
+        print(f"[WARN] {sync_log['last_error']} Preserving existing cgmsc_data.json.")
+
     atomic_write_json(SYNC_LOG_JSON, sync_log)
-    print(f"[OK] Updated {SYNC_LOG_JSON} (status={source_status}, parsed={total_parsed}, matched={matched_updates}).")
+    print(f"[OK] Updated {SYNC_LOG_JSON} (status={sync_log['source_status']}).")
     return 0
 
 

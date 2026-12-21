@@ -9,7 +9,7 @@
     facilityTypeFilter: "ALL",
     search: "",
     statusFilter: "ALL",
-    sortBy: "name",
+    sortBy: "status",
     sortDir: "asc",
     activeTab: "1",
     edlCategory: "ALL",
@@ -349,6 +349,18 @@
           state.visibleLimit = 8;
           refreshTab1();
         }, 120);
+      });
+    }
+
+    var sortSelect = document.getElementById("sortSelect");
+    if (sortSelect) {
+      sortSelect.addEventListener("change", function (e) {
+        var parts = (e.target.value || "status:asc").split(":");
+        state.sortBy = parts[0] || "status";
+        state.sortDir = parts[1] || "asc";
+        state.visibleLimit = 8;
+        CGMSC.Audio.click();
+        refreshTab1();
       });
     }
 

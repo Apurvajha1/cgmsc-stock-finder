@@ -9,6 +9,7 @@
       brand_subtitle: "Check free medicines at Chhattisgarh govt hospitals",
       label_district: "Your District",
       label_facility: "Hospital / Center",
+      label_sort: "Sort By",
       label_search: "What medicine are you looking for?",
       label_quick_search: "Popular:",
       label_edl_search: "Search Free Medicine List",
@@ -45,6 +46,7 @@
       brand_subtitle: "छत्तीसगढ़ के सरकारी अस्पतालों में मुफ्त दवाएं जांचें",
       label_district: "आपका जिला",
       label_facility: "अस्पताल / स्वास्थ्य केंद्र",
+      label_sort: "क्रम",
       label_search: "आपको कौन-सी दवा चाहिए?",
       label_quick_search: "प्रमुख:",
       label_edl_search: "मुफ्त दवा सूची खोजें",
@@ -333,7 +335,7 @@
       var sharePayload = drugName + " — " + statusText + " (" + stockText + ") at " + facName + "\nFacility Updated: " + facUpdatedLabel + "\nData Published: " + publishedLabel;
       var delay = Math.min(idx * 10, 180);
 
-      cardHtml += '<article class="medicine-card" style="animation-delay:' + delay + 'ms">' +
+      cardHtml += '<article class="medicine-card card-status-' + escapeHtml(r.status) + '" style="animation-delay:' + delay + 'ms">' +
         '<div class="card-header">' +
           '<div><h3 class="card-title">' + escapeHtml(drugName) + '</h3><div class="card-subtitle">' + escapeHtml(r.drug.salt) + " · " + escapeHtml(r.edl_code) + "</div></div>" +
           '<span class="status-badge status-' + escapeHtml(r.status) + '">' + escapeHtml(statusText) + "</span>" +

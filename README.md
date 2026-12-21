@@ -11,23 +11,39 @@
 
 ## Why This Exists
 
-Public hospital medicine stock portals are often heavy, desktop-only, or hard to read on mobile connections. **CGMSC Medicine Finder** turns CGMSCL & DPDMIS open stock snapshots into a clean, fast, bilingual (**English / हिन्दी**), mobile-first web app that works even offline over `file://`.
+Public hospital medicine stock portals are often heavy, desktop-only, or hard to read on mobile connections. **CGMSC Medicine Finder** turns CGMSCL's live public **Aushadhi Darpan JSON API** (`dpdmis.in/CGMSCHO_API2/api`) into a clean, fast, bilingual (**English / हिन्दी**), mobile-first web app that also works offline over `file://`.
 
-> **Disclaimer:** This is an **unofficial** citizen utility built for public accessibility using open data concepts from CGMSCL & DPDMIS. It is **not** an official Chhattisgarh Government portal. Always verify critical medicine availability directly at your nearest hospital dispensary counter.
+> **Disclaimer:** This is an **unofficial** citizen utility built for public accessibility using CGMSCL & DPDMIS open data. It is **not** an official Chhattisgarh Government portal. Always verify critical medicine availability directly at your nearest hospital dispensary counter.
+
+## Data Freshness & Transparency
+
+| Data Tier | Facilities Covered | Update Source |
+| :--- | :--- | :--- |
+| **Live Sync (`● Live Sync`)** | **7 District Drug Warehouses** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Ambikapur/Surguja, Jagdalpur/Bastar) | Synced **twice daily (10:30 AM & 4:30 PM IST)** directly from CGMSCL's public JSON API (`HO/CGMSCItemStock` + `HO/WarehouseWiseStock`) |
+| **Reference Snapshot (`Reference Snapshot`)** | **29 District Hospitals, Medical Colleges, CHCs & PHCs** | Clearly labeled as reference snapshots because live individual dispensary shelf stock requires an official DPDMIS Facility Online login |
 
 ## Key Features
 
 | Feature | What It Does |
 | :--- | :--- |
 | **50 Core CGMSC EDL Drugs** | Tracks Fever/Pain, Antibiotics, Respiratory, Diabetes, Hypertension, Maternal/Pediatric, GI, Vitamins (including **Vitamin B-Complex**), & Emergency IVs |
-| **36 Named Govt Health Centers** | Covers **7 Districts** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Surguja, Bastar). The **7 District Drug Warehouses** sync live daily from `dpdmis.in`; the **29 Hospitals/CHCs/PHCs** are clearly labeled as **Reference Snapshots** (live dispensary stock requires DPDMIS login) |
-| **Clear Dual Timestamps** | Shows both **Facility Updated** (when each hospital/center updated its stock) and **Data Published** (when the website snapshot was published) |
-| **1-Tap Quick Search & Pagination** | Popular medicine chips (`Paracetamol`, `Vitamin B-Complex`, `Azithromycin`, `ORS`, `Metformin`, `Amlodipine`) plus 8-card pagination with **Show More** |
-| **Out-of-Stock & Same-Salt Rescue** | Automatically highlights nearest in-district hospitals with stock + in-stock **same-salt therapeutic equivalents** |
+| **36 Named Govt Health Centers** | Covers **7 Districts** with per-card status badges showing **Live Sync** warehouses vs. **Reference Snapshot** facilities |
+| **Clear Dual Timestamps** | Shows both **Facility Updated** (when the warehouse/facility stock was updated) and **Data Published** (when the site snapshot was synced) |
+| **Smart Search, Sort & Pagination** | Popular 1-tap medicine chips, **Sort By** dropdown (*Available First*, *Most Stock*, *Medicine A–Z*, *Hospital A–Z*), and 8-card pagination with **Show More** |
+| **Color-Coded Scannable Cards** | Green/amber/red left accent bars, subtle hover lift, sticky tabs, and mobile-optimized action grids |
+| **Out-of-Stock & Same-Salt Rescue** | Automatically highlights nearest in-district facilities with stock + in-stock **same-salt therapeutic equivalents** |
 | **My Medicine List (`+ My List`)** | Add 2–6 medicines to check which nearby hospital has all of them in stock at once, copy a WhatsApp-ready summary, or print/export CSV |
 | **3 Clean Visual Themes** | **Light**, **Dark**, and **High Contrast** for outdoor sunlight |
 | **Bilingual (`EN \| हिं`)** | Full interface, medicine names, usages, and facility names in English and Hindi |
-| **Daily Automated Sync** | GitHub Actions runs `scripts/update_data.py` twice daily at **10:30 AM & 4:30 PM IST** with atomic JSON updates |
+
+## How Automated Sync Works
+
+GitHub Actions runs `.github/workflows/daily_sync.yml` twice daily at **10:30 AM IST and 4:30 PM IST** (`cron: "0 5,11 * * *"`), executing `scripts/update_data.py`:
+
+1. **Fetch Live Catalog:** Calls `GET https://dpdmis.in/CGMSCHO_API2/api/HO/CGMSCItemStock?WHID=0&mcatid=1&userid=0&EDLNedl=0&mitemid=0&searchP=0&coll_cmho=0`.
+2. **Match EDL Items:** Maps each of the 50 EDL medicines to its CGMSCL `itemid` using active salt, strength (`strengthH1`), and dosage form (`itemtypename`).
+3. **Fetch Per-Warehouse Stock:** Calls `GET https://dpdmis.in/CGMSCHO_API2/api/HO/WarehouseWiseStock?whid=0&mitemid=<itemid>` to pull exact `readyforissue`, `pending`, and `issuedfy` values for each district warehouse.
+4. **Atomic Safe Updates:** Updates `data/cgmsc_data.json`, refreshes the embedded `FALLBACK_DATA` inside `assets/js/data.js`, and writes full status/error telemetry into `data/sync_log.json`. If the API is unreachable or returns no matches, the existing snapshot is preserved safely.
 
 ## Keyboard Shortcuts
 
@@ -41,20 +57,22 @@ Public hospital medicine stock portals are often heavy, desktop-only, or hard to
 
 ```text
 cgmsc-stock-finder/
-├── index.html                        # Clean civic health portal HTML5 shell
+├── index.html                        # Clean civic health portal shell + SEO & JSON-LD schema
 ├── README.md                         # Project documentation
+├── robots.txt                        # Search engine crawler directives
+├── sitemap.xml                       # XML sitemap for Google Search Console
 ├── assets/
-│   ├── css/theme.css                 # Light, Dark & High Contrast theme styles + print layout
+│   ├── css/theme.css                 # Light, Dark & High Contrast themes, badges & mobile layout
 │   └── js/
 │       ├── data.js                   # Embedded FALLBACK_DATA + offline/online data engine
 │       ├── audio.js                  # Optional Web Audio API UI feedback
 │       ├── ui.js                     # XSS-safe DOM renderer, EN/HI i18n, CSV & Print List
-│       └── app.js                    # State controller, filters, pagination & shortcuts
+│       └── app.js                    # State controller, filters, sorting, pagination & shortcuts
 ├── data/
 │   ├── cgmsc_data.json               # 7 districts, 36 health centers, 50 EDL drugs (1,731 records)
-│   └── sync_log.json                 # Last sync & publish telemetry
+│   └── sync_log.json                 # Last sync timestamp, source status & diagnostics
 ├── scripts/
-│   └── update_data.py                # Fault-tolerant DPDMIS WebForms scraper
+│   └── update_data.py                # Live CGMSCHO_API2 JSON sync script
 └── .github/
     └── workflows/daily_sync.yml      # Twice-daily (10:30 AM & 4:30 PM IST) GitHub Actions cron
 ```
@@ -66,6 +84,7 @@ cgmsc-stock-finder/
    ```bash
    python3 -m http.server 8080
    ```
-3. **GitHub Pages + Daily Sync:**
+3. **GitHub Pages + Automated Sync:**
    - Enable **Settings → Pages** on `main` / `/ (root)`.
    - Enable **Settings → Actions → General → Workflow permissions → Read and write permissions**.
+   - Manually trigger a sync anytime via `gh workflow run daily_sync.yml` or from the **Actions** tab on GitHub.
