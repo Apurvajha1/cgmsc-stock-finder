@@ -1,9 +1,9 @@
 {
-  "last_attempt": "2026-12-21T22:21:03+05:30",
-  "last_success": "2026-12-21T22:21:03+05:30",
+  "last_attempt": "2026-12-21T22:26:59+05:30",
+  "last_success": "2026-12-21T22:26:59+05:30",
   "source_status": "LIVE_DPDMIS_SYNC",
   "records_parsed": 720,
-  "scraper_version": "5.0.0-json-api",
+  "scraper_version": "5.1.0-multi-source",
   "last_error": null,
   "matched_updates": 315,
   "matched_edl": 45,
@@ -15,5 +15,15 @@
     "raipur",
     "rajnandgaon",
     "surguja"
-  ]
+  ],
+  "warehouse_ids": {
+    "surguja": 2615,
+    "bilaspur": 2614,
+    "durg": 2616,
+    "bastar": 2618,
+    "korba": 2626,
+    "raipur": 2617,
+    "rajnandgaon": 2620
+  },
+  "facility_issuance_updates": 0
 }

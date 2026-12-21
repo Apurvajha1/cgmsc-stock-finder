@@ -7,8 +7,8 @@
   "meta": {
     "app_name": "CGMSC Medicine Finder",
     "source": "CGMSCL / DPDMIS Live JSON API (dpdmis.in)",
-    "last_updated": "2026-12-21T22:21:03+05:30",
-    "published_at": "2026-12-21T22:21:03+05:30",
+    "last_updated": "2026-12-21T22:26:59+05:30",
+    "published_at": "2026-12-21T22:26:59+05:30",
     "total_edl": 50,
     "total_facilities": 36,
     "total_records": 1731
@@ -60,7 +60,7 @@
       "block": "Korba",
       "distance_km_from_hq": 2,
       "opd_hours": "10:00–17:00 (24x7 Dispatch)",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "KOR-DH-01",
@@ -170,7 +170,7 @@
       "block": "Raipur",
       "distance_km_from_hq": 5,
       "opd_hours": "10:00–17:00 (24x7 Dispatch)",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "RPR-MC-01",
@@ -236,7 +236,7 @@
       "block": "Bilaspur",
       "distance_km_from_hq": 4,
       "opd_hours": "10:00–17:00",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "BSP-MC-01",
@@ -291,7 +291,7 @@
       "block": "Durg",
       "distance_km_from_hq": 3,
       "opd_hours": "10:00–17:00",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "DRG-DH-01",
@@ -346,7 +346,7 @@
       "block": "Rajnandgaon",
       "distance_km_from_hq": 4,
       "opd_hours": "10:00–17:00",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "RJN-MC-01",
@@ -390,7 +390,7 @@
       "block": "Ambikapur",
       "distance_km_from_hq": 3,
       "opd_hours": "10:00–17:00",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "SRG-MC-01",
@@ -423,7 +423,7 @@
       "block": "Jagdalpur",
       "distance_km_from_hq": 4,
       "opd_hours": "10:00–17:00",
-      "last_updated_at": "2026-12-21T22:21:03+05:30"
+      "last_updated_at": "2026-12-21T22:26:59+05:30"
     },
     {
       "id": "BST-MC-01",
@@ -1112,10 +1112,12 @@
         140829,
         140829,
         140829,
-        140829,
+        3761,
         3761
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 49878,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1127,11 +1129,13 @@
         21,
         21,
         21,
-        21,
+        11,
         11,
         11
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 17595,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1147,7 +1151,9 @@
         163,
         163
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4146,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1160,10 +1166,12 @@
         58,
         58,
         58,
-        58,
+        4235,
         4235
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 12489,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1171,15 +1179,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        63,
         58,
         52,
         52,
         46,
         54,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 1515,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1195,7 +1205,9 @@
         11038,
         11038
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 9755,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1208,10 +1220,12 @@
         5283,
         5283,
         5283,
-        5283,
+        9,
         9
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 14885,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1224,10 +1238,12 @@
         0,
         0,
         0,
-        0,
+        1365,
         1365
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 6686,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1240,10 +1256,12 @@
         8660,
         8660,
         8660,
-        8660,
+        1035,
         1035
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 938,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1255,11 +1273,13 @@
         9132,
         9132,
         9132,
-        9132,
         9127,
+        80,
         80
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 7386,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1272,10 +1292,12 @@
         888,
         888,
         888,
-        888,
+        23,
         23
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 10717,
+      "pending_qc": 3788
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1303,11 +1325,13 @@
         1550,
         1550,
         1550,
-        1550,
+        750,
         750,
         750
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19700,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1323,7 +1347,9 @@
         0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 3450,
+      "pending_qc": 8148
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1336,10 +1362,12 @@
         4350,
         4350,
         4350,
-        4350,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 500,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1368,10 +1396,12 @@
         32000,
         32000,
         32000,
-        32000,
+        16730,
         16730
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 25530,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1379,15 +1409,17 @@
       "qty_packs": 16730,
       "reorder_level": 100,
       "trend_7d": [
-        678,
         634,
         624,
         697,
         608,
         621,
+        16730,
         16730
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 25530,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1403,7 +1435,9 @@
         9280,
         9280
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 9352,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1416,10 +1450,12 @@
         20700,
         20700,
         20700,
-        20700,
+        19311,
         19311
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 31063,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1432,10 +1468,12 @@
         102720,
         102720,
         102720,
-        102720,
+        6077,
         6077
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10967,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1451,7 +1489,9 @@
         30,
         30
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3239,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1464,10 +1504,12 @@
         35702,
         35702,
         35702,
-        35702,
+        25045,
         25045
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 26542,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1475,15 +1517,17 @@
       "qty_packs": 102,
       "reorder_level": 100,
       "trend_7d": [
-        74,
         73,
         72,
         74,
         64,
         65,
+        102,
         102
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 9470,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1495,11 +1539,13 @@
         16200,
         16200,
         16200,
-        16200,
+        14200,
         14200,
         14200
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 132435,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1515,7 +1561,9 @@
         119380,
         119380
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 200300,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1523,15 +1571,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        358,
         343,
         297,
         283,
         273,
         318,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 1520,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1544,10 +1594,12 @@
         445,
         445,
         445,
-        445,
+        44504,
         44504
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 45994,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1555,15 +1607,17 @@
       "qty_packs": 1206,
       "reorder_level": 150,
       "trend_7d": [
-        1397,
         1289,
         1383,
         1390,
         1281,
         1504,
+        1206,
         1206
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3494,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1576,10 +1630,12 @@
         270,
         270,
         270,
-        270,
+        77758,
         77758
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 154617,
+      "pending_qc": 2860
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1608,10 +1664,12 @@
         102,
         102,
         102,
-        102,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 44730,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1627,7 +1685,9 @@
         2981,
         2981
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3450,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1639,11 +1699,13 @@
         21553,
         21553,
         21553,
-        21553,
+        20083,
         20083,
         20083
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 21397,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1651,15 +1713,17 @@
       "qty_packs": 3417,
       "reorder_level": 100,
       "trend_7d": [
-        3847,
         0,
         0,
         0,
         0,
         0,
+        3417,
         3417
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10542,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1671,11 +1735,13 @@
         6537,
         6537,
         6537,
-        6537,
+        6427,
         6427,
         6427
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 16838,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1687,11 +1753,13 @@
         10145,
         10145,
         10145,
-        10145,
         9845,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 2165,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1699,15 +1767,17 @@
       "qty_packs": 581,
       "reorder_level": 100,
       "trend_7d": [
-        560,
         611,
         643,
         558,
         639,
         577,
+        581,
         581
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 12681,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1715,15 +1785,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        1068,
         986,
         898,
         1152,
         1033,
         1002,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 2719,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1735,11 +1807,13 @@
         6,
         6,
         6,
-        6,
         4,
+        1401,
         1401
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1068,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1755,7 +1829,9 @@
         21,
         21
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 63,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1768,10 +1844,12 @@
         635,
         635,
         635,
-        635,
+        134,
         134
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 409,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1811,15 +1889,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        840,
         772,
         790,
         676,
         705,
         714,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 70,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1832,10 +1912,12 @@
         400,
         400,
         400,
-        400,
+        141,
         141
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 987,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1847,11 +1929,13 @@
         1047,
         1047,
         1047,
-        1047,
         847,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1864,10 +1948,12 @@
         10797,
         10797,
         10797,
-        10797,
+        722,
         722
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 925,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1875,15 +1961,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        793,
         742,
         672,
         723,
         578,
         675,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DDW-01",
@@ -1899,7 +1987,9 @@
         25,
         25
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 100,
+      "pending_qc": 0
     },
     {
       "facility_id": "KOR-DH-01",
@@ -8488,10 +8578,12 @@
         248570,
         248570,
         248570,
-        248570,
+        40388,
         40388
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 107088,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8500,14 +8592,16 @@
       "reorder_level": 150,
       "trend_7d": [
         2352,
-        2352,
         2252,
         2252,
         2252,
         1868,
+        1868,
         1868
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 83848,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8523,7 +8617,9 @@
         704,
         704
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 15354,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8532,14 +8628,16 @@
       "reorder_level": 100,
       "trend_7d": [
         27244,
-        27244,
         24184,
         24184,
         24184,
         20974,
+        2094,
         2094
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 53904,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8547,15 +8645,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        487,
         546,
         588,
         628,
         592,
         533,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 3757,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8568,10 +8668,12 @@
         1858,
         1858,
         1858,
-        1858,
+        22081,
         22081
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19219,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8584,10 +8686,12 @@
         2272,
         2272,
         2272,
-        2272,
+        2799,
         2799
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 27789,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8600,10 +8704,12 @@
         0,
         0,
         0,
-        0,
+        2044,
         2044
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 5819,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8616,10 +8722,12 @@
         15175,
         15175,
         15175,
-        15175,
+        1255,
         1255
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1997,
+      "pending_qc": 1160
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8628,14 +8736,16 @@
       "reorder_level": 100,
       "trend_7d": [
         28302,
-        28302,
         28202,
         28202,
         28202,
         28202,
+        2802,
         2802
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 17086,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8648,10 +8758,12 @@
         68315,
         68315,
         68315,
-        68315,
+        7830,
         7830
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 20756,
+      "pending_qc": 2999
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8675,15 +8787,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        942,
         1197,
         1092,
         1226,
         932,
         1056,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 250500,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8691,15 +8805,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        672,
         667,
         636,
         696,
         598,
         696,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 16034,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8712,10 +8828,12 @@
         0,
         0,
         0,
-        0,
+        4752,
         4752
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 898,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8744,10 +8862,12 @@
         9400,
         9400,
         9400,
-        9400,
+        41309,
         41309
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 108804,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8755,15 +8875,17 @@
       "qty_packs": 41309,
       "reorder_level": 100,
       "trend_7d": [
-        282,
         329,
         321,
         303,
         278,
         318,
+        41309,
         41309
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 108804,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8772,14 +8894,16 @@
       "reorder_level": 100,
       "trend_7d": [
         17827,
-        17827,
+        17677,
         17677,
         17677,
         17677,
         17677,
         17677
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 39988,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8792,10 +8916,12 @@
         5470,
         5470,
         5470,
-        5470,
+        760,
         760
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 157665,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8808,10 +8934,12 @@
         300,
         300,
         300,
-        300,
+        19182,
         19182
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 21049,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8827,7 +8955,9 @@
         9935,
         9935
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4131,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8840,10 +8970,12 @@
         105617,
         105617,
         105617,
-        105617,
+        79241,
         79241
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 61485,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8851,15 +8983,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        382,
         464,
         437,
         363,
         491,
         418,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 24,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8872,10 +9006,12 @@
         5531,
         5531,
         5531,
-        5531,
+        93070,
         93070
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 156480,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8891,7 +9027,9 @@
         601200,
         601200
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1026350,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8900,14 +9038,16 @@
       "reorder_level": 100,
       "trend_7d": [
         4677,
-        4677,
+        4667,
         4667,
         4667,
         4667,
         4667,
         4667
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1929,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8920,10 +9060,12 @@
         451,
         451,
         451,
-        451,
+        67289,
         67289
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 98811,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8931,15 +9073,17 @@
       "qty_packs": 8,
       "reorder_level": 150,
       "trend_7d": [
-        1591,
         1803,
         1773,
         1429,
         1632,
         1647,
+        8,
         8
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3034,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8955,7 +9099,9 @@
         155249,
         155249
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 312656,
+      "pending_qc": 11100
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8984,10 +9130,12 @@
         138463,
         138463,
         138463,
-        138463,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 98048,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -8996,14 +9144,16 @@
       "reorder_level": 100,
       "trend_7d": [
         2020,
-        2020,
+        1870,
         1870,
         1870,
         1870,
         1870,
         1870
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 13391,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9012,14 +9162,16 @@
       "reorder_level": 100,
       "trend_7d": [
         122489,
-        122489,
+        122469,
         122469,
         122469,
         122469,
         122469,
         122469
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 26347,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9032,10 +9184,12 @@
         0,
         0,
         0,
-        0,
+        20273,
         20273
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 20863,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9047,11 +9201,13 @@
         15007,
         15007,
         15007,
-        15007,
+        14527,
         14527,
         14527
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 43360,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9067,7 +9223,9 @@
         4308,
         4308
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7016,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9075,15 +9233,17 @@
       "qty_packs": 10356,
       "reorder_level": 100,
       "trend_7d": [
-        418,
         392,
         381,
         447,
         374,
         385,
+        10356,
         10356
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 33096,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9099,7 +9259,9 @@
         3079,
         3079
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4916,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9111,11 +9273,13 @@
         89,
         89,
         89,
-        89,
         87,
+        3850,
         3850
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2930,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9131,7 +9295,9 @@
         1336,
         1336
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 693,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9144,10 +9310,12 @@
         728,
         728,
         728,
-        728,
+        3997,
         3997
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2972,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9187,15 +9355,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        1062,
         1141,
         979,
         1079,
         935,
         1022,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 108,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9208,10 +9378,12 @@
         452,
         452,
         452,
-        452,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 1279,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9224,10 +9396,12 @@
         545,
         545,
         545,
-        545,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9240,10 +9414,12 @@
         2150,
         2150,
         2150,
-        2150,
+        3813,
         3813
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 6511,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9256,10 +9432,12 @@
         271,
         271,
         271,
-        271,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 250,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-DDW-01",
@@ -9272,10 +9450,12 @@
         21811,
         21811,
         21811,
-        21811,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 516,
+      "pending_qc": 0
     },
     {
       "facility_id": "RPR-MC-01",
@@ -13128,10 +13308,12 @@
         344450,
         344450,
         344450,
-        344450,
+        47568,
         47568
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 91711,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13139,7 +13321,7 @@
       "qty_packs": 475,
       "reorder_level": 150,
       "trend_7d": [
-        575,
+        475,
         475,
         475,
         475,
@@ -13147,7 +13329,9 @@
         475,
         475
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 56600,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13163,7 +13347,9 @@
         161,
         161
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 11155,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13176,10 +13362,12 @@
         2119,
         2119,
         2119,
-        2119,
+        8670,
         8670
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 42474,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13192,10 +13380,12 @@
         2180,
         2180,
         2180,
-        2180,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 3168,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13203,15 +13393,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        9300,
         9100,
         9100,
         9100,
         9100,
         9100,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 12114,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13224,10 +13416,12 @@
         208,
         208,
         208,
-        208,
+        1265,
         1265
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 26946,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13240,10 +13434,12 @@
         0,
         0,
         0,
-        0,
+        453,
         453
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 9159,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13256,10 +13452,12 @@
         12838,
         12838,
         12838,
-        12838,
+        672,
         672
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2201,
+      "pending_qc": 1329
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13267,15 +13465,17 @@
       "qty_packs": 662,
       "reorder_level": 100,
       "trend_7d": [
-        16554,
         16354,
         16354,
         16354,
         16354,
         16354,
+        662,
         662
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19709,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13283,15 +13483,17 @@
       "qty_packs": 903,
       "reorder_level": 100,
       "trend_7d": [
-        44586,
         43886,
         43886,
         43886,
         43886,
         43886,
+        903,
         903
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 22468,
+      "pending_qc": 5169
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13315,15 +13517,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        1111,
         1057,
         1198,
         1191,
         1017,
         1117,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 149398,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13331,15 +13535,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        663,
         507,
         644,
         507,
         562,
         571,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 12321,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13352,10 +13558,12 @@
         1882,
         1882,
         1882,
-        1882,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 230,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13384,10 +13592,12 @@
         14530,
         14530,
         14530,
-        14530,
+        45344,
         45344
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 87840,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13395,15 +13605,17 @@
       "qty_packs": 45344,
       "reorder_level": 100,
       "trend_7d": [
-        1046,
         909,
         1006,
         1118,
         1149,
         1047,
+        45344,
         45344
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 87840,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13419,7 +13631,9 @@
         29471,
         29471
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19919,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13432,10 +13646,12 @@
         1800,
         1800,
         1800,
-        1800,
+        15933,
         15933
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 97538,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13448,10 +13664,12 @@
         41200,
         41200,
         41200,
-        41200,
+        16074,
         16074
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 28726,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13459,7 +13677,7 @@
       "qty_packs": 6170,
       "reorder_level": 100,
       "trend_7d": [
-        3643,
+        6170,
         6170,
         6170,
         6170,
@@ -13467,7 +13685,9 @@
         6170,
         6170
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3420,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13480,10 +13700,12 @@
         78462,
         78462,
         78462,
-        78462,
+        41227,
         41227
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 87304,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13496,10 +13718,12 @@
         0,
         0,
         0,
-        0,
+        216,
         216
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 14770,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13507,15 +13731,17 @@
       "qty_packs": 126180,
       "reorder_level": 150,
       "trend_7d": [
-        134080,
         131180,
         131180,
         131180,
         131180,
         126180,
+        126180,
         126180
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 115871,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13528,10 +13754,12 @@
         250,
         250,
         250,
-        250,
+        38600,
         38600
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 281800,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13547,7 +13775,9 @@
         5235,
         5235
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1983,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13560,10 +13790,12 @@
         18,
         18,
         18,
-        18,
+        91548,
         91548
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 58472,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13571,15 +13803,17 @@
       "qty_packs": 86,
       "reorder_level": 150,
       "trend_7d": [
-        1278,
         1426,
         1406,
         1209,
         1402,
         1322,
+        86,
         86
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3758,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13587,7 +13821,7 @@
       "qty_packs": 225819,
       "reorder_level": 150,
       "trend_7d": [
-        225919,
+        225819,
         225819,
         225819,
         225819,
@@ -13595,7 +13829,9 @@
         225819,
         225819
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 182310,
+      "pending_qc": 15100
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13624,10 +13860,12 @@
         1906,
         1906,
         1906,
-        1906,
+        15,
         15
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 49485,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13635,7 +13873,7 @@
       "qty_packs": 4512,
       "reorder_level": 100,
       "trend_7d": [
-        4532,
+        4512,
         4512,
         4512,
         4512,
@@ -13643,7 +13881,9 @@
         4512,
         4512
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 14196,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13659,7 +13899,9 @@
         94440,
         94440
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 22232,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13672,10 +13914,12 @@
         0,
         0,
         0,
-        0,
+        9142,
         9142
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 16302,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13683,15 +13927,17 @@
       "qty_packs": 11712,
       "reorder_level": 100,
       "trend_7d": [
-        11762,
         11732,
         11732,
         11732,
         11732,
         11712,
+        11712,
         11712
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 31459,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13699,7 +13945,7 @@
       "qty_packs": 2622,
       "reorder_level": 100,
       "trend_7d": [
-        2702,
+        2622,
         2622,
         2622,
         2622,
@@ -13707,7 +13953,9 @@
         2622,
         2622
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 5753,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13715,15 +13963,17 @@
       "qty_packs": 8097,
       "reorder_level": 100,
       "trend_7d": [
-        55,
         63,
         65,
         57,
         55,
         64,
+        8097,
         8097
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 32060,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13731,7 +13981,7 @@
       "qty_packs": 2390,
       "reorder_level": 100,
       "trend_7d": [
-        2395,
+        2390,
         2390,
         2390,
         2390,
@@ -13739,7 +13989,9 @@
         2390,
         2390
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 6731,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13752,10 +14004,12 @@
         7,
         7,
         7,
-        7,
+        3820,
         3820
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4060,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13771,7 +14025,9 @@
         339,
         339
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 571,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13784,10 +14040,12 @@
         1810,
         1810,
         1810,
-        1810,
+        3505,
         3505
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3636,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13827,15 +14085,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        918,
         956,
         840,
         865,
         712,
         834,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 30,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13848,10 +14108,12 @@
         6100,
         6100,
         6100,
-        6100,
+        10,
         10
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 875,
+      "pending_qc": 1379
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13867,7 +14129,9 @@
         839,
         839
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3041,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13880,10 +14144,12 @@
         1051,
         1051,
         1051,
-        1051,
+        1308,
         1308
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1810,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13891,15 +14157,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        2612,
         2592,
         2592,
         2592,
         2592,
         2592,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-DDW-01",
@@ -13915,7 +14183,9 @@
         368,
         368
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 772,
+      "pending_qc": 0
     },
     {
       "facility_id": "BSP-MC-01",
@@ -16967,11 +17237,13 @@
         243531,
         243531,
         243531,
-        243531,
         243031,
+        7259,
         7259
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 91575,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -16983,11 +17255,13 @@
         4916,
         4916,
         4916,
-        4916,
+        4616,
         4616,
         4616
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 58778,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17003,7 +17277,9 @@
         254,
         254
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 12933,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17011,15 +17287,17 @@
       "qty_packs": 608,
       "reorder_level": 100,
       "trend_7d": [
-        81,
         76,
         76,
         76,
         76,
         76,
+        608,
         608
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 43046,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17032,10 +17310,12 @@
         500,
         500,
         500,
-        500,
+        23,
         23
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3069,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17047,11 +17327,13 @@
         980,
         980,
         980,
-        980,
+        930,
         930,
         930
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 29370,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17064,10 +17346,12 @@
         5590,
         5590,
         5590,
-        5590,
+        979,
         979
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 31839,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17080,10 +17364,12 @@
         0,
         0,
         0,
-        0,
+        1786,
         1786
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10707,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17095,11 +17381,13 @@
         4366,
         4366,
         4366,
-        4366,
         4266,
+        1383,
         1383
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2796,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17112,10 +17400,12 @@
         16782,
         16782,
         16782,
-        16782,
+        288,
         288
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 16041,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17127,11 +17417,13 @@
         13373,
         13373,
         13373,
-        13373,
         13313,
+        1261,
         1261
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 24281,
+      "pending_qc": 2699
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17159,11 +17451,13 @@
         495,
         495,
         495,
-        495,
+        2495,
         2495,
         2495
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 195905,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17175,11 +17469,13 @@
         7416,
         7416,
         7416,
-        7416,
+        7366,
         7366,
         7366
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 24847,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17192,10 +17488,12 @@
         1069,
         1069,
         1069,
-        1069,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 586,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17224,10 +17522,12 @@
         4900,
         4900,
         4900,
-        4900,
+        23386,
         23386
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 123709,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17235,15 +17535,17 @@
       "qty_packs": 23386,
       "reorder_level": 100,
       "trend_7d": [
-        639,
         605,
         632,
         588,
         510,
         593,
+        23386,
         23386
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 123709,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17255,11 +17557,13 @@
         7443,
         7443,
         7443,
-        7443,
+        7393,
         7393,
         7393
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 36985,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17272,10 +17576,12 @@
         50,
         50,
         50,
-        50,
+        14977,
         14977
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 166665,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17288,10 +17594,12 @@
         4000,
         4000,
         4000,
-        4000,
+        13669,
         13669
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 27196,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17303,11 +17611,13 @@
         8832,
         8832,
         8832,
-        8832,
+        9485,
         9485,
         9485
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 6916,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17320,10 +17630,12 @@
         74888,
         74888,
         74888,
-        74888,
+        30461,
         30461
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 92961,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17331,15 +17643,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        681,
         690,
         652,
         666,
         610,
         678,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 35,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17351,11 +17665,13 @@
         37030,
         37030,
         37030,
-        37030,
+        31930,
         31930,
         31930
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 141310,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17363,15 +17679,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        781,
         670,
         700,
         665,
         654,
         770,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17379,15 +17697,17 @@
       "qty_packs": 321,
       "reorder_level": 100,
       "trend_7d": [
-        26,
         21,
+        321,
         321,
         321,
         321,
         321,
         321
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1703,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17400,10 +17720,12 @@
         18,
         18,
         18,
-        18,
+        27374,
         27374
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 74480,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17411,15 +17733,17 @@
       "qty_packs": 4836,
       "reorder_level": 150,
       "trend_7d": [
-        880,
         894,
         1098,
         874,
         1083,
         962,
+        4836,
         4836
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3544,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17431,11 +17755,13 @@
         83623,
         83623,
         83623,
-        83623,
+        83423,
         83423,
         83423
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 229715,
+      "pending_qc": 26170
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17464,10 +17790,12 @@
         8,
         8,
         8,
-        8,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 67010,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17483,7 +17811,9 @@
         209,
         209
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 9711,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17491,7 +17821,7 @@
       "qty_packs": 9157,
       "reorder_level": 100,
       "trend_7d": [
-        9167,
+        9157,
         9157,
         9157,
         9157,
@@ -17499,7 +17829,9 @@
         9157,
         9157
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 100991,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17512,10 +17844,12 @@
         0,
         0,
         0,
-        0,
+        13334,
         13334
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 16334,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17523,15 +17857,17 @@
       "qty_packs": 7844,
       "reorder_level": 100,
       "trend_7d": [
-        7939,
         7879,
         7879,
         7879,
         7879,
         7844,
+        7844,
         7844
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 38061,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17543,11 +17879,13 @@
         1582,
         1582,
         1582,
-        1582,
+        1581,
         1581,
         1581
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7329,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17555,15 +17893,17 @@
       "qty_packs": 846,
       "reorder_level": 100,
       "trend_7d": [
-        88,
         97,
         97,
         79,
         78,
         89,
+        846,
         846
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 24340,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17579,7 +17919,9 @@
         699,
         699
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7890,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17592,10 +17934,12 @@
         6,
         6,
         6,
-        6,
+        2164,
         2164
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3399,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17603,15 +17947,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        90,
         96,
         100,
         97,
         83,
         90,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17619,15 +17965,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        20,
         18,
         18,
         18,
         18,
         18,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 3630,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17667,15 +18015,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        467,
         504,
         505,
         527,
         450,
         488,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 130,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17688,10 +18038,12 @@
         3735,
         3735,
         3735,
-        3735,
+        63,
         63
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 1817,
+      "pending_qc": 1539
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17704,10 +18056,12 @@
         300,
         300,
         300,
-        300,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17720,10 +18074,12 @@
         0,
         0,
         0,
-        0,
+        4366,
         4366
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2500,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17735,11 +18091,13 @@
         4629,
         4629,
         4629,
-        4629,
         4039,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 4138,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DDW-01",
@@ -17755,7 +18113,9 @@
         2159,
         2159
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2150,
+      "pending_qc": 0
     },
     {
       "facility_id": "DRG-DH-01",
@@ -20808,10 +21168,12 @@
         18112,
         18112,
         18112,
-        18112,
+        8294,
         8294
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 78510,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20819,15 +21181,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        535,
         432,
         503,
         511,
         558,
         489,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 27274,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20840,10 +21204,12 @@
         4580,
         4580,
         4580,
-        4580,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 9267,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20855,11 +21221,13 @@
         2000,
         2000,
         2000,
-        2000,
         1800,
+        600,
         600
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 25595,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20867,15 +21235,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        1034,
         932,
         955,
         1172,
         1157,
         1033,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 2134,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20883,15 +21253,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        1262,
         1488,
         1165,
         1147,
         1479,
         1331,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 21970,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20904,10 +21276,12 @@
         4020,
         4020,
         4020,
-        4020,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 19621,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20920,10 +21294,12 @@
         0,
         0,
         0,
-        0,
+        2031,
         2031
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7984,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20936,10 +21312,12 @@
         6886,
         6886,
         6886,
-        6886,
+        280,
         280
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1836,
+      "pending_qc": 1569
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20947,15 +21325,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        52,
         40,
         45,
         49,
         41,
         46,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 12976,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20968,10 +21348,12 @@
         132269,
         132269,
         132269,
-        132269,
+        4721,
         4721
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 20875,
+      "pending_qc": 2557
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -20995,15 +21377,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        726,
         852,
         778,
         889,
         720,
         837,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 120900,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21011,15 +21395,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        439,
         443,
         542,
         519,
         524,
         483,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 9249,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21032,10 +21418,12 @@
         2645,
         2645,
         2645,
-        2645,
+        1738,
         1738
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2608,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21067,7 +21455,9 @@
         48799,
         48799
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 57571,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21075,15 +21465,17 @@
       "qty_packs": 48799,
       "reorder_level": 100,
       "trend_7d": [
-        422,
         419,
         545,
         415,
         522,
         479,
+        48799,
         48799
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 57571,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21099,7 +21491,9 @@
         16465,
         16465
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 15713,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21112,10 +21506,12 @@
         500,
         500,
         500,
-        500,
+        10625,
         10625
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 107927,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21127,11 +21523,13 @@
         9099,
         9099,
         9099,
-        9099,
+        9097,
         9097,
         9097
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19007,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21139,15 +21537,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        696,
         624,
         544,
         672,
         589,
         603,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 4458,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21160,10 +21560,12 @@
         31330,
         31330,
         31330,
-        31330,
+        19403,
         19403
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 77193,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21172,14 +21574,16 @@
       "reorder_level": 100,
       "trend_7d": [
         4,
-        4,
         5,
         5,
         5,
         0,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 2826,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21191,11 +21595,13 @@
         139800,
         139800,
         139800,
-        139800,
+        134800,
         134800,
         134800
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 129780,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21211,7 +21617,9 @@
         2000,
         2000
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 25000,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21223,11 +21631,13 @@
         520,
         520,
         520,
-        520,
+        515,
         515,
         515
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2792,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21240,10 +21650,12 @@
         24644,
         24644,
         24644,
-        24644,
+        40606,
         40606
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 61073,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21251,15 +21663,17 @@
       "qty_packs": 555,
       "reorder_level": 150,
       "trend_7d": [
-        1312,
         1621,
         1237,
         1373,
         1220,
         1405,
+        555,
         555
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4085,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21271,11 +21685,13 @@
         81800,
         81800,
         81800,
-        81800,
+        81700,
         81700,
         81700
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 170790,
+      "pending_qc": 18112
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21303,11 +21719,13 @@
         138560,
         138560,
         138560,
-        138560,
         137960,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 38485,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21323,7 +21741,9 @@
         782,
         782
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 5340,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21339,7 +21759,9 @@
         69799,
         69799
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 24684,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21352,10 +21774,12 @@
         0,
         0,
         0,
-        0,
+        9058,
         9058
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10830,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21367,11 +21791,13 @@
         5422,
         5422,
         5422,
-        5422,
+        4922,
         4922,
         4922
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 27004,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21383,11 +21809,13 @@
         661,
         661,
         661,
-        661,
+        641,
         641,
         641
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3559,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21395,15 +21823,17 @@
       "qty_packs": 1438,
       "reorder_level": 100,
       "trend_7d": [
-        480,
         525,
         431,
         487,
         423,
         472,
+        1438,
         1438
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 22944,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21415,11 +21845,13 @@
         671,
         671,
         671,
-        671,
+        661,
         661,
         661
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 4808,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21431,11 +21863,13 @@
         1429,
         1429,
         1429,
-        1429,
+        1359,
         1359,
         1359
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2088,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21443,15 +21877,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        4,
         5,
         4,
         4,
         5,
         0,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 76,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21464,10 +21900,12 @@
         99,
         99,
         99,
-        99,
+        4633,
         4633
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1193,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21507,15 +21945,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        648,
         569,
         588,
         634,
         627,
         564,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 402,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21531,7 +21971,9 @@
         0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 100,
+      "pending_qc": 2609
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21539,15 +21981,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        1111,
         903,
         1076,
         932,
         973,
         1048,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21563,7 +22007,9 @@
         5468,
         5468
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1805,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21571,15 +22017,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        983,
         958,
         972,
         1131,
         1058,
         1032,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-DDW-01",
@@ -21595,7 +22043,9 @@
         2,
         2
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 440,
+      "pending_qc": 0
     },
     {
       "facility_id": "RJN-MC-01",
@@ -24008,10 +24458,12 @@
         619850,
         619850,
         619850,
-        619850,
+        18734,
         18734
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 108369,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24027,7 +24479,9 @@
         82,
         82
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 59678,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24039,11 +24493,13 @@
         366,
         366,
         366,
-        366,
+        356,
         356,
         356
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10925,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24055,11 +24511,13 @@
         208,
         208,
         208,
-        208,
         178,
+        3238,
         3238
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 19320,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24071,11 +24529,13 @@
         12,
         12,
         12,
-        12,
+        10,
         10,
         10
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3225,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24091,7 +24551,9 @@
         1611,
         1611
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 26689,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24104,10 +24566,12 @@
         378,
         378,
         378,
-        378,
+        1705,
         1705
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 22170,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24120,10 +24584,12 @@
         6,
         6,
         6,
-        6,
+        5391,
         5391
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 11380,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24136,10 +24602,12 @@
         37198,
         37198,
         37198,
-        37198,
+        597,
         597
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2233,
+      "pending_qc": 890
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24151,11 +24619,13 @@
         4294,
         4294,
         4294,
-        4294,
         3894,
+        289,
         289
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 18437,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24167,11 +24637,13 @@
         26850,
         26850,
         26850,
-        26850,
         26450,
+        6903,
         6903
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 26315,
+      "pending_qc": 6307
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24203,7 +24675,9 @@
         4900,
         4900
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 203500,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24215,11 +24689,13 @@
         910,
         910,
         910,
-        910,
+        890,
         890,
         890
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10028,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24232,10 +24708,12 @@
         1947,
         1947,
         1947,
-        1947,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 290,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24264,10 +24742,12 @@
         5860,
         5860,
         5860,
-        5860,
+        55668,
         55668
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 42739,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24275,15 +24755,17 @@
       "qty_packs": 55668,
       "reorder_level": 100,
       "trend_7d": [
-        1167,
         972,
         973,
         1212,
         1093,
         1122,
+        55668,
         55668
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 42739,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24295,11 +24777,13 @@
         21406,
         21406,
         21406,
-        21406,
+        21306,
         21306,
         21306
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 12656,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24312,10 +24796,12 @@
         3800,
         3800,
         3800,
-        3800,
+        26072,
         26072
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 54968,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24328,10 +24814,12 @@
         1000,
         1000,
         1000,
-        1000,
+        13113,
         13113
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 15885,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24343,11 +24831,13 @@
         4777,
         4777,
         4777,
-        4777,
+        4747,
         4747,
         4747
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7121,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24360,10 +24850,12 @@
         71452,
         71452,
         71452,
-        71452,
+        35563,
         35563
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 76533,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24376,10 +24868,12 @@
         550,
         550,
         550,
-        550,
+        966,
         966
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10184,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24391,11 +24885,13 @@
         41898,
         41898,
         41898,
-        41898,
+        36598,
         36598,
         36598
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 174782,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24408,10 +24904,12 @@
         750,
         750,
         750,
-        750,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24427,7 +24925,9 @@
         52,
         52
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 2410,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24435,15 +24935,17 @@
       "qty_packs": 58582,
       "reorder_level": 150,
       "trend_7d": [
-        9985,
         7105,
         7105,
         7105,
         7105,
         6025,
+        58582,
         58582
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 74528,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24451,15 +24953,17 @@
       "qty_packs": 3757,
       "reorder_level": 150,
       "trend_7d": [
-        1619,
         1506,
         1465,
         1400,
         1470,
         1451,
+        3757,
         3757
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 10363,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24471,11 +24975,13 @@
         2582,
         2582,
         2582,
-        2582,
+        2482,
         2482,
         2482
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 457370,
+      "pending_qc": 20400
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24504,10 +25010,12 @@
         966,
         966,
         966,
-        966,
+        30,
         30
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 72695,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24519,11 +25027,13 @@
         4369,
         4369,
         4369,
-        4369,
+        4319,
         4319,
         4319
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 8192,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24535,11 +25045,13 @@
         49337,
         49337,
         49337,
-        49337,
+        49067,
         49067,
         49067
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 24271,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24552,10 +25064,12 @@
         0,
         0,
         0,
-        0,
+        12333,
         12333
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 21301,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24567,11 +25081,13 @@
         4373,
         4373,
         4373,
-        4373,
+        4273,
         4273,
         4273
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 29570,
+      "pending_qc": 2578
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24583,11 +25099,13 @@
         2354,
         2354,
         2354,
-        2354,
+        2314,
         2314,
         2314
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 8219,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24595,15 +25113,17 @@
       "qty_packs": 10252,
       "reorder_level": 100,
       "trend_7d": [
-        860,
         921,
         969,
         975,
         945,
         954,
+        10252,
         10252
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 27416,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24615,11 +25135,13 @@
         932,
         932,
         932,
-        932,
+        912,
         912,
         912
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 7295,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24632,10 +25154,12 @@
         419,
         419,
         419,
-        419,
+        3510,
         3510
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2795,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24651,7 +25175,9 @@
         9,
         9
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 147,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24663,11 +25189,13 @@
         1067,
         1067,
         1067,
-        1067,
         1057,
+        4944,
         4944
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1639,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24707,15 +25235,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        779,
         807,
         790,
         814,
         1029,
         876,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 1302,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24731,7 +25261,9 @@
         10,
         10
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 868,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24744,10 +25276,12 @@
         14720,
         14720,
         14720,
-        14720,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24760,10 +25294,12 @@
         528,
         528,
         528,
-        528,
+        659,
         659
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 2504,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24779,7 +25315,9 @@
         3384,
         3384
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3160,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-DDW-01",
@@ -24791,11 +25329,13 @@
         10050,
         10050,
         10050,
-        10050,
         8850,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 371,
+      "pending_qc": 0
     },
     {
       "facility_id": "SRG-MC-01",
@@ -26408,10 +26948,12 @@
         10760,
         10760,
         10760,
-        10760,
+        27343,
         27343
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 64101,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26419,15 +26961,17 @@
       "qty_packs": 48,
       "reorder_level": 150,
       "trend_7d": [
-        103,
         93,
         93,
         93,
         93,
         93,
+        48,
         48
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 19294,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26443,7 +26987,9 @@
         129,
         129
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 5031,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26456,10 +27002,12 @@
         174,
         174,
         174,
-        174,
+        24,
         24
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 15715,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26467,7 +27015,7 @@
       "qty_packs": 2,
       "reorder_level": 100,
       "trend_7d": [
-        3,
+        2,
         2,
         2,
         2,
@@ -26475,7 +27023,9 @@
         2,
         2
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 1533,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26483,15 +27033,17 @@
       "qty_packs": 1655,
       "reorder_level": 150,
       "trend_7d": [
-        1905,
         1855,
         1835,
         1835,
         1835,
         1785,
+        1655,
         1655
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 17775,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26504,10 +27056,12 @@
         5940,
         5940,
         5940,
-        5940,
+        29,
         29
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 11378,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26520,10 +27074,12 @@
         0,
         0,
         0,
-        0,
+        1489,
         1489
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 8665,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26536,10 +27092,12 @@
         1890,
         1890,
         1890,
-        1890,
+        63,
         63
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 4071,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26547,15 +27105,17 @@
       "qty_packs": 52,
       "reorder_level": 100,
       "trend_7d": [
-        3582,
         3382,
         3332,
         3332,
         3332,
         3282,
+        52,
         52
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 10852,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26568,10 +27128,12 @@
         3081,
         3081,
         3081,
-        3081,
+        13,
         13
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 12657,
+      "pending_qc": 1299
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26595,15 +27157,17 @@
       "qty_packs": 10,
       "reorder_level": 100,
       "trend_7d": [
-        41,
         36,
         34,
         34,
         34,
         14,
+        10,
         10
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 127190,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26619,7 +27183,9 @@
         1,
         1
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 199,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26632,10 +27198,12 @@
         11,
         11,
         11,
-        11,
+        3,
         3
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 247,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26664,10 +27232,12 @@
         32040,
         32040,
         32040,
-        32040,
+        22410,
         22410
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 30591,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26675,15 +27245,17 @@
       "qty_packs": 22410,
       "reorder_level": 100,
       "trend_7d": [
-        455,
         488,
         475,
         538,
         500,
         484,
+        22410,
         22410
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 30591,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26691,7 +27263,7 @@
       "qty_packs": 6000,
       "reorder_level": 100,
       "trend_7d": [
-        6300,
+        6000,
         6000,
         6000,
         6000,
@@ -26699,7 +27271,9 @@
         6000,
         6000
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 11052,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26712,10 +27286,12 @@
         11698,
         11698,
         11698,
-        11698,
+        11477,
         11477
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 36941,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26728,10 +27304,12 @@
         32100,
         32100,
         32100,
-        32100,
+        3271,
         3271
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 14159,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26739,15 +27317,17 @@
       "qty_packs": 3877,
       "reorder_level": 100,
       "trend_7d": [
-        4152,
         4062,
         4002,
         4002,
         4002,
         3992,
+        3877,
         3877
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3357,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26760,10 +27340,12 @@
         2600,
         2600,
         2600,
-        2600,
+        8398,
         8398
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 39728,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26771,15 +27353,17 @@
       "qty_packs": 206,
       "reorder_level": 100,
       "trend_7d": [
-        991,
         1107,
         839,
         1110,
         870,
         964,
+        206,
         206
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 3500,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26787,15 +27371,17 @@
       "qty_packs": 0,
       "reorder_level": 150,
       "trend_7d": [
-        32470,
         22970,
         22970,
         22970,
         22970,
         17170,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 137380,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26808,10 +27394,12 @@
         3650,
         3650,
         3650,
-        3650,
+        160,
         160
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 14740,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26827,7 +27415,9 @@
         1,
         1
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 799,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26840,10 +27430,12 @@
         8,
         8,
         8,
-        8,
+        11774,
         11774
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 51661,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26851,15 +27443,17 @@
       "qty_packs": 16,
       "reorder_level": 150,
       "trend_7d": [
-        1694,
         1686,
         1611,
         1690,
         1973,
         1799,
+        16,
         16
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 33749,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26872,10 +27466,12 @@
         5,
         5,
         5,
-        5,
+        25720,
         25720
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 200025,
+      "pending_qc": 17570
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26904,10 +27500,12 @@
         206,
         206,
         206,
-        206,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 450,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26923,7 +27521,9 @@
         1843,
         1843
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 5573,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26932,14 +27532,16 @@
       "reorder_level": 100,
       "trend_7d": [
         25714,
-        25714,
         25264,
         25264,
         25264,
         24839,
+        23470,
         23470
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 21802,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26947,15 +27549,17 @@
       "qty_packs": 2525,
       "reorder_level": 100,
       "trend_7d": [
-        3564,
         3254,
         3154,
         3154,
         3154,
         0,
+        2525,
         2525
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 11842,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26964,14 +27568,16 @@
       "reorder_level": 100,
       "trend_7d": [
         9170,
-        9170,
         8940,
         8940,
         8940,
         8910,
+        8065,
         8065
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 17170,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26980,14 +27586,16 @@
       "reorder_level": 100,
       "trend_7d": [
         11910,
-        11910,
         11810,
         11810,
         11810,
         11740,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 680,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -26995,15 +27603,17 @@
       "qty_packs": 49,
       "reorder_level": 100,
       "trend_7d": [
-        460,
         515,
         499,
         513,
         446,
         489,
+        49,
         49
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 13453,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27011,15 +27621,17 @@
       "qty_packs": 2,
       "reorder_level": 100,
       "trend_7d": [
-        12,
         10,
         9,
         9,
         9,
         9,
+        2,
         2
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 3246,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27027,15 +27639,17 @@
       "qty_packs": 488,
       "reorder_level": 100,
       "trend_7d": [
-        598,
         563,
         553,
         553,
         553,
         553,
+        488,
         488
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1642,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27043,7 +27657,7 @@
       "qty_packs": 2,
       "reorder_level": 100,
       "trend_7d": [
-        3,
+        2,
         2,
         2,
         2,
@@ -27051,7 +27665,9 @@
         2,
         2
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 51,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27059,15 +27675,17 @@
       "qty_packs": 5,
       "reorder_level": 100,
       "trend_7d": [
-        51,
         46,
         46,
         46,
         46,
         46,
+        5,
         5
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 351,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27107,15 +27725,17 @@
       "qty_packs": 0,
       "reorder_level": 100,
       "trend_7d": [
-        1058,
         900,
         893,
         1064,
         1014,
         981,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 100,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27127,11 +27747,13 @@
         97,
         97,
         97,
-        97,
         17,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 120,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27144,10 +27766,12 @@
         31,
         31,
         31,
-        31,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 0,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27160,10 +27784,12 @@
         3,
         3,
         3,
-        3,
+        620,
         620
       ],
-      "status": "IN_STOCK"
+      "status": "IN_STOCK",
+      "issued_fy": 1449,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27179,7 +27805,9 @@
         32,
         32
       ],
-      "status": "LOW_STOCK"
+      "status": "LOW_STOCK",
+      "issued_fy": 550,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-DDW-01",
@@ -27192,10 +27820,12 @@
         197,
         197,
         197,
-        197,
+        0,
         0
       ],
-      "status": "OUT_OF_STOCK"
+      "status": "OUT_OF_STOCK",
+      "issued_fy": 306,
+      "pending_qc": 0
     },
     {
       "facility_id": "BST-MC-01",
