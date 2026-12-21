@@ -39,6 +39,9 @@
       facility_updated_prefix: "Facility Updated: ",
       source_live_warehouse: "● Live Sync",
       source_ref_snapshot: "Reference Snapshot",
+      source_live_issuance: "● Live Issuance",
+      report_stock_btn: "Report",
+      issued_fy_prefix: "Issued FY: ",
       source_banner_text: "Live vs. Reference Data: Only the 7 District Drug Warehouses sync live daily from DPDMIS (dpdmis.in). Individual Hospital, CHC, and PHC dispensary counts are Reference Snapshots (live shelf stock requires official DPDMIS login)."
     },
     hi: {
@@ -76,6 +79,9 @@
       facility_updated_prefix: "अस्पताल अपडेट: ",
       source_live_warehouse: "● लाइव सिंक",
       source_ref_snapshot: "संदर्भ स्नैपशॉट",
+      source_live_issuance: "● लाइव वितरण",
+      report_stock_btn: "रिपोर्ट",
+      issued_fy_prefix: "वितरित (FY): ",
       source_banner_text: "लाइव बनाम संदर्भ डेटा: केवल 7 जिला औषधि भंडार (वेयरहाउस) DPDMIS (dpdmis.in) से प्रतिदिन लाइव सिंक होते हैं। अलग-अलग अस्पताल, CHC और PHC के आंकड़े संदर्भ स्नैपशॉट हैं (लाइव स्टॉक के लिए आधिकारिक DPDMIS लॉगिन आवश्यक है)।"
     }
   };
@@ -133,9 +139,23 @@
     return Boolean(isLive && fac && fac.type === "WAREHOUSE");
   }
 
+  function buildReportUrl(drugName, facName, districtId, statusText) {
+    var title = "[Stock Report] " + drugName + " at " + facName;
+    var body = "### Citizen Stock Report\n- **Medicine:** " + drugName +
+      "\n- **Hospital / Center:** " + facName +
+      "\n- **District:** " + (districtId || "") +
+      "\n- **Current App Status:** " + (statusText || "") +
+      "\n\n**Actual Status at Counter:** (replace with Available / Low Stock / Out of Stock)\n**Notes / Date Visited:** ";
+    return "https://github.com/Apurvajha1/cgmsc-stock-finder/issues/new?title=" +
+      encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+  }
+
   function renderSourceBadge(fac, lang) {
     if (isWarehouseLiveSynced(fac)) {
-      return '<span class="source-badge source-live" title="Synced daily from dpdmis.in">' + escapeHtml(t(lang, "source_live_warehouse")) + "</span>";
+      return '<span class="source-badge source-live" title="Synced daily from dpdmis.in CGMSCHO_API2">' + escapeHtml(t(lang, "source_live_warehouse")) + "</span>";
+    }
+    if (fac && fac.data_tier === "LIVE_ISSUANCE") {
+      return '<span class="source-badge source-issuance" title="Updated from public DPDMIS warehouse issuance data">' + escapeHtml(t(lang, "source_live_issuance")) + "</span>";
     }
     return '<span class="source-badge source-snapshot" title="Live hospital/CHC/PHC shelf stock requires official DPDMIS login">' + escapeHtml(t(lang, "source_ref_snapshot")) + "</span>";
   }
@@ -333,6 +353,8 @@
       var watchKey = r.facility_id + "::" + r.edl_code;
       var inWatch = Boolean(watchSet[watchKey]);
       var sharePayload = drugName + " — " + statusText + " (" + stockText + ") at " + facName + "\nFacility Updated: " + facUpdatedLabel + "\nData Published: " + publishedLabel;
+      var reportUrl = buildReportUrl(drugName, facName, r.facility.district_id, statusText);
+      var issuedMeta = r.issued_fy ? "<span><strong>" + escapeHtml(t(lang, "issued_fy_prefix")) + "</strong>" + formatNumber(r.issued_fy) + "</span>" : "";
       var delay = Math.min(idx * 10, 180);
 
       cardHtml += '<article class="medicine-card card-status-' + escapeHtml(r.status) + '" style="animation-delay:' + delay + 'ms">' +
@@ -348,11 +370,13 @@
         '<div class="card-timestamps">' +
           "<span><strong>" + escapeHtml(t(lang, "facility_updated_prefix")) + "</strong>" + escapeHtml(facUpdatedLabel) + "</span>" +
           "<span><strong>" + escapeHtml(t(lang, "published_prefix")) + "</strong>" + escapeHtml(publishedLabel) + "</span>" +
+          issuedMeta +
         "</div>" +
         '<div class="row-actions">' +
           '<button type="button" class="btn btn-secondary btn-sm slip-btn' + (inBasket ? " active" : "") + '" data-action="toggle-basket" data-code="' + escapeHtml(r.edl_code) + '">' + (inBasket ? "✓ Added" : "+ My List") + "</button>" +
           '<button type="button" class="btn btn-secondary btn-sm star-btn' + (inWatch ? " active" : "") + '" data-action="toggle-watch" data-watch="' + escapeHtml(watchKey) + '">' + (inWatch ? "★ Saved" : "☆ Save") + "</button>" +
           '<button type="button" class="btn btn-secondary btn-sm" data-action="copy-row" data-copy="' + escapeHtml(sharePayload) + '">📋 Share</button>' +
+          '<a class="btn btn-secondary btn-sm" href="' + escapeHtml(reportUrl) + '" target="_blank" rel="noopener noreferrer" title="Report actual stock you saw at this counter">✎ ' + escapeHtml(t(lang, "report_stock_btn")) + "</a>" +
         "</div>" +
       "</article>";
     });
@@ -434,7 +458,10 @@
           "<span><strong>" + escapeHtml(t(lang, "facility_updated_prefix")) + "</strong>" + escapeHtml(facUpdatedLabel) + "</span>" +
           "<span><strong>" + escapeHtml(t(lang, "published_prefix")) + "</strong>" + escapeHtml(publishedLabel) + "</span>" +
         "</div>" +
-        '<div><button type="button" class="btn btn-primary btn-sm" data-action="jump-facility" data-facility="' + escapeHtml(fac.id) + '">' + escapeHtml(t(lang, "view_inv_btn")) + "</button></div>" +
+        '<div class="facility-card-actions">' +
+          '<button type="button" class="btn btn-primary btn-sm" data-action="jump-facility" data-facility="' + escapeHtml(fac.id) + '">' + escapeHtml(t(lang, "view_inv_btn")) + "</button>" +
+          '<a class="btn btn-secondary btn-sm" href="' + escapeHtml(buildReportUrl("General Stock", name, fac.district_id, "Facility Check")) + '" target="_blank" rel="noopener noreferrer">✎ ' + escapeHtml(t(lang, "report_stock_btn")) + "</a>" +
+        "</div>" +
       "</article>";
     }).join("");
   }

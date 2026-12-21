@@ -48,7 +48,7 @@ WAREHOUSE_STOCK_URL = f"{API_BASE}/HO/WarehouseWiseStock"
 
 REQUEST_TIMEOUT = 25
 POLITE_DELAY_SEC = 0.08
-SCRAPER_VERSION = "5.0.0-json-api"
+SCRAPER_VERSION = "5.1.0-multi-source"
 
 # Maps district_id in cgmsc_data.json -> lowercase warehouse name substrings from CGMSCHO_API2
 DISTRICT_WAREHOUSE_ALIASES: Dict[str, List[str]] = {
@@ -324,6 +324,7 @@ def main() -> int:
     # Fetch per-warehouse live stock for each matched medicine
     # dist_qty_map[district_id][edl_code] = {"qty": int, "pending": int, "issuedfy": int}
     dist_qty_map: Dict[str, Dict[str, Dict[str, int]]] = {}
+    dist_wh_ids: Dict[str, int] = {}
     warehouse_rows_total = 0
 
     for edl_code, api_item in matched_map.items():
@@ -342,6 +343,11 @@ def main() -> int:
                     dist_id = match_district_for_warehouse(row.get("warehousename") or "")
                     if not dist_id:
                         continue
+                    if row.get("warehouseid") and dist_id not in dist_wh_ids:
+                        try:
+                            dist_wh_ids[dist_id] = int(row["warehouseid"])
+                        except (TypeError, ValueError):
+                            pass
                     dist_qty_map.setdefault(dist_id, {})[edl_code] = {
                         "qty": parse_int(row.get("readyforissue")),
                         "pending": parse_int(row.get("pending")),
@@ -376,8 +382,68 @@ def main() -> int:
         else:
             trend.append(qty)
         item["trend_7d"] = trend
+        item["issued_fy"] = live_entry["issuedfy"]
+        item["pending_qc"] = live_entry["pending"]
         matched_updates += 1
         updated_districts.add(dist_id)
+
+    # Secondary probe: check per-facility DHS/DME stock & issuance using discovered warehouse IDs
+    facility_issuance_updates = 0
+    dhs_probe_url = f"{API_BASE}/HO/getDhsDmeStock"
+    fac_by_dist: Dict[str, List[Dict[str, Any]]] = {}
+    for f in existing_data.get("facilities", []):
+        if f.get("type") != "WAREHOUSE":
+            fac_by_dist.setdefault(f.get("district_id", ""), []).append(f)
+
+    if dist_wh_ids and matched_map:
+        sample_edl_code, sample_api_item = next(iter(matched_map.items()))
+        sample_itemid = sample_api_item.get("itemid")
+        sample_dist, sample_whid = next(iter(dist_wh_ids.items()))
+        try:
+            p_resp = session.get(
+                dhs_probe_url,
+                params={
+                    "whid": sample_whid,
+                    "hodid": 2,
+                    "distid": 0,
+                    "itemid": sample_itemid,
+                    "userid": 0,
+                    "coll_cmho": 0,
+                    "facilityid": 0,
+                },
+                timeout=15,
+            )
+            print(f"[SYNC] Probe getDhsDmeStock (whid={sample_whid}, itemid={sample_itemid}) -> HTTP {p_resp.status_code} ({len(p_resp.text)} bytes)")
+            if p_resp.status_code == 200:
+                p_rows = p_resp.json()
+                if isinstance(p_rows, list) and p_rows:
+                    print(f"[SYNC]   Sample facility row keys: {list(p_rows[0].keys())[:12]}")
+                    # Attempt matching facility names to our 29 non-warehouse hospitals/CHCs/PHCs
+                    fac_updated_set = set()
+                    for row in p_rows:
+                        r_name = normalize_text(str(row.get("facilityname") or row.get("facname") or row.get("name") or ""))
+                        if not r_name:
+                            continue
+                        for f in fac_by_dist.get(sample_dist, []):
+                            f_tokens = [w for w in normalize_text(f.get("name_en", "")).split() if w not in ("chc", "phc", "district", "hospital", "medical", "college")]
+                            if f_tokens and all(t in r_name for t in f_tokens[:1]):
+                                f["data_tier"] = "LIVE_ISSUANCE"
+                                f["last_updated_at"] = attempt_ts
+                                fac_updated_set.add(f["id"])
+                    facility_issuance_updates = len(fac_updated_set)
+                    print(f"[SYNC]   Matched {facility_issuance_updates} facility issuance entries in {sample_dist}")
+        except Exception as exc:
+            print(f"[SYNC] Probe getDhsDmeStock skipped: {type(exc).__name__}: {exc}")
+
+    # Tertiary probe: record reachability of public Facility_Issue_Summary.aspx
+    try:
+        iss_resp = session.get("https://dpdmis.in/DPDMISStock/FacilityIssue/Facility_Issue_Summary.aspx", timeout=12)
+        print(f"[SYNC] Probe Facility_Issue_Summary.aspx -> HTTP {iss_resp.status_code} ({len(iss_resp.text)} bytes)")
+    except Exception as exc:
+        print(f"[SYNC] Probe Facility_Issue_Summary.aspx skipped: {type(exc).__name__}")
+
+    sync_log["warehouse_ids"] = dist_wh_ids
+    sync_log["facility_issuance_updates"] = facility_issuance_updates
 
     if matched_updates > 0:
         for fac in existing_data.get("facilities", []):

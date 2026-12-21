@@ -1504,3 +1504,31 @@ body {
     gap: 6px;
   }
 }
+
+/* Live Issuance Badge & Report Button Layout */
+.source-issuance {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+[data-theme="dark"] .source-issuance {
+  color: #5EEAD4;
+}
+
+.medicine-card .row-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.facility-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 520px) {
+  .medicine-card .row-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+}

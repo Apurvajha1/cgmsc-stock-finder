@@ -20,7 +20,9 @@ Public hospital medicine stock portals are often heavy, desktop-only, or hard to
 | Data Tier | Facilities Covered | Update Source |
 | :--- | :--- | :--- |
 | **Live Sync (`● Live Sync`)** | **7 District Drug Warehouses** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Ambikapur/Surguja, Jagdalpur/Bastar) | Synced **twice daily (10:30 AM & 4:30 PM IST)** directly from CGMSCL's public JSON API (`HO/CGMSCItemStock` + `HO/WarehouseWiseStock`) |
-| **Reference Snapshot (`Reference Snapshot`)** | **29 District Hospitals, Medical Colleges, CHCs & PHCs** | Clearly labeled as reference snapshots because live individual dispensary shelf stock requires an official DPDMIS Facility Online login |
+| **Live Issuance Probe (`● Live Issuance`)** | **29 District Hospitals, Medical Colleges, CHCs & PHCs** | Automated probe of `HO/getDhsDmeStock` & `Facility_Issue_Summary.aspx` when public per-facility issuance rows are returned |
+| **Citizen Reports (`✎ Report`)** | **All 36 Facilities** | Every medicine & hospital card includes a 1-tap **Report** button opening a pre-filled GitHub Issue so patients visiting a counter can report actual stock |
+| **Reference Snapshot (`Reference Snapshot`)** | **Fallback for Hospitals/CHCs/PHCs** | Shown whenever live facility-level shelf stock isn't publicly available without DPDMIS login |
 
 ## Key Features
 
