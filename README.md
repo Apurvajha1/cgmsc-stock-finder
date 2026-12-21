@@ -20,7 +20,7 @@ Public hospital medicine stock portals are often heavy, desktop-only, or hard to
 | Feature | What It Does |
 | :--- | :--- |
 | **50 Core CGMSC EDL Drugs** | Tracks Fever/Pain, Antibiotics, Respiratory, Diabetes, Hypertension, Maternal/Pediatric, GI, Vitamins (including **Vitamin B-Complex**), & Emergency IVs |
-| **36 Named Govt Health Centers** | Covers **7 Districts** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Surguja, Bastar) across District Hospitals, Medical Colleges, CHCs, PHCs, and Warehouses |
+| **36 Named Govt Health Centers** | Covers **7 Districts** (Korba, Raipur, Bilaspur, Durg, Rajnandgaon, Surguja, Bastar). The **7 District Drug Warehouses** sync live daily from `dpdmis.in`; the **29 Hospitals/CHCs/PHCs** are clearly labeled as **Reference Snapshots** (live dispensary stock requires DPDMIS login) |
 | **Clear Dual Timestamps** | Shows both **Facility Updated** (when each hospital/center updated its stock) and **Data Published** (when the website snapshot was published) |
 | **1-Tap Quick Search & Pagination** | Popular medicine chips (`Paracetamol`, `Vitamin B-Complex`, `Azithromycin`, `ORS`, `Metformin`, `Amlodipine`) plus 8-card pagination with **Show More** |
 | **Out-of-Stock & Same-Salt Rescue** | Automatically highlights nearest in-district hospitals with stock + in-stock **same-salt therapeutic equivalents** |

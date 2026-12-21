@@ -35,7 +35,10 @@
       check_stock_btn: "Check in Hospitals →",
       view_inv_btn: "See Medicines →",
       published_prefix: "Data Published: ",
-      facility_updated_prefix: "Facility Updated: "
+      facility_updated_prefix: "Facility Updated: ",
+      source_live_warehouse: "● Live Sync",
+      source_ref_snapshot: "Reference Snapshot",
+      source_banner_text: "Live vs. Reference Data: Only the 7 District Drug Warehouses sync live daily from DPDMIS (dpdmis.in). Individual Hospital, CHC, and PHC dispensary counts are Reference Snapshots (live shelf stock requires official DPDMIS login)."
     },
     hi: {
       app_title: "सीजीएमएससी दवा खोजक",
@@ -68,7 +71,10 @@
       check_stock_btn: "अस्पतालों में देखें →",
       view_inv_btn: "दवाएं देखें →",
       published_prefix: "डेटा प्रकाशित: ",
-      facility_updated_prefix: "अस्पताल अपडेट: "
+      facility_updated_prefix: "अस्पताल अपडेट: ",
+      source_live_warehouse: "● लाइव सिंक",
+      source_ref_snapshot: "संदर्भ स्नैपशॉट",
+      source_banner_text: "लाइव बनाम संदर्भ डेटा: केवल 7 जिला औषधि भंडार (वेयरहाउस) DPDMIS (dpdmis.in) से प्रतिदिन लाइव सिंक होते हैं। अलग-अलग अस्पताल, CHC और PHC के आंकड़े संदर्भ स्नैपशॉट हैं (लाइव स्टॉक के लिए आधिकारिक DPDMIS लॉगिन आवश्यक है)।"
     }
   };
 
@@ -117,6 +123,19 @@
     } catch (e) {
       return String(isoStr);
     }
+  }
+
+  function isWarehouseLiveSynced(fac) {
+    var syncInfo = CGMSC.Data.getSyncInfo();
+    var isLive = syncInfo && (syncInfo.source_status === "LIVE_DPDMIS_SYNC" || syncInfo.source_status === "LIVE");
+    return Boolean(isLive && fac && fac.type === "WAREHOUSE");
+  }
+
+  function renderSourceBadge(fac, lang) {
+    if (isWarehouseLiveSynced(fac)) {
+      return '<span class="source-badge source-live" title="Synced daily from dpdmis.in">' + escapeHtml(t(lang, "source_live_warehouse")) + "</span>";
+    }
+    return '<span class="source-badge source-snapshot" title="Live hospital/CHC/PHC shelf stock requires official DPDMIS login">' + escapeHtml(t(lang, "source_ref_snapshot")) + "</span>";
   }
 
   function getPublishedTimestampRaw() {
@@ -321,7 +340,7 @@
         "</div>" +
         '<p class="card-usage">' + escapeHtml(usageText) + "</p>" +
         '<div class="card-hospital-box">' +
-          '<div><strong>' + escapeHtml(facName) + '</strong><span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + '</span><div class="card-subtitle">' + escapeHtml(r.facility.opd_hours) + "</div></div>" +
+          '<div><strong>' + escapeHtml(facName) + '</strong><span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + '</span>' + renderSourceBadge(r.facility, lang) + '<div class="card-subtitle">' + escapeHtml(r.facility.opd_hours) + "</div></div>" +
           '<div class="card-qty">' + escapeHtml(stockText) + "</div>" +
         "</div>" +
         '<div class="card-timestamps">' +
@@ -404,7 +423,7 @@
       return '<article class="facility-card">' +
         '<div class="card-header">' +
           '<div><h3 class="card-title">' + escapeHtml(name) + '</h3><div class="card-subtitle">Block: ' + escapeHtml(fac.block) + " · " + escapeHtml(fac.distance_km_from_hq) + " km from HQ</div></div>" +
-          '<span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span>" +
+          '<div class="badge-row"><span class="' + escapeHtml(typeClass) + '">' + escapeHtml(typeLabel) + "</span>" + renderSourceBadge(fac, lang) + "</div>" +
         "</div>" +
         '<div class="card-subtitle"><strong>OPD Hours:</strong> ' + escapeHtml(fac.opd_hours) + "</div>" +
         '<div><div class="card-subtitle" style="margin-bottom:4px"><strong>' + st.healthPct + "%</strong> medicines in stock (" + (st.inStock + st.lowStock) + " of " + st.totalTracked + ')</div>' +

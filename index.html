@@ -171,6 +171,11 @@
           <!-- Smart Out-of-Stock & Same-Salt Rescue Banner -->
           <div id="rescueBanner" class="rescue-banner" hidden aria-live="polite"></div>
 
+          <!-- Transparent Live vs. Snapshot Notice -->
+          <div class="data-source-banner" id="dataSourceBanner" role="note" data-i18n="source_banner_text">
+            <strong>Live vs. Reference Data:</strong> Only the <strong>7 District Drug Warehouses</strong> sync live daily from DPDMIS (<code>dpdmis.in</code>). Individual Hospital, CHC, and PHC dispensary counts are <strong>Reference Snapshots</strong> (live shelf stock requires official DPDMIS login).
+          </div>
+
           <!-- Clean Medicine Availability Cards (Both Desktop & Mobile) -->
           <div class="results-summary-bar" id="resultsSummaryBar"></div>
           <div class="medicine-cards-grid" id="stockCardsContainer"></div>
@@ -341,6 +346,11 @@
           <ul>
             <li><strong>Facility Updated:</strong> When that specific hospital, CHC, PHC, or warehouse last updated its stock count.</li>
             <li><strong>Data Published:</strong> When this website last published/synced the snapshot.</li>
+          </ul>
+          <h4>Live Warehouse vs. Reference Snapshot</h4>
+          <ul>
+            <li><strong>Live Warehouse:</strong> The 7 District Drug Warehouses pull daily stock directly from CGMSCL's public DPDMIS report (<code>dpdmis.in</code>).</li>
+            <li><strong>Reference Snapshot:</strong> Individual District Hospitals, CHCs, and PHCs do not have a public live shelf-stock feed on DPDMIS (that requires an official facility login), so they remain clearly labeled as reference snapshots.</li>
           </ul>
           <p class="about-note">Always confirm critical medicine availability directly at the hospital dispensary counter.</p>
         </div>
