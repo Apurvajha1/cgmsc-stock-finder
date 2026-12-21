@@ -1,9 +1,19 @@
 {
-  "last_attempt": "2026-12-21T18:01:29+05:30",
-  "last_success": "2026-12-21T18:01:29+05:30",
+  "last_attempt": "2026-12-21T22:21:03+05:30",
+  "last_success": "2026-12-21T22:21:03+05:30",
   "source_status": "LIVE_DPDMIS_SYNC",
-  "records_parsed": 13736,
-  "scraper_version": "4.0.1",
+  "records_parsed": 720,
+  "scraper_version": "5.0.0-json-api",
   "last_error": null,
-  "matched_updates": 268
+  "matched_updates": 315,
+  "matched_edl": 45,
+  "updated_districts": [
+    "bastar",
+    "bilaspur",
+    "durg",
+    "korba",
+    "raipur",
+    "rajnandgaon",
+    "surguja"
+  ]
 }
