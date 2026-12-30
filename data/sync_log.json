@@ -1,10 +1,10 @@
 {
-  "last_attempt": "2026-12-29T18:44:50+05:30",
-  "last_success": "2026-12-28T19:20:43+05:30",
-  "source_status": "CACHED_SNAPSHOT",
+  "last_attempt": "2026-12-30T17:59:17+05:30",
+  "last_success": "2026-12-30T17:59:17+05:30",
+  "source_status": "LIVE_DPDMIS_SYNC",
   "records_parsed": 720,
   "scraper_version": "5.1.0-multi-source",
-  "last_error": "Catalog API failed: RetryError: HTTPSConnectionPool(host='dpdmis.in', port=443): Max retries exceeded with url: /CGMSCHO_API2/api/HO/CGMSCItemStock?WHID=0&mcatid=1&userid=0&EDLNedl=0&mitemid=0&searchP=0&coll_cmho=0 (Caused by ResponseError('too many 500 error responses'))",
+  "last_error": null,
   "matched_updates": 315,
   "matched_edl": 45,
   "updated_districts": [
